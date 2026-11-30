@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-11-28。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-11-30。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    「官方」= 厂商自己的博客、新闻稿或更新日志；「媒体」= 新闻报道、转载，或发布说明的第三方索引（官方页面无法直接读取时使用）。
    和「CCM 云文档」空间重叠的条目（Notion、Google、微软等）沿用那边已核实的文字和来源。
    没检索到可核实发布的月份如实留空：钉钉 9 月以外、Slack 9 月以外、企业微信 8 月（报道页无法打开，未收）。 */
@@ -30,7 +30,9 @@ const U = [
   ['11-20','claude','agent','off','Claude 电脑操作向 Team 和 Enterprise 开放测试','电脑操作让 Claude 看见用户允许的屏幕，并在这些桌面应用里干活；可在新的 Claude 桌面体验里使用，网页版和手机版需打开电脑访问。正在按组织陆续开放。',['Claude 帮助中心发布说明','https://support.claude.com/en/articles/12138966-release-notes']],
   ['11-20','chatgpt','price','off','ChatGPT Space 开始向 Plus 用户开放','18 岁及以上的 Plus 用户可以在 Space 里做出可交互的页面和演示，并邀请同样开通了 Space 的人一起改。打开别人分享的页面或演示，需要 Plus、Pro、Business 或 Enterprise 账号，且本人已开通 Space。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   ['11-19','google','govern','off','管理员可以限制 Workspace Studio 流程联系别人','新增「协作步骤」：可以允许流程发邮件、在 Chat 发消息、改共享文件，也可以收成只有创建者能看到的动作，例如通知、草稿和修改自己的文件。默认开启，可按网域、组织单位或群组调整。',gw('2026/11/new-admin-setting-to-control-collaboration-steps-in-Workspace-Studio-flows.html')],
+  ['11-19','dingtalk','entry','media','钉钉 9.0.10：工作状态扩到 23 种，AI 表格里可直接创建千问办公智能体','11 月 19 日发布 9.0.10：工作状态扩充到 23 种，请假、出差、外出审批通过后自动同步；AI 卡片 3.0 支持用自然语言生成消息卡片，PC 输入框新增 AI 语音；AI 表格无需跳转登录即可创建千问办公智能体。',['BigSaaS','https://www.bigsaas.com/article-1124.html']],
   ['11-18','slack','agent','off','Slack 工作流可以直接交给 Slackbot 或其他 Agent','Workflow Builder 可以加入和 Slackbot 或第三方 Agent 的对话步骤；Slackbot 任务能在新消息或表情出现时启动，Agent 任务可以把一条提示词设成定时运行。AI 写出的内容会先停下给人改、给人批，通过后才写入 Jira、表格或 Salesforce。Workflow Builder 含在 Pro、Business+ 和 Enterprise 里。',['Slack 博客','https://slack.com/blog/news/agents-in-workflow-builder']],
+  ['11-18','slack','agent','off','Slack 给 Agent 的私信新增「任务」页，可交办定时的重复工作','使用 Agent 消息体验的 Agent，私信里会多出「任务」页，用户可以把晨报、周报这类重复工作交给 Agent，由它自动运行；默认开启，开发者可在 App 设置里关闭，关闭后已有任务全部暂停。',['Slack 开发者更新日志','https://docs.slack.dev/changelog/2026/11/18/agent-tasks-tab/']],
   ['11-18','muse','connect','off','Muse 接上加拿大零售商 Loblaw，语音在加拿大上线','Loblaw 是首家接入 Muse 的加拿大零售商，用户可以在 Muse 里规划餐食、建立购物车并结账；语音在加拿大的手机、网页和 Mac 上线。用户也可以用一句话做自己的 space。发信和付款前仍要本人确认，密码和支付方式不进入 Agent 视野。',['Meta 新闻室','https://about.fb.com/news/2026/11/meta-welcomes-loblaw-as-first-canadian-retail-partner-to-muse/']],
   ['11-16','google','agent','off','Gemini 技能可以分享，还能带上 Drive 和 Notebook 文件','在 Gemini 网页版的技能页按查看或编辑权限分享技能，接收方确认后安装；创建技能时可加入 Drive、Gemini Notebook、Google Photos 里的文件，Drive 文件实时同步；管理员可在管理控制台关闭分享。',gw('2026/11/share-skills-add-files-from-Drive-Notebook-Photos-to-skills-Gemini-app.html')],
   ['11-16','google','connect','off','Apps Script 里的 Gemini 正式可用：一句话写脚本、一键修报错','描述需求即可生成脚本，改动逐块确认；「修复错误」会解释运行时报错并给出修法；面向 Business、Enterprise 的 Standard 和 Plus 版及 Google AI Pro、Ultra，11 月 12 日起陆续上线。',gw('2026/11/customize-and-extend-workspace-with-apps-script.html')],
@@ -158,5 +160,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-11-28', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
+return { NOW: '2026-11-30', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
 })();

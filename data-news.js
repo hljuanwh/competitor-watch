@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-11-28。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-11-30。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    范围：模型发布、新产品、新功能、新趋势、资本动向、监管与行业事件，重点是前三类和趋势。
    「官方」= 公司自己的博客或新闻稿；「媒体」= 新闻报道、周报或第三方索引。
    周报类来源（Tech Startups、Digital Applied、AI Funding）只用于它们明确写出日期和主体的条目。
@@ -14,6 +14,7 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
   /* ---------- 11 月（截至 11-28） ---------- */
+  ['11-29','other','product','off','Amazon WorkSpaces 预览版：每个云桌面自带一个 AI Agent','11 月 29 日 AWS 宣布 WorkSpaces 的 Agent 能力进入预览：每位用户的 WorkSpace 里有一个按岗位配置、受组织策略管控的 AI Agent，通过聊天、终端或完整桌面和人一起干活；管理员在控制台为不同角色选 Bedrock 模型、连接 GitHub、Asana 等工具、发布组织技能，Agent 在沙箱中运行，模型调用走客户自己的 AWS 账号，日志可送到 CloudWatch、S3 或 Data Firehose；请求在美国区域处理。',['AWS 官方','https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/']],
   ['11-27','openai','event','media','OpenAI 反诉苹果窃取商业秘密并施压供应商','OpenAI 和 io Products 于 11 月 27 日在加州北区联邦法院对苹果提出反诉，指控苹果窃取硬件商业秘密、施压共用供应商限制与 OpenAI 合作，并利用个人设备和云盘监控离职员工。苹果回应称，反诉是在转移对其原诉讼的注意，原案指控 OpenAI 员工窃取苹果未发布技术的保密信息。',['9to5Mac','https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/']],
   ['11-27','tencent','model','off','腾讯混元发布 3D 大模型 Hy3D 3.6','腾讯混元发布新一代 3D 大模型 Hy3D 3.6，重点提升高模几何质量与 PBR 材质贴图，并已上线腾讯云 TokenHub 提供 API；腾讯 AI 创意智能体 Miora、游戏资产生成平台 LAP、AIGC 漫剧平台 WorkRally 等已接入。',['腾讯云官方','https://news.qq.com/rain/a/20261127A075JG00']],
   ['11-27','byte','feature','media','豆包工作接入剪映，可用一句话剪视频','豆包工作独家接入剪映官方插件，支持用一句话描述需求完成剪辑和多轨编辑，也可再通过对话修改或打开多轨草稿细调；还可调用剪映 Hub，把文稿、代码、脚本或商品图生成科普动画、知识短视频、短漫剧或营销短片。',['第一财经','https://www.yicai.com/news/103456679.html']],
@@ -29,6 +30,7 @@ const U = [
   ['11-24','anthropic','feature','off','MCP 服务器可以向 Claude 下发技能，长任务和中途询问正式可用','Skills over MCP 进入公开测试：服务器可以把技能和工具一起提供，Claude 用到时再加载；Shopify、HubSpot、Atlassian 等已接入。默认对 Pro、Max、Ultra 开启，Team 需管理员打开，Enterprise 即将支持。Tasks 和 Elicitation 在 Claude 和 Claude Code 正式可用。',['Claude 官方文章','https://claude.com/resources/articles/skills-over-mcp-tasks-and-more']],
   ['11-24','byte','product','media','豆包推出个人 AI 助理「小豆」，邀请制公测','豆包官方账号 11 月 24 日宣布，小豆是能主动帮用户办事的个人 AI 助理，公测期间凭邀请码开通并赠送一定免费额度；其能力和体验之后会逐步上线豆包 App。',['腾讯新闻 · 安溪报转述豆包官方','https://news.qq.com/rain/a/20261124A0AW0500']],
   ['11-24','tencent','model','media','腾讯混元发布并开源第三代翻译模型 Hy MT3','包含 1.8B、7B、30B-A3B（MoE）三个尺寸，面向 PC、手机等端侧场景；已在腾讯 Hy 翻译 App 和小程序上线，开源模型可自行下载部署。',['腾讯新闻 · 界面新闻','https://news.qq.com/rain/a/20261124A0AWGA00']],
+  ['11-23','anthropic','feature','off','Anthropic 推出 Claude Ship 测试版：Agent 审 PR、修问题、按团队策略批准','Claude Ship 由已正式可用的 Code Review 和两个测试版 Agent 组成：PR Steward 负责保持 PR 通过检查，修失败的检查和合并冲突；Claude Approvals 按团队设定的策略决定哪些改动可以批准；团队可以控制它在哪里运行、哪些改动必须有人审。',['Claude 官方文章','https://claude.com/resources/articles/introducing-claude-ship']],
   ['11-23','google','feature','off','Gemini API 上线文件切片控制，并原生支持 Office 文件','开发者可只让模型读取 PDF 的指定页、表格的指定工作表和单元格范围、音视频的指定片段，只按实际读取的部分计费；同时可以直接上传 Word、Excel、PowerPoint 和 OpenDocument 文件。适用于全部 Gemini 4 模型，已在 AI Studio 和 Gemini 平台可用。',['Google 官方博客','https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/']],
   ['11-23','other','model','off','Z.ai 发布 GLM-5.4：首个基于循环 Transformer 的旗舰模型','把 GLM-5 底座的 28 层循环跑两遍，参数规模 7500 亿；官方称智能水平相当于 2T–3T 参数的模型，高峰期约 70–80 token/秒；API 即将开放，权重计划在安全加固后开源。官方也提到模型容易陷入过长的「马拉松式思考」。',['Z.ai 官方博客','https://z.ai/blog/glm-5.4']],
   ['11-23','openai','product','off','OpenAI 与思科推出开源运行时 Shirudo：不重启就能给在跑的 Linux 系统加防护','基于 eBPF，把临时「护盾」挂到运行中的服务上，在补丁上线前挡住漏洞利用；官方演示由 Codex 生成的护盾拦下了针对运行中 Elasticsearch 的 Java4Shell 攻击。护盾需签名并经运维批准，项目采用 BSD 2-Clause 协议开源。',['OpenAI 官方博客','https://openai.com/index/introducing-shirudo/']],
@@ -155,5 +157,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-11-28', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
+return { NOW: '2026-11-30', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
 })();
