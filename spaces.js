@@ -195,6 +195,28 @@ const META = {
   /* ---------------- AI 设计 ---------------- */
   'ai-design': {
     key: 'ai-design', av: '设', name: 'AI 设计', desc: 'AI 交互模式、视觉趋势、产品设计分析与设计工具',
+    READING: [
+      ['设计趋势', [
+        ['优设 · 设计周刊', '中文', 'https://www.uisdc.com/tag/%E8%AE%BE%E8%AE%A1%E5%91%A8%E5%88%8A', '看品牌改版、新字体和设计工具，每期可按主题挑着读。'],
+        ['It’s Nice That', '海外', 'https://www.itsnicethat.com/graphic-design', '看平面、字体和出版设计的新作，了解设计师如何形成各自的风格。'],
+        ['Codrops', '海外', 'https://tympanus.net/codrops/category/articles/', '看创意网页、滚动动效和 3D 交互，有演示和实现拆解。'],
+      ]],
+      ['视觉风格', [
+        ['站酷 · 发现', '中文', 'https://www.zcool.com.cn/discover', '看国内设计师的品牌、包装、IP 和动效项目。'],
+        ['The Brand Identity', '海外', 'https://the-brandidentity.com/', '看品牌团队如何把字体、色彩和图形用到包装、空间与数字触点。'],
+        ['Memorables', '海外', 'https://memorabl.es/inspiration', '按视觉风格、界面控件和动效浏览案例，每项作品都有出处。'],
+      ]],
+      ['AI 设计实战', [
+        ['AI × 设计学习中心', '中文', 'https://aixdesign.kens-toolbox.com/zh/learn/design-with-ai', '按研究、构思、原型和验证等阶段找工具、模板和可跟做的方法。'],
+        ['Into Design Systems', '海外', 'https://www.intodesignsystems.com/blog', '看设计师如何把组件、Figma 和 AI 接到工作流里，从想法做成原型。'],
+        ['AI in Design Report', '海外', 'https://stateofaidesign.com/', '从 Linear、Shopify、Stripe 的访谈看团队怎样把 AI 用到日常设计中。'],
+      ]],
+      ['AI 产品交互', [
+        ['人人都是产品经理 · AI', '中文', 'https://www.woshipm.com/category/ai', '读中文 AI 产品拆解，关注生成式界面、对话和 Agent 工作流。'],
+        ['The Shape of AI', '海外', 'https://www.shapeof.ai/', '用实际产品截图对照常见交互，查找输入引导、结果呈现等模式。'],
+        ['Microsoft HAX Toolkit', '海外', 'https://www.microsoft.com/en-us/haxtoolkit/design-patterns/', '查 AI 出错、结果不确定或需要用户纠正时，界面可以怎样反馈。'],
+      ]],
+    ],
     unit: '主体',
     P: {
       figma:   { name: 'Figma',        mark: 'Fg', cls: 'l-figma' },
@@ -249,7 +271,7 @@ const META = {
       ['Midjourney 公告', 'mj', 'Midjourney · 官方'],
       ['设计媒体检索', '', '全部主体 · 媒体'],
     ],
-    srcNote: '官方来源：Figma 博客与发布说明、Framer 更新日志、Lovable 博客、v0 与 Vercel 更新日志、Linear 更新日志、NN/g、Shape of AI、Google Design、Apple Design。',
+    srcNote: '按历史动态中链接到的原文计数。研究文章包含 NN/g 等团队发表的研究与方法。',
     SEED: [
       { id: 's1', av: '设', name: '设计观察', kind: 'group', size: 36, k: ['rt', 'mon'], ps: [], ts: [], on: true },
       { id: 's2', av: '交', name: '交互模式小组', kind: 'group', size: 14, k: ['rt'], ps: [], ts: ['ix', 'visual'], on: true },
