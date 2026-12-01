@@ -1,13 +1,13 @@
 /* 数据自检：node tools/check-data.js
-   检查三个空间的数据文件：日期倒序、在收录范围内、竞品和主题键存在、来源类型和链接合法、标题不重复、每个月都有月报。 */
+   检查各空间的数据文件：日期倒序、在收录范围内、竞品和主题键存在、来源类型和链接合法、标题不重复、每个月都有月报。 */
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const dir = path.join(__dirname, '..');
 const ctx = { window: {}, location: { search: '' }, localStorage: { getItem() { return null; }, setItem() {} }, URLSearchParams };
 vm.createContext(ctx);
-for (const f of ['data.js', 'data-b2b.js', 'data-news.js', 'spaces.js']) vm.runInContext(fs.readFileSync(path.join(dir, f), 'utf8'), ctx, { filename: f });
+for (const f of ['data.js', 'data-b2b.js', 'data-news.js', 'data-design.js', 'spaces.js']) vm.runInContext(fs.readFileSync(path.join(dir, f), 'utf8'), ctx, { filename: f });
 const META_SRC = fs.readFileSync(path.join(dir, 'spaces.js'), 'utf8');
 let bad = 0; const err = m => { bad++; console.log('✗ ' + m); };
-for (const k of ['ccm', 'b2b', 'news']) {
+for (const k of ['ccm', 'b2b', 'news', 'ai-design']) {
   const d = ctx.window.CW_SPACES[k];
   ctx.location.search = '?s=' + k; vm.runInContext(META_SRC, ctx);
   const sp = ctx.window.CW_SPACE;

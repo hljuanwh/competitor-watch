@@ -62,6 +62,7 @@
 <script src="data.js"></script>
 <script src="data-b2b.js"></script>
 <script src="data-news.js"></script>
+<script src="data-design.js"></script>
 <script src="spaces.js"></script>
 <script src="shell.js"></script>
 <script>
@@ -93,7 +94,7 @@ function render() {
       <div class="kpi"><div class="kpi-value num">${idx.length}${delta == null || R.partial ? '' : `<sup${delta < 0 ? ' class="down"' : ''}>${delta > 0 ? '+' : delta < 0 ? '−' : '±'}${Math.abs(delta)}</sup>`}</div><div class="kpi-label">${R.partial ? '已收录 · 截至 ${DAY} 日' : prevIdx ? `新动态 · 较 ${M - 1} 月 ${prevIdx.length} 条` : '新动态 · 收录首月'}</div></div>
       <div class="kpi"><div class="kpi-value num">${comps}<sup class="down">/${ORDER.length}</sup></div><div class="kpi-label">有更新的竞品</div></div>
       <div class="kpi"><div class="kpi-value num">${off}</div><div class="kpi-label">来自官方日志</div></div>
-      <div class="kpi"><div class="kpi-value num">${themes[0][1].length}</div><div class="kpi-label">最多的主题 · ${T[themes[0][0]][0]}</div></div>
+      <div class="kpi"><div class="kpi-value num">${themes.length ? themes[0][1].length : 0}</div><div class="kpi-label">${themes.length ? `最多的主题 · ${T[themes[0][0]][0]}` : '本月无收录'}</div></div>
     </div>
     ${themes.map(([t, ids]) => `
       <h2 class="sec" id="s-${t}">${T[t][0]}<small>${ids.length} 条</small></h2>
@@ -122,8 +123,8 @@ function render() {
       <div class="msg-head">${M} 月竞品月报${R.partial ? '（预览）' : ''}<span>${esc(SP.name)}</span></div>
       <div class="msg-body">
         <h4>${strip(R.h1)}</h4>
-        ${idx.length} 条新动态${delta != null && !R.partial ? `，比 ${M - 1} 月${delta >= 0 ? '多' : '少'} ${Math.abs(delta)} 条` : ''}。主要集中在：
-        <ol>${top2.map(([t, ids]) => `<li>${T[t][0]} ${ids.length} 条：${[...new Set(ids.map(i => P[U[i][1]].name))].join('、')}</li>`).join('')}</ol>
+        ${idx.length ? `${idx.length} 条新动态${delta != null && !R.partial ? `，比 ${M - 1} 月${delta >= 0 ? '多' : '少'} ${Math.abs(delta)} 条` : ''}。主要集中在：
+        <ol>${top2.map(([t, ids]) => `<li>${T[t][0]} ${ids.length} 条：${[...new Set(ids.map(i => P[U[i][1]].name))].join('、')}</li>`).join('')}</ol>` : '本月没有可核实的新动态。'}
       </div>
       <div class="msg-foot"><span class="pri">阅读月报</span><span>全部动态</span></div>
     </div>`;

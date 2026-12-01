@@ -577,6 +577,16 @@ mark.hit { background: #ffe9a8; color: inherit; border-radius: 2px; padding: 0 1
 .l-kimi { background: #eeeef3; color: #2b2d42; }
 .l-other { background: #f0f0f3; color: #5b5e72; }
 .logo.sm.l-deepseek { font-size: 8.5px; }
+.l-figma { background: #f4e9ff; color: #7b2fbe; }
+.l-framer { background: #e7f0ff; color: #1554d1; }
+.l-lovable { background: #fde8f1; color: #c2185b; }
+.l-v0 { background: #ececef; color: #15182e; font-size: 11px; }
+.l-nng { background: #eef0fb; color: #3a40c8; }
+.l-linear { background: #ececff; color: #5e6ad2; }
+.l-mj { background: #f7f0e4; color: #8a5a12; }
+.l-apple { background: #f3f3f5; color: #1d1d1f; }
+.l-shape { background: #e7f6f2; color: #0e7c68; }
+.logo.sm.l-v0 { font-size: 8.5px; }
 
 /* 进行中的月份：时间轴上今天以后淡化 */
 .tl-rest { position: absolute; top: 0; bottom: 0; right: 0; background: repeating-linear-gradient(135deg, rgba(21,24,46,.035) 0 4px, transparent 4px 8px); pointer-events: none; }

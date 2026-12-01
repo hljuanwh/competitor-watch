@@ -1,5 +1,5 @@
 /* ===== 观测空间 · 每个空间的竞品、主题和平台设置 =====
-   动态数据在 data.js（CCM 云文档）、data-b2b.js、data-news.js；这里放每个空间的「配置」：
+   动态数据在 data.js（CCM 云文档）、data-b2b.js、data-news.js、data-design.js；这里放每个空间的「配置」：
    竞品 / 主体、主题分类与判定说明、数据源、订阅（示意）、推送群（示意）、预设筛选、解读样例。
    订阅、推送群、数据源状态是平台内部数据，页面上继续标「示意」。 */
 (function () {
@@ -191,10 +191,89 @@ const META = {
       <p>可以拿来对照的问题：我们接入的模型多久评估一次？换模型的成本有多高，能不能像豆包工作那样让用户自己选？</p>`,
     },
   },
+
+  /* ---------------- AI 设计 ---------------- */
+  'ai-design': {
+    key: 'ai-design', av: '设', name: 'AI 设计', desc: 'AI 交互模式、视觉趋势、产品设计分析与设计工具',
+    unit: '主体',
+    P: {
+      figma:   { name: 'Figma',        mark: 'Fg', cls: 'l-figma' },
+      framer:  { name: 'Framer',       mark: 'Fr', cls: 'l-framer' },
+      lovable: { name: 'Lovable',      mark: 'Lv', cls: 'l-lovable' },
+      v0:      { name: 'Vercel · v0',  mark: 'v0', cls: 'l-v0' },
+      nng:     { name: 'NN/g',         mark: 'NN', cls: 'l-nng' },
+      linear:  { name: 'Linear',       mark: 'Li', cls: 'l-linear' },
+      mj:      { name: 'Midjourney',   mark: 'Mj', cls: 'l-mj' },
+      apple:   { name: 'Apple Design', mark: 'A',  cls: 'l-apple' },
+      gdesign: { name: 'Google Design', mark: 'G', cls: 'l-google' },
+      shape:   { name: 'Shape of AI',  mark: 'S',  cls: 'l-shape' },
+    },
+    ORDER: ['figma', 'framer', 'lovable', 'v0', 'nng', 'linear', 'mj', 'apple', 'gdesign', 'shape'],
+    T: {
+      ix:     ['交互模式', V.inline, 'AI 出现在画布、对话、草稿或协作流程里的方式，以及人在哪一步确认。'],
+      visual: ['视觉趋势', V.deck,   '图像、三维、着色器和动效等视觉生成与表现的变化。'],
+      study:  ['产品分析', V.agent,  '对 AI 产品设计本身的研究、实验和评测。'],
+      tool:   ['设计工具', V.ship,   '设计工具、原型工具和工作流的能力更新。'],
+      system: ['设计系统', V.meet,   '设计系统、组件和规范如何被人或 Agent 使用。'],
+      field:  ['行业洞察', V.scope,  '设计行业的方法、分工和协作方式变化。'],
+    },
+    /* 第 5 项是可抓取地址。页面只读前 4 项；第 4 项留空，避免被任务页当成故障来源。 */
+    FEEDS: [
+      ['Figma 博客', 'https://www.figma.com/blog/feed/atom.xml'],
+      ['Figma 发布说明', 'https://www.figma.com/release-notes/'],
+      ['Framer 更新日志', 'https://www.framer.com/updates'],
+      ['Lovable 博客', 'https://lovable.dev/blog/rss.xml'],
+      ['Lovable 更新日志', 'https://docs.lovable.dev/changelog'],
+      ['v0 更新日志', 'https://v0.app/changelog'],
+      ['Vercel 更新日志', 'https://vercel.com/changelog'],
+      ['Linear 更新日志', 'https://linear.app/changelog'],
+      ['NN/g 文章', 'https://www.nngroup.com/feed/rss/'],
+      ['Shape of AI', 'https://www.shapeof.ai/'],
+      ['Google Design', 'https://design.google/'],
+      ['Apple Design', 'https://developer.apple.com/design/'],
+      ['Midjourney 公告', 'https://www.midjourney.com/updates/announcements'],
+    ],
+    SRC: [
+      ['Figma 博客', 'figma', 'Figma · 官方'],
+      ['Figma 发布说明', 'figma', 'Figma · 官方'],
+      ['Framer 更新日志', 'framer', 'Framer · 官方'],
+      ['Lovable 博客', 'lovable', 'Lovable · 官方'],
+      ['Lovable 更新日志', 'lovable', 'Lovable · 官方'],
+      ['v0 更新日志', 'v0', 'Vercel · v0 · 官方'],
+      ['Vercel 更新日志', 'v0', 'Vercel · v0 · 官方'],
+      ['Linear 更新日志', 'linear', 'Linear · 官方'],
+      ['NN/g 文章', 'nng', 'NN/g · 官方'],
+      ['Shape of AI', 'shape', 'Shape of AI · 研究'],
+      ['Google Design', 'gdesign', 'Google Design · 官方'],
+      ['Apple Design', 'apple', 'Apple Design · 官方'],
+      ['Midjourney 公告', 'mj', 'Midjourney · 官方'],
+      ['设计媒体检索', '', '全部主体 · 媒体'],
+    ],
+    srcNote: '官方来源：Figma 博客与发布说明、Framer 更新日志、Lovable 博客、v0 与 Vercel 更新日志、Linear 更新日志、NN/g、Shape of AI、Google Design、Apple Design。',
+    SEED: [
+      { id: 's1', av: '设', name: '设计观察', kind: 'group', size: 36, k: ['rt', 'mon'], ps: [], ts: [], on: true },
+      { id: 's2', av: '交', name: '交互模式小组', kind: 'group', size: 14, k: ['rt'], ps: [], ts: ['ix', 'visual'], on: true },
+      { id: 's3', av: '具', name: '设计工具组', kind: 'group', size: 22, k: ['daily', 'mon'], ps: ['figma', 'framer', 'lovable', 'v0'], ts: ['tool', 'system'], on: true },
+      { id: 's4', av: '研', name: '设计研究', kind: 'group', size: 11, k: ['mon'], ps: ['nng', 'shape'], ts: ['study', 'field'], on: true },
+      { id: 's5', av: '我', name: '我', kind: 'person', size: 1, k: ['year'], ps: [], ts: [], on: true },
+      { id: 's6', av: '视', name: '视觉趋势周会', kind: 'group', size: 8, k: ['mon'], ps: [], ts: ['visual'], on: false, pausedAt: '10-31 18:00' },
+    ],
+    PRESET: [
+      { name: '设计工具', desc: 'Figma、Framer、Lovable、v0', f: { ps: ['figma', 'framer', 'lovable', 'v0'] } },
+      { name: '交互与视觉', desc: '「交互模式」「视觉趋势」', f: { ts: ['ix', 'visual'] } },
+      { name: '只看研究', desc: 'NN/g、Shape of AI', f: { ps: ['nng', 'shape'] } },
+    ],
+    SAMPLE: {
+      find: 'FigJam 和 Slides',
+      html: `<p>11 月 23 日，Figma Agent 进入 FigJam 和 Slides，可以用连接器带入设计文件、文字记录或研究笔记，整理到画板或生成演示初稿。11 月 30 日，Framer Agent 在对话里直接给出间距、颜色、字体、阴影和过渡的控件。</p>
+      <p>设计工具也在把 Agent 接到发布之后：11 月 24 日 Framer 的 Automations 可以在发布或表单提交后自己跑，Slack 里也能改站点；10 月 22 日的 Framer MCP 让 Codex、Claude Code、Cursor 直接改画布、CMS 并发布。</p>
+      <p>可以拿来对照的问题：我们的设计 Agent 是停在画布上一起改，还是已经能在发布之后自己接着做？人在哪一步确认？</p>`,
+    },
+  },
 };
 
 /* 当前空间：网址 ?s= 优先，其次本机记住的，默认 AI 热门资讯 */
-const KEYS = ['ccm', 'b2b', 'news'];
+const KEYS = ['ccm', 'b2b', 'news', 'ai-design'];
 let key = '';
 try { key = new URLSearchParams(location.search).get('s') || ''; } catch (e) {}
 if (!KEYS.includes(key)) { try { key = localStorage.getItem('cw:space') || ''; } catch (e) {} }
