@@ -6,13 +6,13 @@
 
 ## 观测空间
 
-左上角「观测空间」可以切换三个空间，8 个页面都跟着换数据。网址后加 `?s=b2b` 或 `?s=news` 可以直接打开对应空间。
+左上角「观测空间」可以切换三个空间，8 个页面都跟着换数据。没有 `?s=`、也没有本机记住的选择时，打开的是「AI 热门资讯」。网址后加 `?s=ccm` 或 `?s=b2b` 可以直接打开另外两个空间。
 
 | 空间 | 参数 | 追踪对象 | 收录 |
 |---|---|---|---|
-| CCM 云文档 | 默认 | Google Workspace、Microsoft 365、Notion、ChatGPT、Claude、腾讯文档、WPS、钉钉文档 | 60 条 |
-| B 端 AI 办公 | `?s=b2b` | 飞书、钉钉、企业微信、Microsoft 365 Copilot、Google Workspace、Slack、Notion、ChatGPT 企业版、Claude 企业版、Grok Bot、Meta Muse | 53 条 |
-| AI 热门资讯 | `?s=news` | OpenAI、Anthropic、Google、Meta、xAI、DeepSeek、字节、阿里、腾讯、月之暗面等，按模型发布、新产品、新功能、新趋势、资本动向、监管与事件分类 | 38 条 |
+| AI 热门资讯 | 默认 | OpenAI、Anthropic、Google、Meta、xAI、DeepSeek、字节、阿里、腾讯、月之暗面等，按模型发布、新产品、新功能、新趋势、资本动向、监管与事件分类 | 76 条 |
+| CCM 云文档 | `?s=ccm` | Google Workspace、Microsoft 365、Notion、ChatGPT、Claude、腾讯文档、WPS、钉钉文档 | 67 条 |
+| B 端 AI 办公 | `?s=b2b` | 飞书、钉钉、企业微信、Microsoft 365 Copilot、Google Workspace、Slack、Notion、ChatGPT 企业版、Claude 企业版、Grok Bot、Meta Muse | 71 条 |
 
 ## 页面
 

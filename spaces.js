@@ -193,12 +193,12 @@ const META = {
   },
 };
 
-/* 当前空间：网址 ?s= 优先，其次本机记住的，默认 CCM */
+/* 当前空间：网址 ?s= 优先，其次本机记住的，默认 AI 热门资讯 */
 const KEYS = ['ccm', 'b2b', 'news'];
 let key = '';
 try { key = new URLSearchParams(location.search).get('s') || ''; } catch (e) {}
 if (!KEYS.includes(key)) { try { key = localStorage.getItem('cw:space') || ''; } catch (e) {} }
-if (!KEYS.includes(key)) key = 'ccm';
+if (!KEYS.includes(key)) key = 'news';
 try { localStorage.setItem('cw:space', key); } catch (e) {}
 
 const DATA = window.CW_SPACES || {};

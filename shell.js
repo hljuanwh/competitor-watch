@@ -47,11 +47,11 @@ const lastDay = m => new Date(2026, m, 0).getDate();
 const mmdd = (m, d) => `${pad2(m)}-${pad2(d)}`;
 const shiftDay = n => { const x = new Date(2026, CUR - 1, DAY + n); return mmdd(x.getMonth() + 1, x.getDate()); };
 const FULL = D.LATEST_FULL, MONTH_END = mmdd(CUR, lastDay(CUR)), FULL_END = mmdd(FULL, lastDay(FULL));
-/* 带上当前空间的站内链接：index.html → index.html?s=b2b（CCM 是默认空间，不加参数） */
+/* 带上当前空间的站内链接：index.html → index.html?s=b2b（AI 热门资讯是默认空间，不加参数） */
 const withSpace = (href, k = SP.key) => {
   const m = /^([\w-]+\.html)(\?[^#]*)?(#.*)?$/.exec(href || '');
   if (!m) return href;
-  return m[1] + (k === 'ccm' ? '' : '?s=' + k) + (m[3] || '');
+  return m[1] + (k === 'news' ? '' : '?s=' + k) + (m[3] || '');
 };
 const monthOf = i => +U[i][0].slice(0, 2);
 const inMonth = m => U.map((_, i) => i).filter(i => m === 'all' || monthOf(i) === +m);
@@ -149,8 +149,8 @@ function side(active) {
   }
 
   /* 顶栏面包屑里的空间名和说明 */
-  document.querySelectorAll('.crumb a[href="index.html"], .crumb > b').forEach(n => { if (n.textContent.trim() === 'CCM 云文档') n.textContent = SP.name; });
-  document.querySelectorAll('.crumb > span').forEach(n => { if (n.textContent.includes('在线文档、表格、幻灯片')) n.textContent = '· ' + SP.desc; });
+  document.querySelectorAll('.crumb a[href="index.html"], .crumb > b').forEach(n => { if (n.textContent.trim() === 'AI 热门资讯') n.textContent = SP.name; });
+  document.querySelectorAll('.crumb > span').forEach(n => { if (n.textContent.includes('模型、新产品、新功能、新趋势与行业大事')) n.textContent = '· ' + SP.desc; });
 }
 
 /* 站内链接带上空间参数（本机存储不可用时也能保持在同一个空间） */
