@@ -2,7 +2,7 @@
 
 一个 AI 竞品观测平台的前端原型：竞品一有新动态就自动写成摘要和解读，每月出月报并推送到飞书群，年底出年度报告。做成可配置的平台，其他团队换成自己的竞品和订阅人就能用。
 
-在线体验：https://sherry2859.github.io/competitor-watch/
+在线体验：https://hljuanwh.github.io/competitor-watch/
 
 ## 观测空间
 
@@ -13,7 +13,7 @@
 | AI 热门资讯 | 默认 | OpenAI、Anthropic、Google、Meta、xAI、DeepSeek、字节、阿里、腾讯、月之暗面等，按模型发布、新产品、新功能、新趋势、资本动向、监管与事件分类 | 76 条 |
 | CCM 云文档 | `?s=ccm` | Google Workspace、Microsoft 365、Notion、ChatGPT、Claude、腾讯文档、WPS、钉钉文档 | 67 条 |
 | B 端 AI 办公 | `?s=b2b` | 飞书、钉钉、企业微信、Microsoft 365 Copilot、Google Workspace、Slack、Notion、ChatGPT 企业版、Claude 企业版、Grok Bot、Meta Muse | 71 条 |
-| AI 设计 | `?s=ai-design` | Figma、Framer、Lovable、Vercel · v0、NN/g、Linear、Midjourney、Apple Design、Google Design、Shape of AI，按交互模式、视觉趋势、产品分析、设计工具、设计系统、行业洞察分类 | 10 条 |
+| AI 设计 | `?s=ai-design` | Figma、Framer、Lovable、Vercel · v0、NN/g、Linear、Midjourney、Apple Design、Google Design、Shape of AI、Smashing Magazine、Sidebar、优设网、人人都是产品经理、Creative Bloq、优设 AI 工具导航、古田路9号 | 44 条 |
 
 ## 页面
 
@@ -30,7 +30,7 @@
 
 ## 数据口径
 
-- 收录范围：2026-07-01 至 2026-11-30，全部是公开信息，每条附原文链接。数据在 `data.js`（CCM 云文档）、`data-b2b.js`、`data-news.js`、`data-design.js`。AI 设计空间的 7–9 月没有可核验条目，月报留空。
+- CCM 云文档、B 端 AI 办公和 AI 热门资讯截至 2026-11-30。AI 设计截至 2026-12-02，此次补录三个月内可核验的公开内容，每条附原文链接。Shape of AI、优设 AI 工具导航和古田路9号 AIGC 分类作为查阅入口。没有可核实的发布日期时，页面不记成一条动态。
 - 「官方」是厂商自己的更新日志或博客；「媒体」是新闻报道或转载，官方原文读不到时使用。
 - 没有检索到可核实发布的月份如实留空，例如 CCM 空间的 WPS 8–11 月、B 端空间的钉钉 9 月以外和 Slack 9 月以外。
 - OpenAI 官方页面检索时无法读取，相关条目用媒体报道或发布说明索引，标「媒体」。

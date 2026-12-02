@@ -1,7 +1,7 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-11-30。每条都在 2026-12-01 打开原文核对过标题、日期和正文，链接返回 200。
-   7–9 月本空间没有收录可核验条目，月报如实留空。10 月 1 条，11 月 9 条。
-   「官方」= 厂商或研究机构自己的博客、更新日志。
+   截至 2026-12-02。此次补录范围：2026-09-02 至 2026-12-02。
+   录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
+   off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
    可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -17,20 +17,60 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 11 月（截至 11-30） ---------- */
+
+  /* ---------- 12 月（截至 12-02） ---------- */
+  ["12-02","uisdc","visual","media","优设作者开源 Remotion 动画制作流程","作者把知识讲解动画的画面、文案、声音和动效流程做成开源 Skill。文章示范如何按帧写 Remotion 动画、用组件复用镜头，并在代码难以表现真实质感时补入实拍素材。",["优设网 · 作者实践","https://www.uisdc.com/vibe-motion-workflow"]],
+  ["12-02","uisdc","tool","media","优设实测 Seed Audio 1.5 的视频声音工作流","作者实测了视频翻译、声音分轨及对白、音效、配乐生成。文中也指出，音频翻译能保留不少原语气，但模型不会同步调整画面口型。",["优设网 · 作者实测","https://www.uisdc.com/seed-audio-review"]],
+  ["12-02","sidebar","tool","media","Sidebar 精选：如何与 Agent 协作","Sidebar 当期精选收录了 Agenti-quette 和一篇把模型视为项目依赖的文章。前者聚焦与 Agent 协作的做法，后者提醒团队关注模型版本不透明和停用时间。日期是 Sidebar 收录日期。",["Sidebar · 12 月 2 日精选","https://sidebar.io/date/2026-12-02"]],
+  ["12-02","cbloq","field","media","Creative Bloq 评论 AI 广告的低质内容","作者借 Slopaganda 一词回顾生成式广告引发的反感，讨论广告如何因大量生成、缺少编辑判断而失去说服力。内容为媒体评论。",["Creative Bloq · 评论","https://www.creativebloq.com/news/slopaganda-oxfords-word-of-the-year-puts-a-name-on-2026s-shocking-ai-advertising-trend"]],
+  ["12-01","woshipm","visual","media","人人都是产品经理拆解 Claude 的代码演示稿","文章拆解交互演示《The Last Boring Slide》：把幻灯片做成浏览器里的程序，用代码控制三维场景、动画和交互。作者用这个例子说明，保留结构便于修改单独的元素，也能让数据和交互继续参与渲染。",["人人都是产品经理 · 原创分析","https://www.woshipm.com/ai/6503477.html"]],
+  ["12-01","figma","field","off","Figma 发布澳大利亚团队的 AI 协作研究","Figma 发布针对澳大利亚市场的研究，指出受访团队的协作和 AI 采用高于其全球平均水平。官方把生成结果的质量视为接下来需要解决的问题。",["Figma 博客","https://www.figma.com/blog/australia-team-collaboration-ai-adoption/"]],
+
+  /* ---------- 11 月 ---------- */
   ['11-30','framer','ix','off','Framer Agent 在对话里给出设计控件','11 月 30 日，Framer Agent 在你要求改视觉时，会在对话里放上和属性面板同一套控件，用来调间距、颜色、字体、阴影和过渡。也可以让 Agent 做自定义控件，一次调整页面上的多个图层。',FRD],
+  ["11-30","figma","system","off","Figma 支持向指定工作区发布模板和技能","企业版可将 FigJam、Slides、Make 模板及技能发布到指定工作区，作为组织级和团队级之外的分发范围。",["Figma 发布说明","https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace"]],
+  ["11-30","cbloq","visual","media","Creative Bloq 观察 Hyperbaroque 视觉风格","文章介绍 Hyperbaroque 如何借助生成式工具叠加繁复装饰，并呈现关于这种视觉语言究竟能否成为艺术风格的讨论。",["Creative Bloq · 评论","https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art"]],
+  ["11-25","uisdc","tool","media","优设复盘高保真稿生成小程序","作者以小程序案例演示将高保真设计交给 AI 转成可运行页面。文章沿着设计稿、实现和验证的流程，整理了怎样拆解任务并比对页面还原效果。",["优设网 · 作者实践","https://www.uisdc.com/huashu-mini-program"]],
   ['11-24','framer','tool','off','Framer 推出 Automations、连接器和 Slack Agent','Automations 是能自己运行的 Agent 工作流，可按时间表触发，也可在发布或表单提交时触发。例如每次发布后做 SEO 检查并把结果发到 Slack，或发送每日分析简报。连接器让 Agent 在对话和自动化里读写 Slack、Notion、Ahrefs。官方 Slack 应用 @Framer 可以回答站点问题、拉取分析，或不打开 Framer 就做小改动。入口在站点设置的 Automations 或 Connectors。',FRA],
-  ['11-23','figma','ix','off','Figma Agent 进入 FigJam 和 Slides','11 月 23 日，Figma Agent 进入 FigJam 和 Slides，官方文章写现已向所有用户开放。连接器和附件可以带入设计文件、文字记录或研究笔记，让 Agent 整理到 FigJam 画板，或生成一份演示初稿。FigJam 里可以搭头脑风暴板、用研究和数据做旅程图、把便签分成主题，或把行动项整理成带负责人和截止日期的表格。连接 Notion、Google Drive 等应用，走 Add context 里的 Connectors。',FIGJ],
+  ['11-23','figma','ix','off','Figma Agent 进入 FigJam 和 Slides','11 月 23 日，Figma Agent 进入 FigJam 和 Slides，官方发布说明写已向所有付费计划开放。连接器和附件可以带入设计文件、文字记录或研究笔记，让 Agent 整理到 FigJam 画板，或生成一份演示初稿。FigJam 里可以搭头脑风暴板、用研究和数据做旅程图、把便签分成主题，或把行动项整理成带负责人和截止日期的表格。连接 Notion、Google Drive 等应用，走 Add context 里的 Connectors。',FIGJ],
   ['11-20','nng','study','off','NN/g：先综合研究，AI 生成的界面更好','NN/g 让模型做两件事：被取消航班的重新预订单页表单，以及网店的多步结账。提示词和设计系统信息不变，只更换交给模型的研究材料。综合后的发现和建议，比直接给原始用户评论，平均多满足 8.4 个百分点的评分项（77.9% 对 69.5%，p < 0.001）。每个任务、每种材料生成 8 稿，由人工对照评分表打分；校准后，人工和 LLM 评判大约 96% 的决定一致。',NNR],
+  ["11-20","figma","tool","off","Figma 演示用 Specs 汇集设计上下文","官方工作流示例把分散的研究和技术决策集中到可在画布上协作的 Specs 中，再交给 Agent 整理成团队可以按步骤实施的计划。",["Figma 博客","https://www.figma.com/blog/workflow-lab-specs-and-the-figma-agent/"]],
+  ["11-17","smashing","study","media","AI 加快开发之后，怎样跟上无障碍测试","Andrew Chung 从团队实践出发，建议在交付流程中持续安排无障碍验证，并为自动化难以覆盖的问题保留人工判断。",["Smashing Magazine · 作者原文","https://www.smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"]],
   ['11-16','lovable','tool','off','Lovable 草稿可以并行试方案，线上应用保持不变','11 月 16 日 Lovable 写道：草稿可以整份复制应用，从设计到数据库，每份有自己的对话和预览，方便并排比较。线上应用保持不变，接受草稿并发布之后才会上线。测试时加进草稿的数据会留在草稿里，接受或删除草稿时清掉，不会出现在真实客户数据旁边。',LOV],
+  ["11-16","figma","study","off","1Password 用 Figma Make 原型测试信任体验","Figma 的案例记录了 1Password 如何用可交互原型探索自动填充和 Agent 授权等体验，尤其是用户在关键步骤需要看清什么、如何确认。",["Figma 博客","https://www.figma.com/blog/1password-figma-make/"]],
+  ["11-16","sidebar","system","media","Automattic 把设计写作指导做成 Agent 技能","Sidebar 推荐的原文介绍 Automattic 如何把品牌写作规范做成 Agent 技能，并由人维护和评审。团队计划以返工量和输出一致性判断效果。日期取作者发布日。",["Sidebar 推荐 · Automattic Design 原文","https://automattic.design/2026/11/16/design-writing-working-with-ai-agents/"]],
   ['11-14','v0','system','off','Astryx 作为设计系统技能进入 v0','11 月 14 日，Meta 的 Astryx 团队写道：在 v0 里，设计系统是一项 Agent 技能。为项目选用 Astryx 后，它的指引、组件、示例和模板会进入 v0 生成时的上下文。文章把这次与 Vercel 的合作，说成是在试设计系统怎样同时服务人和 Agent。',V0],
   ['11-13','nng','field','off','NN/g：研究要跟上 AI 加快之后的发布','NN/g 写道，AI 编程 Agent 让许多团队先定方向、做出来、发布，再看发生了什么，因为迭代变便宜了。发布如果比研究用户更快，一次不好的发布仍然会到达真人。他们把研究需要的调整称为 research-in-the-loop：由研究定出每次发布必须测量什么，以及它能帮助团队发现什么。',NNL],
   ['11-12','figma','visual','off','Figma 3D 变换开放测试，可直接对应到 CSS','11 月 12 日，Figma 的 3D 变换对全部 Full 席位开放测试。文字、图片、矢量和画框可以在空间里倾斜、旋转；给父级加上透视后，它们处在同一个场景里，效果不改掉底下的原稿。可以让 Figma Agent 搭建 3D 场景，并用 Figma Motion 做关键帧动画。3D 变换对应 CSS，在 Dev Mode 里可选中图层、复制包含深度和各轴旋转的 transform；编程 Agent 也可以读取和创建这些 3D 设计。',FIG3],
   ['11-12','framer','visual','off','Framer Agent 可以生成图片和着色器','Framer Agent 可以按站点需要生成图片、纹理或插画；也可以把图片拖进对话，或在画布上选中一张，让它换主体、去掉背景或改风格。着色器同样用对话生成或修改，例如半调、散景、CRT、铅笔，或描述一个见过的效果。已经放在画布上的 Framer 着色器也能调。生成的图片还可以作为图片着色器的输入。',FRI],
+  ["11-12","smashing","study","media","上线 AI 功能前先做四问自查","Victor Yocco 从用户总投入、现有做法、出错是否易察觉、长期使用后是否还能发现错误四方面评估 AI 功能。文章提醒团队把复核负担也算进效率。",["Smashing Magazine · 作者原文","https://www.smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"]],
+  ["11-10","cbloq","tool","media","Creative Bloq 报道 Firefly 的创意工作台","报道记录 Adobe 发布 Firefly Design 测试版，将矢量、图像编辑、动效、3D 和印刷放到共享画布，并讨论创作者能保留多少实际控制。",["Creative Bloq","https://www.creativebloq.com/news/adobes-firefly-is-now-a-creative-studio-and-it-means-ai-is-everything-everywhere-all-at-once"]],
+  ["11-05","smashing","ix","media","如何让沉浸式 LLM 聊天更无障碍","Eric Bailey 讨论长对话、流式输出和复杂交互怎样影响辅助技术用户，给出了组织消息、保持操作可达性和处理更新反馈的实践建议。",["Smashing Magazine · 作者原文","https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/"]],
+  ["11-04","figma","tool","off","Figma 用代码图层并排验证原型方案","官方案例演示设计师用代码图层和 Agent 在同一画布里做出可运行的设计变体、并排对比，并邀请同事参与判断和修改。",["Figma 博客","https://www.figma.com/blog/workflow-lab-build-with-code-on-the-canvas-using-the-figma-agent-and-code-layers/"]],
 
   /* ---------- 10 月 ---------- */
+  ["10-30","nng","field","off","NN/g：Agent 化开发仍需要 UX 验证","文章比较 AI 协助开发的流程，指出哪些工作需要 UX 持续参与：理解用户需求、决定做什么，并在上线前后评估真实体验。",["NN/g","https://www.nngroup.com/articles/ux-agentic-software-factories/"]],
+  ["10-29","cbloq","field","media","Maxon 预告 AI 工具引发创作者讨论","Creative Bloq 报道 Maxon 的预告和创作者反馈。报道时具体功能尚未公布，争议主要在于 AI 应协助哪些耗时环节、创作控制如何保留。",["Creative Bloq","https://www.creativebloq.com/news/maxon-teases-another-ai-tool-and-artists-arent-happy-despite-not-knowing-what-it-does-yet"]],
+  ["10-23","figma","system","off","Figma 分享如何给 Agent 设计系统上下文","官方解释如何将组件、变量和设计系统指南作为上下文交给 Agent，让它了解团队的设计原则并优先复用现有资产。",["Figma 博客","https://www.figma.com/blog/how-to-put-your-design-system-to-work-with-the-figma-agent/"]],
+  ["10-23","nng","study","off","NN/g 调查 521 名 UX 从业者如何用 AI","调查发现 AI 工具已广泛进入 UX 工作，应用更多集中于文档、编程和桌面研究；输出质量与数据隐私是受访者较常提到的阻力。",["NN/g · 调查","https://www.nngroup.com/articles/ai-in-ux-survey-26/"]],
   ['10-22','framer','tool','off','Framer 开放 MCP，外部 Agent 能改画布和发布站点','10 月 22 日 Framer 推出 MCP，可以把 Codex、Claude Code、Cursor 和其他 AI 工具连到 Framer。Agent 能在画布上工作、管理 CMS 内容、发布站点；桌面和手机上的 AI 工具都可以连接。',FRM],
+  ["10-16","smashing","field","media","Smashing 复盘组织推动 AI 落地的常见误区","Paul Boag 用过去数字化转型的经验讨论 AI 采用：围绕团队真实问题设目标，并让最熟悉工作流的人参与试点。",["Smashing Magazine · 作者原文","https://www.smashingmagazine.com/2026/10/is-your-organization-messing-up-ai-adoption/"]],
+  ["10-12","woshipm","ix","media","Agent 从回答问题走向完成任务","作者讨论面向任务的 Agent 怎样改变交互、产品职责和评价方式，建议围绕用户意图、任务结果和执行过程设计体验。",["人人都是产品经理 · 作者原文","https://www.woshipm.com/ai/6476207.html"]],
+  ["10-10","uisdc","visual","media","优设周刊梳理 Figma Motion 的动效能力","优设设计周刊梳理开放测试中的 Figma Motion，介绍动画样式如何复用、音频怎样进入时间轴，以及文字动画、Lottie 导出的实际用法。",["优设网 · 设计周刊","https://www.uisdc.com/scrolltide-templates"]],
+  ["10-09","nng","system","off","NN/g 研究重度用户怎样整理 AI 上下文","文章记录受访者如何保存、组织和复用任务背景，并指出应按项目限制上下文的适用范围，避免某个项目的指南干扰其他任务。",["NN/g · 研究","https://www.nngroup.com/articles/context-libraries/"]],
+  ["10-07","figma","tool","off","Figma 为生成式插件和着色器开放发布","Figma 官方公告列出可发布到社区或组织的生成式插件和着色器，以及可加入鼠标响应的动态着色器。设计师也可查看并下载相关代码。",["Figma 官方社区","https://forum.figma.com/product-updates-3/updates-to-generative-plugins-and-shaders-57397"]],
+
+  /* ---------- 9 月 ---------- */
+  ["09-28","cbloq","visual","media","CorelDRAW 新增可编辑的 AI 矢量生成","Creative Bloq 试用 CorelDRAW 的文字转矢量更新。用户可用描述或参考素材生成矢量图，并继续调整颜色、形状和独立元素。",["Creative Bloq","https://www.creativebloq.com/design/graphic-design-software/coreldraw-adds-text-to-vector-ai-in-the-september-update-is-it-a-good-move"]],
+  ["09-26","uisdc","tool","media","优设拆解白板草图变成可运行界面的演示","文章转述 OpenAI 团队的旅行应用案例：把白板草图拍照给 Codex，再用自然语言说明三维地球、导航和响应式要求，生成可以体验的界面。",["优设网 · 演示拆解","https://www.uisdc.com/codex-design-workflow"]],
+  ["09-18","sidebar","system","media","Help Scout 用 design.md 保留设计判断","Sidebar 推荐的案例介绍设计师怎样把团队的设计原则写入 design.md，反复评估 Agent 生成结果，并对齐 Figma 和 React 组件。日期是 Sidebar 收录日期。",["Sidebar 推荐 · Buzz Usborne 原文","https://buzzusborne.com/work/designing-with-ai/"]],
+  ["09-18","nng","ix","off","NN/g 拆解 Agent 上下文的三种作用","文章从 Agent 的任务过程解释上下文作用，帮助设计者判断何时补充目标、必要线索和限制，再观察 Agent 如何使用信息。",["NN/g","https://www.nngroup.com/articles/3-agent-context-roles/"]],
+  ["09-18","woshipm","ix","media","人人都是产品经理观察 Claude 的统一工作入口","文章记录 Claude 如何从同一对话发起长任务、生成文档和展示演示稿，并加入对文档的协作与评论。",["人人都是产品经理","https://www.woshipm.com/ai/6466123.html"]],
+  ["09-12","woshipm","study","media","对话框之后，AI 产品还需要什么交互","作者梳理 OpenAI 产品设计负责人的访谈，记录对话如何承接意图，以及可操作结果、写作界面和专门的工作空间如何帮助用户继续推进。",["人人都是产品经理 · 访谈整理","https://www.woshipm.com/ai/6463881.html"]],
+  ["09-11","nng","study","off","NN/g 用 AI 原型提前测试复杂交互","NN/g 汇集筛选器和保单编辑的案例，说明可运行原型如何让研究者更早看到多状态交互和非确定性输出。文章也区分了案例观察和普遍结论。",["NN/g","https://www.nngroup.com/articles/test-earlier-with-ai/"]],
+  ["09-09","smashing","ix","media","Smashing 探索以用户意图为起点的 AI 界面","Carrie Webster 讨论部分任务如何从点击菜单、填表转向直接表达目标，并讨论界面仍需让使用者理解系统在做什么、保留必要的干预方式。",["Smashing Magazine · 作者原文","https://www.smashingmagazine.com/2026/09/death-button-why-best-interface-is-no-interface/"]],
 ];
+
 
 const empty = m => ({
   h1: `${m} 月，<mark>没有收录到可核验的新动态</mark>`,
@@ -39,30 +79,53 @@ const empty = m => ({
 });
 
 const REPORT = {
-  11: {
-    partial: true,
-    h1: '11 月至今，设计 Agent <mark>走进画布和发布流程</mark>',
-    lead: '截至 11 月 30 日共 9 条：Figma Agent 进入 FigJam 和 Slides，3D 变换对 Full 席位开放测试；Framer Agent 能在对话里调设计控件、生成图片和着色器，并加上可自己运行的工作流和 Slack。Lovable 用草稿并行试方案。Astryx 以设计系统技能进入 v0。NN/g 比较了研究材料怎么交给生成模型，并讨论研究如何跟上变快的发布。完整月报在 11 月 30 日 18:00 生成。',
+  12: {
+    h1: '12 月进行中，<mark>代码进入创意制作，Agent 协作进入日常</mark>',
+    lead: '截至 12 月 2 日共收录 6 条。优设分享用 Remotion 做动画的流程并实测视频声音处理，人人都是产品经理拆解代码生成的交互演示，Sidebar 关注如何与 Agent 协作。Figma 发布团队协作研究，Creative Bloq 关注 AI 广告的质量争议。',
     sum: {
-      ix: 'Figma Agent 进入 FigJam 和 Slides，可用连接器带入设计文件和研究笔记；Framer Agent 在对话里给出间距、颜色、字体等设计控件。',
-      visual: 'Figma 3D 变换开放测试，对应 CSS，可用 Motion 做关键帧；Framer Agent 能生成图片和着色器，并让图片作为着色器输入。',
-      study: 'NN/g 的两个设计任务里，综合后的发现和建议比原始用户评论平均多满足 8.4 个百分点的评分项。',
-      tool: 'Framer 的 Automations 可在发布或表单提交后自己运行，Slack 里也能改站点；Lovable 草稿整份复制应用，接受并发布后才影响线上。',
-      system: 'Astryx 作为 v0 的设计系统技能，把指引、组件、示例和模板放进生成时的上下文。',
-      field: 'NN/g 提出 research-in-the-loop：由研究定出每次发布必须测量什么，以及能帮助团队发现什么。',
+      visual: 'Remotion 动画与浏览器演示都用代码保留了可编辑的画面结构，分别用于知识讲解和交互呈现。',
+      tool: '优设用 Seed Audio 测试视频翻译和分轨。Sidebar 关注协作约定和模型依赖。',
+      field: 'Figma 讨论协作中的 AI 质量，Creative Bloq 讨论生成式广告遭遇的质量质疑。',
+    },
+  },
+  11: {
+    h1: '11 月，<mark>Agent 进入设计交付，验证也进入流程</mark>',
+    lead: '11 月共收录 20 条，设计工具和工作流最集中。Figma、Framer、Lovable 和 Firefly 扩展了从画布、原型到发布的做法。NN/g 与 Smashing 的原文讨论了研究材料如何交给 AI、设计方案需不需要 AI，以及无障碍测试如何跟上交付。',
+    sum: {
+      ix: 'Figma Agent 进入 FigJam 和 Slides，Framer 在对话内显示设计控件，Smashing 讨论流式聊天如何照顾辅助技术用户。',
+      visual: 'Figma 开放 3D 变换测试，Framer 生成图片和着色器。Creative Bloq 观察生成式工具如何影响繁复装饰风格。',
+      study: 'NN/g 在两个设计任务中比较了综合研究与原始评论。Smashing 的四问自查把复核开销和长期识错能力纳入评估。',
+      tool: 'Figma 用 Specs 汇集上下文、用代码图层对比原型，Framer 支持定时或事件触发的自动化，Lovable 用草稿并行试方案。',
+      system: 'Figma 支持按工作区分发模板和技能，Astryx 在 v0 提供组件与规范，Automattic 用技能编码设计写作指导。',
+      field: 'NN/g 提出由研究为每次发布明确测量目标和待验证的问题。',
     },
   },
   10: {
-    h1: '10 月，外部 Agent <mark>开始改 Framer 站点</mark>',
-    lead: '10 月收录 1 条。10 月 22 日 Framer 推出 MCP，Codex、Claude Code、Cursor 等工具可以连接 Framer，在画布上改页面、管理 CMS 并发布站点。',
+    h1: '10 月，<mark>给 Agent 上下文，也给团队验证方法</mark>',
+    lead: '10 月共收录 10 条。Figma 讨论怎么向 Agent 提供设计规范，NN/g 记录 UX 从业者的用法和阻力，Framer 让外部 Agent 直接进入站点编辑工作流。',
     sum: {
-      tool: 'Framer MCP 让外部编程 Agent 在画布上工作、管理 CMS 内容并发布站点，桌面和手机上的 AI 工具都可以连接。',
+      ix: '面向任务的 Agent 围绕用户意图组织交互，让执行过程和任务结果成为体验的一部分。',
+      visual: '优设梳理 Figma Motion 中的样式复用、时间轴音频、文字动画和 Lottie 导出。',
+      study: 'NN/g 调查了 521 名 UX 从业者，输出质量和数据隐私是常见阻力。',
+      tool: 'Framer MCP 开放画布与 CMS 等操作。Figma 官方社区公布生成式插件与着色器的发布和互动能力。',
+      system: 'Figma 分享如何让 Agent 使用组件与规范，NN/g 观察到重度用户会限制上下文的项目适用范围。',
+      field: '多篇原文讨论了如何保持 UX 验证、让一线参与 AI 试点，以及创作者对工具控制权的关注。',
     },
   },
-  9: empty(9),
+  9: {
+    h1: '9 月，<mark>用可运行原型提早验证复杂交互</mark>',
+    lead: '9 月补录 8 条。NN/g 与 Smashing 讨论以意图为起点的交互、Agent 上下文和原型验证。中文案例观察 Claude 的工作入口和 Codex 草图原型，另有 Help Scout 的设计系统实践与 CorelDRAW 的矢量生成体验。',
+    sum: {
+      ix: '从用户意图到 Agent 上下文，多篇原文关注交互如何转向委托、反馈和可干预的任务过程。',
+      visual: 'CorelDRAW 的文本转矢量更新保留了颜色、形状和独立元素的编辑能力。',
+      study: 'NN/g 用筛选器与保单编辑展示怎样在上线前测试复杂状态，访谈整理则对照了聊天之外的工作空间。',
+      tool: '优设的旅行应用案例展示用白板照片和自然语言建立可运行原型。',
+      system: 'Help Scout 的设计师通过重复评估完善 design.md，并对齐 Figma 和 React 组件。',
+    },
+  },
   8: empty(8),
   7: empty(7),
 };
 
-return { NOW: '2026-11-30', START: '2026-07-01', U, REPORT };
+return { NOW: '2026-12-02', START: '2026-07-01', U, REPORT };
 })();
