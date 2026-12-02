@@ -80,6 +80,7 @@
                 <div><span>年报</span><b class="num">12 月 31 日 18:00</b></div>
               </div>
             </div>
+            <div class="block" id="subscription-sources" hidden></div>
           </section>
         </div>
       </div>
@@ -96,6 +97,14 @@
 <script>
 const { FULL, FULL_END, TODAY, SP, subHits, D, P, ORDER, T, U, esc, inMonth, logoHTML, tagHTML, modal, val, checked, toast, store } = CW;
 CW.side('subscribe');
+
+if (SP.SUBSCRIPTION_SOURCES) {
+  const sources = document.getElementById('subscription-sources');
+  sources.innerHTML = `<div class="block-title"><h2>资讯来源<small>${SP.SUBSCRIPTION_SOURCES.length} 个</small></h2></div>
+    <div class="list-plain">${SP.SUBSCRIPTION_SOURCES.map(([name, url, scope]) =>
+      `<div><a class="link" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)}<svg class="i" style="width:14px;height:14px" aria-hidden="true"><use href="#i-out"/></svg></a><span>${esc(scope)}</span></div>`).join('')}</div>`;
+  sources.hidden = false;
+}
 
 const K = { rt: ['实时动态', 'blue', '有新动态时'], daily: ['每日汇总', '', '每天 10:00'], mon: ['月报', 'sig', '每月最后一天 18:00'], year: ['年报', 'sig', '12 月 31 日 18:00'] };
 const SEED = SP.SEED; /* 每个空间一套示意订阅，见 spaces.js */

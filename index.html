@@ -18,19 +18,10 @@
       <div class="actions">
         <button class="btn" id="btn-push"><svg class="i"><use href="#i-send"/></svg>推送到飞书</button>
         <button class="btn primary" id="btn-crawl"><svg class="i"><use href="#i-refresh"/></svg>立即抓取</button>
-        <a class="btn" id="reading-archive" href="feed.html?s=ai-design" hidden>历史动态<svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a>
       </div>
     </header>
 
     <div class="content">
-      <section class="panel reading" aria-labelledby="reading-title" id="reading" hidden>
-        <div class="panel-head">
-          <h1 id="reading-title">设计资讯与学习网站</h1>
-          <span class="note" id="reading-count"></span>
-        </div>
-        <div class="reading-grid" id="reading-grid"></div>
-      </section>
-
       <section class="hero" aria-label="本月结论">
         <div>
           <h1 id="h1"></h1>
@@ -90,34 +81,12 @@ const { SP, D, P, ORDER, T, U, esc, inMonth, feedHTML, logoHTML, toast, busy, pu
 document.getElementById('src-note').textContent = SP.srcNote;
 CW.side('index');
 
-if (SP.READING) {
-  document.getElementById('reading-grid').innerHTML = SP.READING.map(([topic, sites]) => `
-    <section class="reading-topic">
-      <h2>${esc(topic)}</h2>
-      <ul>${sites.map(([name, region, url, description]) => `
-        <li><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" class="reading-link">
-          <span class="reading-name">${esc(name)}</span>
-          <span class="reading-region">${esc(region)}</span>
-          <svg class="i" aria-hidden="true"><use href="#i-out"/></svg>
-          <small>${esc(description)}</small>
-        </a></li>`).join('')}</ul>
-    </section>`).join('');
-  const count = SP.READING.reduce((total, [, sites]) => total + sites.length, 0);
-  document.getElementById('reading-count').textContent = `${count} 个中外资源`;
-  document.getElementById('reading').hidden = false;
-  document.getElementById('reading-archive').hidden = false;
-  document.getElementById('btn-crawl').hidden = true;
-}
-
 /* 首页展示最新的月份（11 月，进行中）；和上个月比同期（1 日到今天），不拿半个月比整月 */
 const M = D.MONTHS[0], R = D.REPORT[M], LIVE = !!R.partial;
 const TODAY = +D.NOW.slice(8), LAST = new Date(2026, M, 0).getDate();
 const idx = inMonth(M), prevAll = inMonth(M - 1);
 const prev = LIVE ? prevAll.filter(i => +U[i][0].slice(3) <= TODAY) : prevAll;
 const off = idx.filter(i => U[i][3] === 'off').length;
-const research = SP.key === 'ai-design'
-  ? idx.filter(i => U[i][3] === 'off' && ['nng', 'shape'].includes(U[i][1])).length
-  : 0;
 const delta = idx.length - prev.length;
 
 document.getElementById('h1').innerHTML = R.h1;
@@ -128,7 +97,7 @@ document.getElementById('kpis').innerHTML = `
   <div class="kpi"><div class="kpi-value num">${ORDER.length}</div><div class="kpi-label">关注竞品</div></div>
   <div class="kpi"><div class="kpi-value num">${U.length}</div><div class="kpi-label">累计收录 · 7 月起</div></div>
   <div class="kpi"><div class="kpi-value num">${idx.length}<sup${delta < 0 ? ' class="down"' : ''}>${delta > 0 ? '+' : delta < 0 ? '−' : '±'}${Math.abs(delta)}</sup></div><div class="kpi-label">${M} 月新增 · 较 ${M - 1} 月${LIVE ? '同期' : ''} ${prev.length} 条</div></div>
-  <div class="kpi"><div class="kpi-value num">${off - research}</div><div class="kpi-label">${M} 月来自${SP.READING ? '厂商一手发布' : '官方日志'}</div></div>`;
+  <div class="kpi"><div class="kpi-value num">${off}</div><div class="kpi-label">${M} 月来自官方日志</div></div>`;
 
 /* 图例与主题计数：按当月条数排序 */
 const tCount = t => idx.filter(i => U[i][2] === t).length;
@@ -183,15 +152,10 @@ document.getElementById('bars-title').innerHTML = `${M} 月主题分布<small>${
 document.getElementById('bars').innerHTML = themes.map(t => `
   <div class="bar"><span>${T[t][0]}</span><div class="bar-track"><div class="bar-fill" style="width:${tCount(t) / max * 100}%;background:${T[t][1]}"></div></div><span class="num">${tCount(t)}</span></div>`).join('');
 document.getElementById('src-title').innerHTML = `来源构成<small>${M} 月 ${idx.length} 条</small>`;
-const sourceCounts = [
-  [SP.READING ? '厂商博客与发布说明' : '厂商官方更新日志', off - research, 'var(--ok)'],
-  ...(SP.READING ? [['设计研究与方法', research, 'var(--accent)']] : []),
-  ['媒体与发布会报道', idx.length - off, '#b9bccb'],
-];
-document.getElementById('stack').innerHTML = sourceCounts.filter(([, count]) => count)
-  .map(([, count, color]) => `<span style="flex:${count};background:${color}"></span>`).join('');
-document.getElementById('src-list').innerHTML = sourceCounts.map(([label, count, color]) =>
-  `<div><i style="background:${color}"></i>${label}<b class="num">${count}</b></div>`).join('');
+document.getElementById('stack').innerHTML = `<span style="flex:${off};background:var(--ok)"></span><span style="flex:${idx.length - off};background:#b9bccb"></span>`;
+document.getElementById('src-list').innerHTML = `
+  <div><i style="background:var(--ok)"></i>厂商官方更新日志<b class="num">${off}</b></div>
+  <div><i style="background:#b9bccb"></i>媒体与发布会报道<b class="num">${idx.length - off}</b></div>`;
 const strip = h => h.replace(/<[^>]+>/g, '').replace(/^\d+ 月[^，]*，/, '');
 document.getElementById('reports').innerHTML = [M, M - 1].map(m => `
   <a class="report-link" href="monthly.html#m${m}"><span><span class="serif">2026 年 ${m} 月月报${D.REPORT[m].partial ? '<span class="kind" style="margin-left:6px;vertical-align:1px">进行中</span>' : ''}</span><small>${inMonth(m).length} 条 · ${strip(D.REPORT[m].h1)}</small></span><svg class="i" style="color:var(--ink-3)"><use href="#i-right"/></svg></a>`).join('');

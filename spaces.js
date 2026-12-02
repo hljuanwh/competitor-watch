@@ -195,36 +195,6 @@ const META = {
   /* ---------------- AI 设计 ---------------- */
   'ai-design': {
     key: 'ai-design', av: '设', name: 'AI 设计', desc: 'AI 交互模式、视觉趋势、产品设计分析与设计工具',
-    READING: [
-      ['设计趋势', [
-        ['优设 · 设计周刊', '中文', 'https://www.uisdc.com/tag/%E8%AE%BE%E8%AE%A1%E5%91%A8%E5%88%8A', '看品牌改版、新字体和设计工具，每期可按主题挑着读。'],
-        ['It’s Nice That', '海外', 'https://www.itsnicethat.com/graphic-design', '看平面、字体和出版设计的新作，了解设计师如何形成各自的风格。'],
-        ['Codrops', '海外', 'https://tympanus.net/codrops/category/articles/', '看创意网页、滚动动效和 3D 交互，有演示和实现拆解。'],
-        ['Sidebar · AI', '海外', 'https://sidebar.io/category/ai/hjSk5zzZkcKSjNJvs', '浏览 Sidebar 编辑精选的 AI 设计、协作和工具文章。'],
-        ['Creative Bloq · AI', '海外', 'https://www.creativebloq.com/ai', '关注 AI 艺术、广告案例和创意行业争议。'],
-      ]],
-      ['视觉风格', [
-        ['站酷 · 发现', '中文', 'https://www.zcool.com.cn/discover', '看国内设计师的品牌、包装、IP 和动效项目。'],
-        ['The Brand Identity', '海外', 'https://the-brandidentity.com/', '看品牌团队如何把字体、色彩和图形用到包装、空间与数字触点。'],
-        ['Memorables', '海外', 'https://memorabl.es/inspiration', '按视觉风格、界面控件和动效浏览案例，每项作品都有出处。'],
-        ['古田路9号 · AIGC', '中文', 'https://wx.gtn9.com/Brand_List.aspx?categoryid=616&categoryname=AIGC', '查品牌视觉与 AIGC 作品。该分类页不提供可直接核实的发布日期。'],
-      ]],
-      ['AI 设计实战', [
-        ['AI × 设计学习中心', '中文', 'https://aixdesign.kens-toolbox.com/zh/learn/design-with-ai', '按研究、构思、原型和验证等阶段找工具、模板和可跟做的方法。'],
-        ['Into Design Systems', '海外', 'https://www.intodesignsystems.com/blog', '看设计师如何把组件、Figma 和 AI 接到工作流里，从想法做成原型。'],
-        ['AI in Design Report', '海外', 'https://stateofaidesign.com/', '从 Linear、Shopify、Stripe 的访谈看团队怎样把 AI 用到日常设计中。'],
-        ['Figma Blog', '海外', 'https://www.figma.com/blog/', '看 Figma 的 AI 功能发布和设计团队的实战流程。'],
-        ['优设网 · AIGC', '中文', 'https://www.uisdc.com/tag/aigc', '看 AI 生图、动效、原型和交付的实操案例。'],
-        ['优设 AI 工具导航', '中文', 'https://hao.uisdc.com/ai/', '按绘画、UI 设计、Agent 和 Skills 查找工具。'],
-      ]],
-      ['AI 产品交互', [
-        ['人人都是产品经理 · AI', '中文', 'https://www.woshipm.com/category/ai', '读中文 AI 产品拆解，关注生成式界面、对话和 Agent 工作流。'],
-        ['The Shape of AI', '海外', 'https://www.shapeof.ai/', '用实际产品截图对照常见交互，查找输入引导、结果呈现等模式。'],
-        ['Microsoft HAX Toolkit', '海外', 'https://www.microsoft.com/en-us/haxtoolkit/design-patterns/', '查 AI 出错、结果不确定或需要用户纠正时，界面可以怎样反馈。'],
-        ['NN/g · AI 专题', '海外', 'https://www.nngroup.com/topic/ai/', '看 AI 界面、生成式原型和用户研究方法，有实验条件和结果可参考。'],
-        ['Smashing Magazine · AI', '海外', 'https://www.smashingmagazine.com/category/ai/', '看 AI 功能立项、无障碍交互和设计工作的实践方法。'],
-      ]],
-    ],
     unit: '主体',
     P: {
       figma:   { name: 'Figma',        mark: 'Fg', cls: 'l-figma' },
@@ -242,10 +212,9 @@ const META = {
       uisdc:    { name: '优设网',           mark: '优', cls: 'l-mj' },
       woshipm:  { name: '人人都是产品经理', mark: 'PM', cls: 'l-framer' },
       cbloq:    { name: 'Creative Bloq',    mark: 'CB', cls: 'l-lovable' },
-      uinav:    { name: '优设 AI 工具导航', mark: '导', cls: 'l-shape' },
-      gtn9:     { name: '古田路9号',        mark: '9',  cls: 'l-apple' },
     },
-    ORDER: ['figma', 'framer', 'lovable', 'v0', 'nng', 'linear', 'mj', 'apple', 'gdesign', 'shape', 'smashing', 'sidebar', 'uisdc', 'woshipm', 'cbloq', 'uinav', 'gtn9'],
+    CONFIG_ORDER: ['figma', 'framer', 'lovable', 'v0', 'nng', 'linear', 'mj', 'apple', 'gdesign', 'shape'],
+    ORDER: [...['figma', 'framer', 'lovable', 'v0', 'nng', 'linear', 'mj', 'apple', 'gdesign', 'shape'], 'smashing', 'sidebar', 'uisdc', 'woshipm', 'cbloq'],
     T: {
       ix:     ['交互模式', V.inline, 'AI 出现在画布、对话、草稿或协作流程里的方式，以及人在哪一步确认。'],
       visual: ['视觉趋势', V.deck,   '图像、三维、着色器和动效等视觉生成与表现的变化。'],
@@ -276,7 +245,7 @@ const META = {
       ['Midjourney 公告', 'https://www.midjourney.com/updates/announcements'],
     ],
     SRC: [
-      ['Figma 博客', 'figma', 'Figma · 官方', null, 'https://www.figma.com/blog/'],
+      ['Figma 博客', 'figma', 'Figma · 官方'],
       ['Figma 发布说明', 'figma', 'Figma · 官方'],
       ['Framer 更新日志', 'framer', 'Framer · 官方'],
       ['Lovable 博客', 'lovable', 'Lovable · 官方'],
@@ -284,21 +253,26 @@ const META = {
       ['v0 更新日志', 'v0', 'Vercel · v0 · 官方'],
       ['Vercel 更新日志', 'v0', 'Vercel · v0 · 官方'],
       ['Linear 更新日志', 'linear', 'Linear · 官方'],
-      ['NN/g · AI 专题', 'nng', 'NN/g · 研究', null, 'https://www.nngroup.com/topic/ai/'],
-      ['Shape of AI', 'shape', 'AI 交互模式库', null, 'https://www.shapeof.ai/'],
+      ['NN/g 文章', 'nng', 'NN/g · 官方'],
+      ['Shape of AI', 'shape', 'Shape of AI · 研究'],
       ['Google Design', 'gdesign', 'Google Design · 官方'],
       ['Apple Design', 'apple', 'Apple Design · 官方'],
       ['Midjourney 公告', 'mj', 'Midjourney · 官方'],
-      ['Smashing Magazine · AI', 'smashing', '设计实务与无障碍', null, 'https://www.smashingmagazine.com/category/ai/'],
-      ['Sidebar · AI', 'sidebar', '设计编辑精选', null, 'https://sidebar.io/category/ai/hjSk5zzZkcKSjNJvs'],
-      ['优设网 · AIGC', 'uisdc', '中文设计教程与资讯', null, 'https://www.uisdc.com/tag/aigc'],
-      ['人人都是产品经理 · AI', 'woshipm', '中文 AI 产品分析', null, 'https://www.woshipm.com/category/ai'],
-      ['Creative Bloq · AI', 'cbloq', '创意行业媒体', null, 'https://www.creativebloq.com/ai'],
-      ['优设 AI 工具导航', 'uinav', '工具目录', null, 'https://hao.uisdc.com/ai/'],
-      ['古田路9号 · AIGC', 'gtn9', 'AIGC 案例库', null, 'https://wx.gtn9.com/Brand_List.aspx?categoryid=616&categoryname=AIGC'],
       ['设计媒体检索', '', '全部主体 · 媒体'],
     ],
-    srcNote: '按历史动态中链接到的原文计数。研究文章包含 NN/g 等团队发表的研究与方法。',
+    srcNote: '官方来源：Figma 博客与发布说明、Framer 更新日志、Lovable 博客、v0 与 Vercel 更新日志、Linear 更新日志、NN/g、Shape of AI、Google Design、Apple Design。',
+    SUBSCRIPTION_SOURCES: [
+      ['NN/g · AI 专题', 'https://www.nngroup.com/topic/ai/', 'AI 界面与用户研究'],
+      ['Shape of AI', 'https://www.shapeof.ai/', '交互模式库'],
+      ['Smashing Magazine · AI', 'https://www.smashingmagazine.com/category/ai/', '产品设计与无障碍'],
+      ['Sidebar · AI', 'https://sidebar.io/category/ai/hjSk5zzZkcKSjNJvs', '设计精选'],
+      ['Figma Blog', 'https://www.figma.com/blog/', '官方发布与设计实战'],
+      ['优设网 · AIGC', 'https://www.uisdc.com/tag/aigc', '中文教程与设计资讯'],
+      ['人人都是产品经理 · AI', 'https://www.woshipm.com/category/ai', 'AI 产品与交互'],
+      ['Creative Bloq · AI', 'https://www.creativebloq.com/ai', '创意行业与视觉趋势'],
+      ['优设 AI 工具导航', 'https://hao.uisdc.com/ai/', '工具目录'],
+      ['古田路9号 · AIGC', 'https://wx.gtn9.com/Brand_List.aspx?categoryid=616&categoryname=AIGC', '品牌视觉案例库'],
+    ],
     SEED: [
       { id: 's1', av: '设', name: '设计观察', kind: 'group', size: 36, k: ['rt', 'mon'], ps: [], ts: [], on: true },
       { id: 's2', av: '交', name: '交互模式小组', kind: 'group', size: 14, k: ['rt'], ps: [], ts: ['ix', 'visual'], on: true },
@@ -345,6 +319,6 @@ for (const k of KEYS) {
   }
 }
 window.CW_SPACE = Object.assign({}, DATA[key], META[key]);
-window.CW_SPACE_LIST = KEYS.map(k => ({ key: k, av: META[k].av, name: META[k].name, desc: META[k].desc, unit: META[k].unit, comps: META[k].ORDER.length, srcs: META[k].SRC.length, total: (DATA[k] && DATA[k].U.length) || 0 }));
+window.CW_SPACE_LIST = KEYS.map(k => ({ key: k, av: META[k].av, name: META[k].name, desc: META[k].desc, unit: META[k].unit, comps: (META[k].CONFIG_ORDER || META[k].ORDER).length, srcs: META[k].SRC.length, total: (DATA[k] && DATA[k].U.length) || 0 }));
 window.CW_HEX = HEX;
 })();

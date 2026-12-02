@@ -127,5 +127,14 @@ const REPORT = {
   7: empty(7),
 };
 
-return { NOW: '2026-12-02', START: '2026-07-01', U, REPORT };
+const ANNUAL = {
+  lead: '截至 12 月 2 日已收录 44 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月初的新增内容集中在代码动画、交互演示和 Agent 协作。',
+  takeaways: [
+    ['从能生成，到能接进设计工作', 'Figma 用代码图层和 Specs 串起原型、计划与协作；Framer 把 Agent 接进画布、CMS 和发布流程。'],
+    ['设计系统开始直接服务 Agent', 'Help Scout 用 design.md 和对齐的 Figma、React 组件反复验证生成效果；Astryx 进入 v0，Figma 支持在工作区发布模板和技能。'],
+    ['验证成本决定 AI 功能是否值得做', 'NN/g 的实验里，先综合的研究资料比原始评论带来的设计更符合评分标准；Smashing 把复核成本和无障碍测试列为检查重点。'],
+  ],
+};
+
+return { NOW: '2026-12-02', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

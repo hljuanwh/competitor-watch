@@ -102,13 +102,14 @@ CW.side('annual');
 const NOWM = CW.CUR, COLLECTED = D.MONTHS.slice().reverse();
 document.getElementById('now').textContent = D.NOW;
 const cnt = m => inMonth(m).length;
-const total = U.length, full = [7, 8, 9, 10];
-const peak = full.reduce((a, m) => cnt(m) > cnt(a) ? m : a, 7);
+const total = U.length, full = COLLECTED.filter(m => !D.REPORT[m].partial);
+const peak = full.reduce((a, m) => cnt(m) > cnt(a) ? m : a, full[0] ?? NOWM);
+const monthsWithUpdates = COLLECTED.filter(m => cnt(m)).length;
 
-document.getElementById('lead').textContent = `年报在 12 月 31 日自动生成并推送。平台从 7 月开始收录，到 ${NOWM} 月 ${CW.DAY} 日共 ${total} 条动态，全部附原文链接。1–6 月平台还没上线，图上留空。`;
+document.getElementById('lead').textContent = D.ANNUAL?.lead || `年报在 12 月 31 日自动生成并推送。平台从 7 月开始收录，到 ${NOWM} 月 ${CW.DAY} 日共 ${total} 条动态，全部附原文链接。1–6 月平台还没上线，图上留空。`;
 document.getElementById('kpis').innerHTML = `
   <div class="kpi"><div class="kpi-value num">${total}</div><div class="kpi-label">2026 已收录</div></div>
-  <div class="kpi"><div class="kpi-value num">${COLLECTED.length}<sup class="down">/6</sup></div><div class="kpi-label">收录月份 · 7–12 月</div></div>
+  <div class="kpi"><div class="kpi-value num">${D.ANNUAL ? monthsWithUpdates : COLLECTED.length}<sup class="down">/6</sup></div><div class="kpi-label">${D.ANNUAL ? '有动态的月份' : '收录月份'} · 7–12 月</div></div>
   <div class="kpi"><div class="kpi-value num">${cnt(peak)}</div><div class="kpi-label">单月最多 · ${peak} 月</div></div>
   <div class="kpi"><div class="kpi-value num">${new Set(U.map(u => u[1])).size}<sup class="down">/${ORDER.length}</sup></div><div class="kpi-label">有过更新的竞品</div></div>`;
 
@@ -164,9 +165,9 @@ document.getElementById('miles').innerHTML =
 
 document.getElementById('btn-draft').onclick = e => busy(e.currentTarget, '起草中…', 1600, () => modal({
   title: '年报草稿预览', sub: `依据 7–${CW.FULL} 月 ${CW.FULL - 6} 份月报和 ${NOWM} 月已收录动态，正式版 12 月 31 日生成`, ok: '知道了', wide: true,
-  body: `<p class="note" style="margin:0 0 4px">下面是按已有月报拼出的骨架，年度判断要等 12 月数据齐了再写。</p>
+  body: `<p class="note" style="margin:0 0 4px">${esc(D.ANNUAL?.lead || '下面是按已有月报拼出的骨架，年度判断要等 12 月数据齐了再写。')}</p>
     <div class="list-plain">${D.MONTHS.slice().reverse().map(m => `<div><span><b>${m} 月</b> · ${D.REPORT[m].partial ? '进行中' : strip(D.REPORT[m].h1)}</span><span class="num">${cnt(m)} 条</span></div>`).join('')}</div>
-    <div class="list-plain" style="margin-top:6px">${themes.slice(0, 3).map(t => `<div><span>主线候选 · <b>${T[t][0]}</b></span><span class="num">${tc(t)} 条</span></div>`).join('')}</div>`,
+    ${D.ANNUAL ? `<ul>${D.ANNUAL.takeaways.map(([title, detail]) => `<li><b>${esc(title)}</b>。${esc(detail)}</li>`).join('')}</ul>` : `<div class="list-plain" style="margin-top:6px">${themes.slice(0, 3).map(t => `<div><span>主线候选 · <b>${T[t][0]}</b></span><span class="num">${tc(t)} 条</span></div>`).join('')}</div>`}`,
 }));
 document.getElementById('btn-export').onclick = () => toast(`已导出年报数据：${total} 条动态，${COLLECTED.length} 个月`);
 </script>
