@@ -239,7 +239,7 @@ function pushDialog(what) {
   modal({
     title: '推送到飞书', sub: what, ok: '推送',
     body: `<div class="check-list">${GROUPS.map(([g, n], i) => `<label class="check"><input type="checkbox" name="g" value="${g}"${i === 0 ? ' checked' : ''}><span>${g}</span><small>${n} 人</small></label>`).join('')}</div>
-      <p class="note">接收方为示意数据；真实环境里读取订阅设置中的飞书群。</p>`,
+      <p class="note">接收方来自当前空间的订阅预览。</p>`,
     onOk(f, err) { const g = checked(f, 'g'); if (!g.length) { err('至少选一个群'); return false; } toast(`已推送到 ${g.length} 个群`); },
   });
 }

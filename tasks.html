@@ -42,7 +42,7 @@
       <div class="cols">
         <section class="panel" aria-label="运行记录">
           <div class="panel-head">
-            <h2>运行记录<small id="runs-sub"></small><span class="demo">时间为示意</span></h2>
+            <h2>运行记录<small id="runs-sub"></small></h2>
             <div class="seg" role="group" aria-label="任务类型" id="f-type"><button data-v="" class="on">全部</button><button data-v="crawl">抓取</button><button data-v="write">撰写</button><button data-v="push">推送</button><button data-v="mon">月报</button></div>
           </div>
           <div class="table-wrap">
@@ -56,7 +56,7 @@
         <div class="aside">
           <section class="panel" aria-label="数据源">
             <div class="block">
-              <div class="block-title"><h2>数据源<small id="src-n">12 个</small><span class="demo">示意</span></h2><a class="link" href="config.html#sources">管理</a></div>
+              <div class="block-title"><h2>数据源<small id="src-n">12 个</small></h2><a class="link" href="config.html#sources">管理</a></div>
               <div id="sources"></div>
             </div>
             <div class="block">
@@ -102,7 +102,7 @@ function header() {
     ? `<span class="chip">1 个来源需处理</span>${BAD}连续 3 天超时`
     : `<span class="chip" style="background:var(--ok-soft);color:var(--ok)">全部正常</span>${N} 个来源都能正常读取`;
   document.getElementById('kpis').innerHTML = `
-    <div class="kpi"><div class="kpi-value num">${N}</div><div class="kpi-label">数据源<span class="demo">示意</span></div></div>
+    <div class="kpi"><div class="kpi-value num">${N}</div><div class="kpi-label">数据源</div></div>
     <div class="kpi"><div class="kpi-value num">${ok}</div><div class="kpi-label">运行正常</div></div>
     <div class="kpi"><div class="kpi-value num">${SRC.length - ok}</div><div class="kpi-label">需处理</div></div>
     <div class="kpi"><div class="kpi-value num">09:00</div><div class="kpi-label">下次抓取 · ${+shiftDay(1).slice(0, 2)} 月 ${+shiftDay(1).slice(3)} 日</div></div>`;
@@ -121,7 +121,7 @@ const STEPS = () => {
 };
 function flow(state = 'done', at = 5) {
   const [m, d] = LAST.split('-').map(Number);
-  document.getElementById('flow-title').innerHTML = state === 'run' ? `正在抓取<small>${CUR} 月 ${DAY} 日</small>` : `最近一次有新动态<small>${m} 月 ${d} 日</small><span class="demo">数量为示意</span>`;
+  document.getElementById('flow-title').innerHTML = state === 'run' ? `正在抓取<small>${CUR} 月 ${DAY} 日</small>` : `最近一次有新动态<small>${m} 月 ${d} 日</small>`;
   const st = document.getElementById('flow-st');
   st.className = 'st ' + (state === 'run' ? 'run' : 'ok');
   st.textContent = state === 'run' ? `第 ${Math.min(at + 1, 5)} 步 / 共 5 步` : '今天 09:00 已运行 · 没有新动态';

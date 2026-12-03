@@ -34,7 +34,7 @@
       <div class="scope-head" id="scope">
         <span class="av" id="scope-av">AI</span>
         <h2><span id="scope-name">AI 热门资讯</span> 的配置<small>下面的设置只影响这个空间。要配置别的空间，点上面的卡片切换过去。</small></h2>
-        <div class="scope-stats"><span><b class="num" id="k-comp">8</b><span id="k-unit">竞品</span></span><span><b class="num" id="k-topic">6</b>主题</span><span><b class="num" id="k-src">12</b>数据源<span class="demo">示意</span></span></div>
+        <div class="scope-stats"><span><b class="num" id="k-comp">8</b><span id="k-unit">竞品</span></span><span><b class="num" id="k-topic">6</b>主题</span><span><b class="num" id="k-src">12</b>数据源</span></div>
       </div>
 
       <div class="split">
@@ -62,7 +62,7 @@
             </div>
             <div class="table-wrap">
               <table class="table">
-                <thead><tr><th>竞品</th><th>来源<span class="demo" style="margin-left:6px">示意</span></th><th class="r">累计</th><th>最近一条</th><th>状态</th><th class="r"></th></tr></thead>
+                <thead><tr><th>竞品</th><th>来源</th><th class="r">累计</th><th>最近一条</th><th>状态</th><th class="r"></th></tr></thead>
                 <tbody id="comp"></tbody>
               </table>
             </div>
@@ -143,7 +143,7 @@ document.getElementById('scope-name').textContent = SP.name;
 document.getElementById('k-unit').textContent = SP.unit;
 const tile = x => {
   const cur = x.key === SP.key;
-  const body = `<div class="space-tile-head"><span class="av">${esc(x.av)}</span><b>${esc(x.name)}</b>${cur ? '<span class="kind off">当前</span>' : x.key ? '' : '<span class="demo">示意</span>'}</div>
+  const body = `<div class="space-tile-head"><span class="av">${esc(x.av)}</span><b>${esc(x.name)}</b>${cur ? '<span class="kind off">当前</span>' : ''}</div>
     <p>${esc(x.desc || '')}</p>
     <div class="space-tile-stats"><span><b class="num">${x.comps}</b>${esc(x.unit)}</span><span><b class="num">${x.total}</b>条动态</span><span><b class="num">${x.srcs}</b>来源</span></div>
     <div class="space-tile-foot">${cur ? '<span>正在配置</span><a class="link" href="#scope">看设置</a>' : x.key ? `<span>${x.total ? '7 月起收录' : ''}</span><span class="go">切换过去<svg class="i" style="width:14px;height:14px"><use href="#i-right"/></svg></span>` : '<span>等待首次抓取 · 明天 09:00</span>'}</div>`;

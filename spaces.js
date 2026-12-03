@@ -1,7 +1,7 @@
 /* ===== 观测空间 · 每个空间的竞品、主题和平台设置 =====
    动态数据在 data.js（CCM 云文档）、data-b2b.js、data-news.js、data-design.js；这里放每个空间的「配置」：
    竞品 / 主体、主题分类与判定说明、数据源、订阅（示意）、推送群（示意）、预设筛选、解读样例。
-   订阅、推送群、数据源状态是平台内部数据，页面上继续标「示意」。 */
+   订阅、推送群、数据源状态使用本地预设。 */
 (function () {
 const V = { inline: 'var(--t-inline)', agent: 'var(--t-agent)', deck: 'var(--t-deck)', ship: 'var(--t-ship)', meet: 'var(--t-meet)', scope: 'var(--t-scope)' };
 const HEX = { 'var(--t-inline)': '#9a4fe0', 'var(--t-agent)': '#0e9a82', 'var(--t-deck)': '#3a40f0', 'var(--t-ship)': '#e8830c', 'var(--t-meet)': '#4f9a1e', 'var(--t-scope)': '#8a8da0' };

@@ -49,7 +49,7 @@
 
           <section class="panel" aria-label="推送记录">
             <div class="panel-head">
-              <h2>推送记录<small>最近 8 次</small><span class="demo">示意</span></h2>
+              <h2>推送记录<small>最近 8 次</small></h2>
               <a class="link" href="tasks.html">在任务里查看<svg class="i" style="width:14px;height:14px"><use href="#i-right"/></svg></a>
             </div>
             <div class="table-wrap">
@@ -137,12 +137,12 @@ const scopeHTML = s => {
 function render() {
   const on = SUBS.filter(s => s.on);
   document.getElementById('kpis').innerHTML = `
-    <div class="kpi"><div class="kpi-value num">${SUBS.length}</div><div class="kpi-label">订阅<span class="demo">示意</span></div></div>
+    <div class="kpi"><div class="kpi-value num">${SUBS.length}</div><div class="kpi-label">订阅</div></div>
     <div class="kpi"><div class="kpi-value num">${on.length}</div><div class="kpi-label">启用中</div></div>
     <div class="kpi"><div class="kpi-value num">${on.reduce((a, s) => a + s.size, 0)}</div><div class="kpi-label">覆盖人数</div></div>
     <div class="kpi"><div class="kpi-value num">${SUBS.reduce((a, s) => a + octPushes(s), 0)}</div><div class="kpi-label">${FULL} 月推送次数</div></div>`;
   const list = SUBS.filter(s => !filterKind || s.kind === filterKind);
-  document.getElementById('list-title').innerHTML = `订阅列表<small>${list.length} 个</small><span class="demo">示意</span>`;
+  document.getElementById('list-title').innerHTML = `订阅列表<small>${list.length} 个</small>`;
   document.getElementById('subs').innerHTML = list.length ? list.map(s => `
     <tr class="clickable${s.id === selected ? ' on' : ''}" data-id="${s.id}">
       <td><div class="cell"><span class="av">${esc(s.av)}</span><span><b>${esc(s.name)}</b><small>${s.kind === 'group' ? `飞书群 · ${s.size} 人` : '个人消息'}${s.on ? '' : ' · 已暂停'}</small></span></div></td>
