@@ -96,7 +96,7 @@ function feedHTML(idx, opts) {
 /* ---------- 侧栏：与首页一致，只换选中项 ---------- */
 const NAV = [
   ['index',     '总览', 'i-grid',  'index.html'],
-  ['feed',      '动态', 'i-feed',  'feed.html', inMonth(CUR).length],
+  ['feed',      '动态', 'i-feed',  'feed.html'],
   ['monthly',   '月报', 'i-cal',   'monthly.html'],
   ['annual',    '年报', 'i-book',  'annual.html'],
   ['subscribe', '订阅', 'i-bell',  'subscribe.html'],
@@ -123,7 +123,7 @@ function side(active) {
       </div>
     </div>
     <nav class="nav">
-      ${NAV.map(([k, label, ico, href, n]) => `<a href="${href}"${k === active ? ' class="on" aria-current="page"' : ''}><svg class="i"><use href="#${ico}"/></svg>${label}${n ? `<span class="count num">${n}</span>` : ''}</a>`).join('')}
+      ${NAV.map(([k, label, ico, href]) => `<a href="${href}"${k === active ? ' class="on" aria-current="page"' : ''}><svg class="i"><use href="#${ico}"/></svg>${label}</a>`).join('')}
     </nav>
     <div class="side-foot"><span class="pulse"></span><div>数据截至 <b class="num">${D.NOW}</b><br>每条动态均附原始来源</div></div>`;
 
