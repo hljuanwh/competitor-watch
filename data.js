@@ -1,5 +1,6 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-11-30。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-09。全部是公开信息，每条附来源链接。
+   2026-12-09 补收 12-01 至 12-08 的 6 条，均读过原文或报道正文。
    2026-11-17 补收 11-16 的 1 条（Google Docs 对比 Word 文件）。
    7 月 15 条沿用 2026-11-07 检索结果；8–11 月 45 条于 2026-11-15 检索并逐条读过原文（含补查的 Google 8、9 月上中旬 7 条）。
    「官方」= 厂商自己的更新日志或博客；「媒体」= 新闻报道或转载（官方原文没能读到时使用）。
@@ -16,6 +17,13 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
+  /* ---------- 12 月（截至 12-09） ---------- */
+  ['12-08','google','inline','off','Google Pics 换用 Nano Banana 3，Slides 和 Docs 里也能分层改图','Google Pics 开始升级到 Nano Banana 3，新增分层编辑、一键去背景（透明背景）、单击移除或替换物体，以及可直接改用的灵感图库。独立的 Pics 应用和 Drive 集成都能用，大部分编辑功能也在 Slides 和 Docs 的集成里提供；新功能目前只有英文。面向 Business Standard/Plus、Enterprise Standard/Plus 和 Google AI Pro/Ultra 等版本。',gw('2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html')],
+  ['12-08','google','meet','off','Meet 的「帮我记笔记」和会议转写扩到 25 种语言，含中文','「帮我记笔记」（线上和线下会议）、会议转写和录像字幕的口语支持从 8 种扩到 25 种，新增简体和繁体普通话、多个阿拉伯语地区变体、欧洲葡萄牙语等。新语言只生成标准长度的笔记，「快速笔记」和「更长」选项仍限原来的 8 种语言。12 月 8 日起逐步推开。',gw('2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html')],
+  ['12-07','google','scope','off','Sheets 画布新增 28 种语言，含简体中文','用 Gemini 把表格数据做成交互式小应用的 Sheets 画布，此前只支持英文，现在扩到西班牙语、日语、韩语、简体中文等 28 种语言。用哪种语言描述，生成的标题、标签和控件就用哪种语言；日期、数字和货币按表格的区域设置显示，表格数据本身不翻译。创建和编辑受每人用量上限约束。',gw('2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html')],
+  ['12-04','google','ship','off','Google 幻灯片可以直接编辑客户端加密的 PowerPoint 文件','通过 Office 编辑，符合条件的客户可以在 Google 幻灯片里直接打开、查看、编辑并保存客户端加密的 .pptx 文件，文件保持原生格式，密钥仍由客户掌握。功能属于 CSE Office 互通测试计划，管理员可申请加入，已加入的组织直接可用。',gw('2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html')],
+  ['12-03','google','meet','off','Meet 会后自动生成带 AI 旁白的视频回顾','同时开启录制和「帮我记笔记」的会议，会由 Google Vids 生成一段短视频回顾，根据笔记和录像挑出关键片段并配 AI 旁白摘要。链接会放进会后邮件、日历活动、Chat 回顾和会议笔记文档；会议所有者可以在 Vids 里剪辑，回顾存进 Drive 并沿用录像的保留规则和共享权限。上线时只支持英文会议。',gw('2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html')],
+  ['12-01','notion','meet','off','Notion 推出内置会议记录 Notion Notetaker','每位成员都有内置在 Notion 里的会议记录助手：转写通话（也可以一个人录音），生成摘要和待办，适用于各种视频会议工具，可与日历同步自动开始，桌面版体验最好。官方强调这些转写、任务和项目会成为 Agent 的上下文，整理好的上下文也能让 Agent 少用 token。',NTN('12-01')],
   /* ---------- 11 月（截至 11-28） ---------- */
   ['11-24','claude','ship','off','Claude 可以把产物安装成 Mac 和 Windows 应用','在 Claude 桌面版里把产物装成独立应用，有自己的窗口和图标，改产物后应用会自动更新；可使用 Claude 和已连接的应用，调用计入套餐额度。权限分默认（仅浏览器能力）、应用权限和完全访问三档，每次更新后要重新授权。测试版向各档用户开放，需桌面版 6.28899.0 或更高；Team 默认开启但完全访问默认关闭，Enterprise 需所有者打开。Claude Docs、Slides 和 Sheets 不能这样安装。',['Claude 官方文章','https://claude.com/resources/articles/install-as-app']],
   ['11-20','ms','scope','off','Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.2','GPT-6.2 Sol 向符合条件的用户在 Copilot Chat、Cowork、Copilot Studio，以及 Excel、PowerPoint、Word 中全球推开；Astra 先在 Cowork 和 Studio 推开，Frontier 用户还能在 Chat 和这三款应用里使用。管理员可在 Microsoft 365 管理中心配置开放范围。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-2-sol-and-gpt-6-2-astra-in-microsoft-copilot/4574229']],
@@ -96,10 +104,19 @@ const U = [
 
 /* 月报：标题、导语、各主题小结（由 AI 根据当月动态写成，只用上面出现过的事实） */
 const REPORT = {
+  12: {
+    h1: '12 月至今，会议记录<mark>开始讲更多语言</mark>',
+    lead: '截至 12 月 9 日：Meet 的「帮我记笔记」和会议转写扩到 25 种语言，会后还能自动生成视频回顾；Notion 推出内置会议记录 Notetaker；Sheets 画布新增 28 种语言；Google Pics 换用 Nano Banana 3，Slides 和 Docs 里也能分层改图；Google 幻灯片可以直接编辑加密的 PowerPoint 文件。',
+    sum: {
+      inline: 'Google Pics 换用 Nano Banana 3，Slides 和 Docs 的集成里可以分层编辑、一键去背景和替换物体。',
+      ship: 'Google 幻灯片开放直接编辑客户端加密 .pptx 文件的测试。',
+      meet: 'Meet 的笔记和转写扩到 25 种语言并支持中文，会后可自动生成带 AI 旁白的视频回顾；Notion 推出内置 Notetaker。',
+      scope: 'Sheets 画布从只支持英文扩到 28 种语言，含简体中文。',
+    },
+  },
   11: {
-    partial: true,
     h1: '11 月至今，AI 做出的东西<mark>能直接拿走</mark>',
-    lead: '截至 11 月 28 日：Claude 可以把产物安装成 Mac 和 Windows 应用；加密的 Google 文档可以多人同时编辑；Meet 演示时可以直接把文档、表格和幻灯片的链接发给与会者；Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.2。完整月报在 11 月 30 日 18:00 生成。',
+    lead: '11 月：Claude 可以把产物安装成 Mac 和 Windows 应用；加密的 Google 文档可以多人同时编辑；Meet 演示时可以直接把文档、表格和幻灯片的链接发给与会者；Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.2。完整月报在 11 月 30 日 18:00 生成。',
     sum: {
       agent: 'Google 的 Gemini 技能在 Docs、Gmail、Slides、Drive、Chat 中上线，Sheets 和 Meet 暂不支持。',
       ship:  'Claude 可以把产物安装成 Mac 和 Windows 应用；加密的 Google 文档开放多人实时协作测试；Google Docs 可直接对比 .docx，并支持图注、交叉引用和图注目录；Sheets 画布可以单独发布为只读链接。',
@@ -156,7 +173,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-11-30', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
+return { NOW: '2026-12-09', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

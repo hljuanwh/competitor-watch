@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-02。此次补录范围：2026-09-02 至 2026-12-02。
+   截至 2026-12-09。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
    off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
    可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。 */
@@ -18,7 +18,17 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-02） ---------- */
+  /* ---------- 12 月（截至 12-09） ---------- */
+  ["12-08","framer","system","off","Framer 推出工作区技能，Agent 在所有项目里复用","技能写一次，Framer Agent 就能在整个工作区的所有项目里使用，不必逐个项目复制。技能可以设为始终生效或按需调用，适合放品牌规则、设计系统、语气和交付检查清单；管理员和编辑可在工作区设置里维护，也可以让 Agent 在任意项目里代为创建。",["Framer 更新日志","https://www.framer.com/updates/workspace-skills"]],
+  ["12-08","lovable","tool","off","Lovable 重做项目安全视图","新的安全视图把需要处理的问题集中展示：发布前先看标为严重的发现，每条都说明发现了什么、可能造成什么后果；开启自动修复后，Lovable 会在构建时尝试修复符合条件的数据库问题和有漏洞的依赖包。依赖页列出有已知问题的版本，可以让 Lovable 一起升级。",["Lovable 博客","https://lovable.dev/blog/redesigned-security-view"]],
+  ["12-08","smashing","system","media","Smashing：设计系统文档要写给 Agent 读","zeroheight 的 Luke 撰文引用调查：59% 的受访者说界面在设计系统之外被搭建，48% 的团队已运行 MCP 服务器，但只有 17% 认为文档「非常适合 AI 读取」。作者用自己做的 DS ARC 对数百个设计系统跑了约 1000 次测试，发现最常绊倒 Agent 的不是 MCP 等管道，而是文档写法：文档默认读者已经知道大部分答案，Agent 却只照字面理解。文章由 zeroheight 赞助。",["Smashing Magazine · 作者原文","https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/"]],
+  ["12-08","uisdc","field","media","优设复盘 App Store 年度大奖：AI 退居幕后","苹果 12 月 3 日公布 2026 年 App Store Awards，17 款作品获奖。作者通读获奖名单后总结 7 个设计趋势，其中之一是「AI 退居幕后」：在人人都能用 AI 快速做出 App 的这一年，获奖作品更多靠打磨细节，例如 Things 3 把开始日期和截止日期分开，隐藏当天无需处理的任务。",["优设网 · 作者分析","https://www.uisdc.com/apple-app-awards"]],
+  ["12-07","sidebar","field","media","Sidebar 精选：AI 时代的产品设计与 Google 新视觉语言","当期 AI 类精选包括 Harold Kim 的《Product design in an AI world》，作者把 AI 做的设计比作快时尚和速溶咖啡：生产时间压缩后，品味会转向无法量产的部分。另一篇来自 Google Design，介绍 Google 为 AI 时代统一视觉语言，涉及色相偏移的配色、动态图标和字体调整。日期是 Sidebar 收录日期。",["Sidebar · 12 月 7 日精选","https://sidebar.io/date/2026-12-07"]],
+  ["12-03","figma","system","off","Figma：Agent 用设计系统时怎样防止走样","Figma 博客文章指出，生成的代码可能看起来对，却丢掉了让设计系统可维护的连接，比如变体失去变量绑定、本该用 token 的颜色变成写死的值。作者把 Agent 比作不会提问的新工程师，只知道设计系统里写下来的东西；建议把组件状态和使用规则等决策分层写成文档，同一类问题反复纠正时就该补进上下文。",["Figma 博客","https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"]],
+  ["12-03","framer","tool","off","Framer 推出轮播效果，可在画布上直接做轮播","对任意 Stack 用 Framer Agent 或效果菜单添加轮播效果，自带分页、吸附、拖动和滑动交互。可以点 + 添加现成控件，也能把任意绝对定位的子图层改成自定义控件；内置变量和交互可用来设置激活状态、显示页码和切换幻灯片。",["Framer 更新日志","https://www.framer.com/updates/carousel-effect"]],
+  ["12-03","linear","tool","off","Linear 推出 Linear Documents","团队可以在计划、项目和 Agent 的上下文里写提案、规格和技术决策，用嵌套页面整理研究资料，并与 Linear Agent 或通过 MCP 接入的自有 Agent 协作；也可以用 MCP 连接现有文档工具，让 Linear Agent 帮忙迁移。同期 Automations（原 Loops）可先检查行为、调整指令再真正执行，Linear 的 MCP 连接也能限定到指定团队。",["Linear 更新日志","https://linear.app/changelog/2026-12-03-linear-documents"]],
+  ["12-02","framer","ix","off","Framer Agent 可以直接按评论修改","在评论上点「Apply with agent」，Framer Agent 就会照评论直接修改；评论也能交给 Automations、Slack Agent 和 MCP 客户端处理。评论同时支持添加图片、按分支筛选、自选邮件通知，并会实时同步、在合并分支时跟着走。",["Framer 更新日志","https://www.framer.com/updates/agent-friendly-comments"]],
+  ["12-02","figma","tool","off","Figma 介绍多人协作 Agent 沙箱的权限隔离","Figma 介绍如何为 Figma Make 和 Figma Agent 的多人协作沙箱做隔离：同一文件里多位编辑者和各自的 Agent 共同改画布和代码，而 Agent 会试遍它能拿到的凭据和接口，因此最小权限成了硬性要求。Figma 把每个 Agent 的权限限定得很窄、彼此隔离，并在沙箱之外的可信基础设施里执行授权。",["Figma 博客","https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/"]],
   ["12-02","uisdc","visual","media","优设作者开源 Remotion 动画制作流程","作者把知识讲解动画的画面、文案、声音和动效流程做成开源 Skill。文章示范如何按帧写 Remotion 动画、用组件复用镜头，并在代码难以表现真实质感时补入实拍素材。",["优设网 · 作者实践","https://www.uisdc.com/vibe-motion-workflow"]],
   ["12-02","uisdc","tool","media","优设实测 Seed Audio 1.5 的视频声音工作流","作者实测了视频翻译、声音分轨及对白、音效、配乐生成。文中也指出，音频翻译能保留不少原语气，但模型不会同步调整画面口型。",["优设网 · 作者实测","https://www.uisdc.com/seed-audio-review"]],
   ["12-02","sidebar","tool","media","Sidebar 精选：如何与 Agent 协作","Sidebar 当期精选收录了 Agenti-quette 和一篇把模型视为项目依赖的文章。前者聚焦与 Agent 协作的做法，后者提醒团队关注模型版本不透明和停用时间。日期是 Sidebar 收录日期。",["Sidebar · 12 月 2 日精选","https://sidebar.io/date/2026-12-02"]],
@@ -81,16 +91,18 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '12 月刚开始，有两个案例已经可以跟着做。一段是用代码做的知识动画，另一份是在浏览器里运行的演示稿。它们都保留了文字、画面和动效的结构，适合那些内容经常要改、下一期还想复用的项目。',
+    lead: '12 月刚开始，有两个案例已经可以跟着做。一段是用代码做的知识动画，另一份是在浏览器里运行的演示稿。它们都保留了文字、画面和动效的结构，适合那些内容经常要改、下一期还想复用的项目。之后一周，Framer、Figma 和 Smashing 的更新集中在让 Agent 读懂设计系统、照评论直接修改。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
       ['换配音时，给口型留一次复核', '优设拿真实素材测试了 Seed Audio 的翻译和分轨。要做外语版本，可以先挑一段有清晰口型的对白，分开检查译文、配音和画面是否对得上，再决定这种流程能替你省掉哪一段剪辑。', ['https://www.uisdc.com/seed-audio-review']],
     ],
     sum: {
+      ix: 'Framer Agent 可以直接按评论修改页面。',
+      system: 'Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
       visual: 'Remotion 动画与浏览器演示都用代码保留了可编辑的画面结构，分别用于知识讲解和交互呈现。',
-      tool: '优设用 Seed Audio 测试视频翻译和分轨。Sidebar 关注协作约定和模型依赖。',
-      field: 'Figma 讨论协作中的 AI 质量，Creative Bloq 讨论生成式广告遭遇的质量质疑。',
+      tool: '优设用 Seed Audio 测试视频翻译和分轨。Sidebar 关注协作约定和模型依赖。Framer 上线轮播效果，Lovable 重做安全视图，Linear 推出文档；Figma 介绍 Agent 沙箱的权限隔离。',
+      field: 'Figma 讨论协作中的 AI 质量，Creative Bloq 讨论生成式广告遭遇的质量质疑；优设从 App Store 年度大奖里看到「AI 退居幕后」。',
     },
   },
   11: {
@@ -138,7 +150,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 2 日已收录 44 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月初的新增内容集中在代码动画、交互演示和 Agent 协作。',
+  lead: '截至 12 月 9 日已收录 54 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月的新增内容集中在代码动画、交互演示、Agent 协作，以及写给 Agent 读的设计系统文档。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma 用代码图层和 Specs 串起原型、计划与协作；Framer 把 Agent 接进画布、CMS 和发布流程。'],
     ['设计系统开始直接服务 Agent', 'Help Scout 用 design.md 和对齐的 Figma、React 组件反复验证生成效果；Astryx 进入 v0，Figma 支持在工作区发布模板和技能。'],
@@ -146,5 +158,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-02', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-09', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

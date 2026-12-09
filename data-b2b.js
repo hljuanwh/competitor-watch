@@ -1,5 +1,6 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-11-30。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-09。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   2026-12-09 补收 12-01 至 12-08 的 8 条，均读过原文或报道正文。
    「官方」= 厂商自己的博客、新闻稿或更新日志；「媒体」= 新闻报道、转载，或发布说明的第三方索引（官方页面无法直接读取时使用）。
    和「CCM 云文档」空间重叠的条目（Notion、Google、微软等）沿用那边已核实的文字和来源。
    没检索到可核实发布的月份如实留空：钉钉 9 月以外、Slack 9 月以外、企业微信 8 月（报道页无法打开，未收）。 */
@@ -19,6 +20,15 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
+  /* ---------- 12 月（截至 12-09） ---------- */
+  ['12-08','chatgpt','connect','off','ChatGPT Business 上线房产经纪插件 Real Estate Agent','住宅房产团队可以在 ChatGPT Business 里用 Real Estate Agent 插件写房源和营销材料、调研物业、准备客户跟进、整理交易截止日期。Standard 和 Premium 工作区的网页版和桌面版可用，访问受工作区插件和应用设置控制，部分流程需要成员连接受支持的服务商账号。',['ChatGPT Business 发布说明','https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes']],
+  ['12-08','chatgpt','agent','off','ChatGPT 的 dot 有了自己的邮箱，Enterprise 默认关闭','可以给 dot 设一个专属邮箱：转发邮件或附件、抄送 dot 并说明要它做什么，它会回信和同步进展，不需要把自己的收件箱连到 ChatGPT，dot 只响应本人的邮件和指令。向 Pro 和 Business 全球推开；Enterprise 在预览期默认关闭，管理员可在工作区设置里打开。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-03','feishu','agent','media','豆包工作「AI 同事」向全部飞书企业客户开放','由 9 月的「豆包工作伙伴」升级更名而来：AI 同事在飞书里有姓名、部门和直属上级，须经管理员同意，并经直属上级和部门负责人审批后才上岗。它可在群聊里被 @ 接任务、跨群对齐进度、读写云文档和多维表格，授权后还能进入业务系统查数、填台账、走审批；涉密群可开启群信息隔离。开通赠送 14 天免费试用额度。',['量子位','https://www.qbitai.com/2026/12/514978.html']],
+  ['12-03','google','know','off','Meet 会后自动生成带 AI 旁白的视频回顾','同时开启录制和「帮我记笔记」的会议，会由 Google Vids 生成一段短视频回顾，根据笔记和录像挑出关键片段并配 AI 旁白摘要。链接会放进会后邮件、日历活动、Chat 回顾和会议笔记文档；会议所有者可以在 Vids 里剪辑，回顾存进 Drive 并沿用录像的保留规则和共享权限。上线时只支持英文会议。',gw('2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html')],
+  ['12-02','chatgpt','govern','off','ChatGPT Work 和 dot 可用 1Password 登录网站，密码不给模型看','Business 工作区成员可以连接个人 1Password 密码库，在 ChatGPT Work 需要登录网站时（包括 dot 请求登录时）选择并批准使用已存的登录信息，密码不会展示给 AI 模型。可在登录提示时连接，也可在 设置 > 密码 中连接。',['ChatGPT Business 发布说明','https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes']],
+  ['12-01','m365','connect','off','Copilot 联合连接器可以在第三方服务里新建、修改和删除内容','此前联合型 Copilot 连接器只能实时读取第三方数据；12 月 1 日的发布说明称，Microsoft 365 Copilot 现在可以在 Copilot Chat 里直接对第三方服务执行新建、更新和删除，以用户自己的账号操作，每次执行前需用户确认。管理员可在 Microsoft 365 管理中心停用不合规的连接器。',['Microsoft 365 Copilot 发布说明','https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes']],
+  ['12-01','m365','agent','off','Planner 基础计划也能和 Planner Agent 对话','Planner 的基础计划加入内置的 Agent 聊天：可以用自然语言问「这周有哪些任务到期」，自动找出相关任务，并在计划里直接管理任务；此前基础计划里这一功能受限或不可用。Windows 和网页版可用。',['Microsoft 365 Copilot 发布说明','https://learn.microsoft.com/en-us/microsoft-365/copilot/release-notes']],
+  ['12-01','notion','know','off','Notion 推出内置会议记录 Notion Notetaker','每位成员都有内置在 Notion 里的会议记录助手：转写通话（也可以一个人录音），生成摘要和待办，适用于各种视频会议工具，可与日历同步自动开始，桌面版体验最好。官方强调这些转写、任务和项目会成为 Agent 的上下文，整理好的上下文也能让 Agent 少用 token。',NTN('12-01')],
   /* ---------- 11 月（截至 11-28） ---------- */
   ['11-26','chatgpt','price','media','OpenAI 修正 GPT-6.2 计费错误，Astra 和 Sol 会更快用完额度','OpenAI 称 GPT-6.2 上线时计费有误，Astra 和 Sol 的用量被少计。纠正后，同样的工作会比上周更快用完套餐额度：Astra 约快 40%，Sol 约快 25%。不会追溯补收已发生的用量，订阅价格和其他模型不受影响；Go、Plus、Pro 和 Business 用户获赠一次预存重置，从 11 月 26 日起可用。',['Decrypt','https://decrypt.co/384053/openai-fixes-chatgpt-billing-error-promises-to-make-it-40-worse']],
   ['11-24','claude','connect','off','MCP 服务器可以向 Claude 下发技能，长任务和中途询问正式可用','Skills over MCP 进入公开测试：服务器可以把技能和工具一起提供，Claude 用到时再加载；Shopify、HubSpot、Atlassian 等已接入。默认对 Pro、Max、Ultra 开启，Team 需管理员打开，Enterprise 即将支持。Tasks（后台长任务）和 Elicitation（执行中向用户确认）在 Claude 和 Claude Code 正式可用，正向 Team 和 Enterprise 推开。',['Claude 官方文章','https://claude.com/resources/articles/skills-over-mcp-tasks-and-more']],
@@ -103,10 +113,19 @@ const U = [
 
 /* 月报：标题、导语、各主题小结（只用上面出现过的事实） */
 const REPORT = {
+  12: {
+    h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
+    lead: '截至 12 月 9 日：豆包工作「AI 同事」向全部飞书企业客户开放，须经管理员和上级审批才上岗；ChatGPT 的 dot 有了自己的邮箱，Enterprise 默认关闭；Copilot 联合连接器可以在第三方服务里写入和删除；Notion 推出内置会议记录 Notetaker。',
+    sum: {
+      agent: '豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件；Planner 基础计划可以和 Agent 对话。',
+      connect: 'Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
+      govern: 'ChatGPT Work 和 dot 可用 1Password 登录网站，密码不展示给模型。',
+      know: 'Notion 推出 Notetaker；Meet 会后自动生成视频回顾。',
+    },
+  },
   11: {
-    partial: true,
     h1: '11 月至今，管理员开始<mark>管预算、管敏感文件</mark>',
-    lead: '截至 11 月 28 日：OpenAI 修正 GPT-6.2 计费错误，Astra 和 Sol 会更快用完额度；Claude 的 MCP 服务器可以向 Claude 下发技能，也可以与已连接的应用互传文件；Google Workspace MCP 服务器和命令行工具正式可用；Copilot 接入 GPT-6.2；Claude 的电脑操作向 Team 和 Enterprise 开放测试。完整月报在 11 月 30 日 18:00 生成。',
+    lead: '11 月：OpenAI 修正 GPT-6.2 计费错误，Astra 和 Sol 会更快用完额度；Claude 的 MCP 服务器可以向 Claude 下发技能，也可以与已连接的应用互传文件；Google Workspace MCP 服务器和命令行工具正式可用；Copilot 接入 GPT-6.2；Claude 的电脑操作向 Team 和 Enterprise 开放测试。完整月报在 11 月 30 日 18:00 生成。',
     sum: {
       govern: 'Workspace Studio 可以限制流程只能做创建者自己看得见的动作；Claude 企业部署可按 Purview 标签拦截 OneDrive、SharePoint、Outlook 内容。',
       price:  'Copilot 可选 GPT-6.2 Sol 和 Astra；ChatGPT Space 开始向 Plus 开放；豆包工作接入第三方模型并标出额度倍率；Claude 网关管理员可以设支出上限和共享预算。',
@@ -160,5 +179,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-11-30', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
+return { NOW: '2026-12-09', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

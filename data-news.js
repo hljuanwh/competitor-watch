@@ -1,5 +1,6 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-11-30。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-09。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   2026-12-09 补收 12-01 至 12-08 的 7 条，均读过原文或报道正文。
    范围：模型发布、新产品、新功能、新趋势、资本动向、监管与行业事件，重点是前三类和趋势。
    「官方」= 公司自己的博客或新闻稿；「媒体」= 新闻报道、周报或第三方索引。
    周报类来源（Tech Startups、Digital Applied、AI Funding）只用于它们明确写出日期和主体的条目。
@@ -13,6 +14,14 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
+  /* ---------- 12 月（截至 12-09） ---------- */
+  ['12-08','ali','model','media','阿里发布视频生成模型 HappyWan，单次直出 45 秒','阿里巴巴 12 月 8 日发布新一代视频生成模型 HappyWan，可一次生成最长 45 秒的视频，最多接收 70 个参考素材（50 张图片、10 段视频、10 段音频），支持数十种语言与方言和按时间戳精准编辑；它由 ATH 多模态生成实验室在 Wan 和 HappyHorse 基础上打造。标准版 480P/720P/1080P 的 API 价格为每秒 0.3/0.6/1.2 元。',['澎湃新闻','https://www.thepaper.cn/newsDetail_forward_34650552']],
+  ['12-08','google','model','off','Google 发布图像模型 Nano Banana 3，可拆成图层精细编辑','Google 称 Nano Banana 3 是其最精确的图像模型：可以选中图中任一物体单独编辑而不影响其余画面，把图片拆成可编辑图层，并支持透明背景、更一致的角色和多轮编辑。当天起在 Gemini App、Google AI Studio 以及 Adobe、Figma 等创意工具中可用。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/']],
+  ['12-08','openai','feature','off','ChatGPT 的 dot 有了专属邮箱，转发邮件就能派活','可以给 dot 设一个专属邮箱：转发邮件或附件、抄送 dot 并说明要它做什么，它会回信和同步进展，不需要把自己的收件箱连到 ChatGPT，dot 只响应本人的邮件和指令。向 Pro 和 Business 全球推开；Enterprise 在预览期默认关闭，管理员可在工作区设置里打开。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-05','anthropic','event','off','Anthropic 与 OpenAI 联合声明：未发布模型发现部分密码学弱点','两家称，研究人员在测试未发布模型时分别发现保护互联网的部分密码学在底层数学上存在弱点；这些发现不影响 NIST 的后量子标准，也不构成对公众的即时威胁。双方已向美国政府报告并就披露内容和时机密切协商，政府在 12 月 2 日的公告中提到了这些发现；两家支持政府加快迁移到后量子密码的呼吁。',['Anthropic 新闻','https://www.anthropic.com/news/joint-statement-cryptography']],
+  ['12-04','other','model','off','MiniMax 发布 2.74 万亿参数原生多模态模型 M4','M4 总参数 2.74 万亿、单 Token 激活 660 亿、支持百万 Token 上下文；全部 68 个注意力层采用新的稀疏注意力 MSA2，并配套 MFlashKV 降低单 Token 的 HBM 需求。官方称它在编程、专业知识、芯片设计、金融商业、设计和 Computer Use 等任务上处在国内和开源模型前沿。品玩报道 API 每百万 Token 输入 5 元、输出 20 元，权重将在安全评测完成后、预计数周内开放。',['MiniMax 官方博客','https://www.minimax.cn/blog/m4']],
+  ['12-03','byte','product','media','豆包工作「AI 同事」全量开放，进飞书通讯录、走审批','由 9 月的「豆包工作伙伴」升级更名而来：AI 同事在飞书里有姓名、部门和直属上级，须经管理员同意，并经直属上级和部门负责人审批后才上岗。它可在群聊里被 @ 接任务、跨群对齐进度、读写云文档和多维表格，授权后还能进入业务系统查数、填台账、走审批；涉密群可开启群信息隔离。开通赠送 14 天免费试用额度。',['量子位','https://www.qbitai.com/2026/12/514978.html']],
+  ['12-02','openai','product','off','ChatGPT 的主动助理 dot 向 Plus 开放','dot 是能在对话之间持续工作的主动助理，比如发现涨价并帮忙议价、提醒没注意到的日程冲突，或长期维护销售跟进表。12 月 2 日起向支持地区年满 18 岁的 Plus 用户开放，欧洲经济区、英国和瑞士的 Pro 用户也可以使用。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   /* ---------- 11 月（截至 11-28） ---------- */
   ['11-29','other','product','off','Amazon WorkSpaces 预览版：每个云桌面自带一个 AI Agent','11 月 29 日 AWS 宣布 WorkSpaces 的 Agent 能力进入预览：每位用户的 WorkSpace 里有一个按岗位配置、受组织策略管控的 AI Agent，通过聊天、终端或完整桌面和人一起干活；管理员在控制台为不同角色选 Bedrock 模型、连接 GitHub、Asana 等工具、发布组织技能，Agent 在沙箱中运行，模型调用走客户自己的 AWS 账号，日志可送到 CloudWatch、S3 或 Data Firehose；请求在美国区域处理。',['AWS 官方','https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/']],
   ['11-27','openai','event','media','OpenAI 反诉苹果窃取商业秘密并施压供应商','OpenAI 和 io Products 于 11 月 27 日在加州北区联邦法院对苹果提出反诉，指控苹果窃取硬件商业秘密、施压共用供应商限制与 OpenAI 合作，并利用个人设备和云盘监控离职员工。苹果回应称，反诉是在转移对其原诉讼的注意，原案指控 OpenAI 员工窃取苹果未发布技术的保密信息。',['9to5Mac','https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/']],
@@ -101,10 +110,19 @@ const U = [
 ];
 
 const REPORT = {
+  12: {
+    h1: '12 月至今，图像和视频模型<mark>更能精细地改</mark>',
+    lead: '截至 12 月 9 日：Google 发布可拆图层编辑的 Nano Banana 3；阿里发布单次直出 45 秒的视频模型 HappyWan；MiniMax 发布 2.74 万亿参数的 M4；Anthropic 与 OpenAI 联合披露未发布模型发现的密码学弱点；豆包工作 AI 同事全量开放；ChatGPT 的 dot 向 Plus 开放并有了邮箱。',
+    sum: {
+      model: 'Nano Banana 3 支持选中物体单独编辑和拆图层；HappyWan 单次直出 45 秒、最多 70 个参考素材；MiniMax M4 总参数 2.74 万亿。',
+      product: '豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
+      feature: 'dot 有了专属邮箱，可以转发邮件给它派活。',
+      event: 'Anthropic 与 OpenAI 联合声明，支持加快迁移到后量子密码。',
+    },
+  },
   11: {
-    partial: true,
     h1: '11 月至今，新模型<mark>更快、更省</mark>',
-    lead: '截至 11 月 28 日：OpenAI 反诉苹果窃取商业秘密；腾讯混元发布 Hy3D 3.6；豆包工作接入剪映可一句话剪视频；Kimi 科研支持计划开放申请；DeepSeek 灰度测试对话额度显示，并公开 API 工具延迟加载。完整月报在 11 月 30 日 18:00 生成。',
+    lead: '11 月：OpenAI 反诉苹果窃取商业秘密；腾讯混元发布 Hy3D 3.6；豆包工作接入剪映可一句话剪视频；Kimi 科研支持计划开放申请；DeepSeek 灰度测试对话额度显示，并公开 API 工具延迟加载。完整月报在 11 月 30 日 18:00 生成。',
     sum: {
       model:   'Google 发布 Gemini 4 Neon；OpenAI 发布 GPT-6.2 Astra 和 Sol，Astra 的 API 输入价下调；Qwen4-Max 正式上线；Thinking Machines 发布 Inkling 2 Mini；Anthropic 发布 Fable 5.2 和 Mythos 5.2。',
       money:   'Anthropic 完成 IPO 交割；豆包工作宣布日活破 800 万、企业 ARR 破 20 亿元；腾讯称 WorkBuddy 日活超 1000 万，按最近七天收入年化超过 5 亿美元。',
@@ -157,5 +175,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-11-30', START: '2026-07-01', MONTHS: [11, 10, 9, 8, 7], LATEST_FULL: 10, U, REPORT };
+return { NOW: '2026-12-09', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
