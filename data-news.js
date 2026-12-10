@@ -1,6 +1,7 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-09。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-10。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    2026-12-09 补收 12-01 至 12-08 的 7 条，均读过原文或报道正文。
+   2026-12-10 补收 12-09 的 5 条，均读过原文或报道正文。
    范围：模型发布、新产品、新功能、新趋势、资本动向、监管与行业事件，重点是前三类和趋势。
    「官方」= 公司自己的博客或新闻稿；「媒体」= 新闻报道、周报或第三方索引。
    周报类来源（Tech Startups、Digital Applied、AI Funding）只用于它们明确写出日期和主体的条目。
@@ -14,7 +15,12 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-09） ---------- */
+  /* ---------- 12 月（截至 12-10） ---------- */
+  ['12-09','google','product','off','Google 把 Gemini agent 推向全球企业，并推出协作 Agent「minis」','Sundar Pichai 宣布 Gemini agent 面向企业全球开放，进入 Workspace 并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等；预览推出的 minis 是不用写代码就能配置的协作 Agent，团队 mini 有独立的 Workspace 账号。管理员当天起可加入 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型下周进入预览。他还提到近 90% 的财富 100 强企业在用 Gemini。',['Google 博客','https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/']],
+  ['12-09','google','feature','off','Google AI Ultra 订阅可在第三方编程 Agent 里用 Gemini 4','Google 启动试点：Google AI Ultra 个人订阅用户可以在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 里直接用 Gemini 4 模型，单独享有每月额度，不占 Antigravity、Gemini App 和 AI Studio 的用量；额度用完可以接 Gemini API 密钥继续。连接只授予推理权限，试点到 2027 年 1 月 9 日，仅限个人 @gmail.com 账号。',['Google 博客','https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/']],
+  ['12-09','google','feature','off','Gemini Notebook 换用 Gemini 4，幻觉减少 93%','Google 介绍 Gemini Notebook 对话的一轮升级：由 Gemini 4 推理模型驱动，内部评测中近九成回答比 Gemini 3 更受偏好，总幻觉减少 93%，引用频率提高 21%；最多 600 个来源的大笔记本检索更好，回答平均快 13%，复杂问题快 33% 以上。新增可完全关闭网页搜索的开关，让回答只基于自己提供的资料。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/']],
+  ['12-09','openai','feature','off','ChatGPT 健康可接入化验结果并查找就诊预约','美国用户可以把 Labcorp 和 Quest Diagnostics 的化验结果接入 ChatGPT 的 Health，查看指标随时间的变化或准备就诊问题；还可以通过 Zocdoc 找医生的空余预约，通过 Labcorp 和 Quest 找化验预约，再跳转到对方网站预订。面向美国的 Free、Go、Plus 和 Pro 用户逐步推出。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-09','ali','event','media','阿里成立企业 AI 事业部，整合千问办公、钉钉、Qoder 和瓴羊','阿里巴巴 12 月 9 日宣布在 ATH 成立企业 AI 事业部，把千问办公、钉钉、Qoder、瓴羊团队及其企业级软件产品整合到一起，由钉钉 CEO 陈宇森统筹，丁宇负责千问办公和 Qoder 的产研。阿里认为模型在编程和 Agent 上的突破正在消融软件边界，企业工作流将由多智能体协同重构。',['南方都市报（网易）','https://m.163.com/dy/article_v5/LDN7M4RU05129QAF.html']],
   ['12-08','ali','model','media','阿里发布视频生成模型 HappyWan，单次直出 45 秒','阿里巴巴 12 月 8 日发布新一代视频生成模型 HappyWan，可一次生成最长 45 秒的视频，最多接收 70 个参考素材（50 张图片、10 段视频、10 段音频），支持数十种语言与方言和按时间戳精准编辑；它由 ATH 多模态生成实验室在 Wan 和 HappyHorse 基础上打造。标准版 480P/720P/1080P 的 API 价格为每秒 0.3/0.6/1.2 元。',['澎湃新闻','https://www.thepaper.cn/newsDetail_forward_34650552']],
   ['12-08','google','model','off','Google 发布图像模型 Nano Banana 3，可拆成图层精细编辑','Google 称 Nano Banana 3 是其最精确的图像模型：可以选中图中任一物体单独编辑而不影响其余画面，把图片拆成可编辑图层，并支持透明背景、更一致的角色和多轮编辑。当天起在 Gemini App、Google AI Studio 以及 Adobe、Figma 等创意工具中可用。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/']],
   ['12-08','openai','feature','off','ChatGPT 的 dot 有了专属邮箱，转发邮件就能派活','可以给 dot 设一个专属邮箱：转发邮件或附件、抄送 dot 并说明要它做什么，它会回信和同步进展，不需要把自己的收件箱连到 ChatGPT，dot 只响应本人的邮件和指令。向 Pro 和 Business 全球推开；Enterprise 在预览期默认关闭，管理员可在工作区设置里打开。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
@@ -112,12 +118,12 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，图像和视频模型<mark>更能精细地改</mark>',
-    lead: '截至 12 月 9 日：Google 发布可拆图层编辑的 Nano Banana 3；阿里发布单次直出 45 秒的视频模型 HappyWan；MiniMax 发布 2.74 万亿参数的 M4；Anthropic 与 OpenAI 联合披露未发布模型发现的密码学弱点；豆包工作 AI 同事全量开放；ChatGPT 的 dot 向 Plus 开放并有了邮箱。',
+    lead: '截至 12 月 10 日：Google 把 Gemini agent 推向全球企业并推出协作 Agent minis；阿里成立企业 AI 事业部，整合千问办公和钉钉；Google 发布可拆图层编辑的 Nano Banana 3；阿里发布单次直出 45 秒的视频模型 HappyWan；MiniMax 发布 2.74 万亿参数的 M4；Anthropic 与 OpenAI 联合披露未发布模型发现的密码学弱点；豆包工作 AI 同事全量开放；ChatGPT 的 dot 向 Plus 开放并有了邮箱。',
     sum: {
       model: 'Nano Banana 3 支持选中物体单独编辑和拆图层；HappyWan 单次直出 45 秒、最多 70 个参考素材；MiniMax M4 总参数 2.74 万亿。',
-      product: '豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
-      feature: 'dot 有了专属邮箱，可以转发邮件给它派活。',
-      event: 'Anthropic 与 OpenAI 联合声明，支持加快迁移到后量子密码。',
+      product: 'Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
+      feature: 'dot 有了专属邮箱，可以转发邮件给它派活；Google AI Ultra 可在第三方编程 Agent 里用 Gemini 4；Gemini Notebook 换用 Gemini 4；ChatGPT 健康可接入化验结果。',
+      event: 'Anthropic 与 OpenAI 联合声明，支持加快迁移到后量子密码；阿里成立企业 AI 事业部，由陈宇森统筹。',
     },
   },
   11: {
@@ -175,5 +181,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-09', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-10', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

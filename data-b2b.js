@@ -1,6 +1,7 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-09。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-10。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-09 补收 12-01 至 12-08 的 8 条，均读过原文或报道正文。
+   2026-12-10 补收 12-09 的 2 条，均读过官方原文。
    「官方」= 厂商自己的博客、新闻稿或更新日志；「媒体」= 新闻报道、转载，或发布说明的第三方索引（官方页面无法直接读取时使用）。
    和「CCM 云文档」空间重叠的条目（Notion、Google、微软等）沿用那边已核实的文字和来源。
    没检索到可核实发布的月份如实留空：钉钉 9 月以外、Slack 9 月以外、企业微信 8 月（报道页无法打开，未收）。 */
@@ -20,7 +21,9 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-09） ---------- */
+  /* ---------- 12 月（截至 12-10） ---------- */
+  ['12-09','google','agent','off','Gemini agent 向全球企业开放，团队 minis 有自己的 Workspace 账号','Sundar Pichai 宣布 Gemini agent 面向企业全球开放（网页和移动端），直接进入 Workspace，并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等。新推出的协作 Agent「minis」预览上线，无需写代码即可处理入职、周报、发布检查这类重复协调工作；个人 mini 和团队 mini 都有自己的身份，团队 mini 有独立 Workspace 账号。管理员当天起可以加入 Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型下周进入预览。',['Google 博客','https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/']],
+  ['12-09','google','govern','off','Workspace 管理后台可查看 Gemini Notebook 用量','Google Workspace 管理员可以在管理后台的 Gemini 报告里看到 Gemini Notebook 的使用情况：组织层面看各类生成操作的次数和独立用户数，可按日期、组织部门或群组筛选；用户层面看每个人的采用程度并导出。也可以通过 Admin SDK Reports API 或 BigQuery 日志导出查询相关事件。默认开启，面向所有能访问 Gemini 报告的 Workspace 客户。',['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/view-gemini-notebook-usage-metrics-in-the-Gemini-reports-dashboard-in-the-Admin-console.html']],
   ['12-08','chatgpt','connect','off','ChatGPT Business 上线房产经纪插件 Real Estate Agent','住宅房产团队可以在 ChatGPT Business 里用 Real Estate Agent 插件写房源和营销材料、调研物业、准备客户跟进、整理交易截止日期。Standard 和 Premium 工作区的网页版和桌面版可用，访问受工作区插件和应用设置控制，部分流程需要成员连接受支持的服务商账号。',['ChatGPT Business 发布说明','https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes']],
   ['12-08','chatgpt','agent','off','ChatGPT 的 dot 有了自己的邮箱，Enterprise 默认关闭','可以给 dot 设一个专属邮箱：转发邮件或附件、抄送 dot 并说明要它做什么，它会回信和同步进展，不需要把自己的收件箱连到 ChatGPT，dot 只响应本人的邮件和指令。向 Pro 和 Business 全球推开；Enterprise 在预览期默认关闭，管理员可在工作区设置里打开。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   ['12-03','feishu','agent','media','豆包工作「AI 同事」向全部飞书企业客户开放','由 9 月的「豆包工作伙伴」升级更名而来：AI 同事在飞书里有姓名、部门和直属上级，须经管理员同意，并经直属上级和部门负责人审批后才上岗。它可在群聊里被 @ 接任务、跨群对齐进度、读写云文档和多维表格，授权后还能进入业务系统查数、填台账、走审批；涉密群可开启群信息隔离。开通赠送 14 天免费试用额度。',['量子位','https://www.qbitai.com/2026/12/514978.html']],
@@ -115,11 +118,11 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
-    lead: '截至 12 月 9 日：豆包工作「AI 同事」向全部飞书企业客户开放，须经管理员和上级审批才上岗；ChatGPT 的 dot 有了自己的邮箱，Enterprise 默认关闭；Copilot 联合连接器可以在第三方服务里写入和删除；Notion 推出内置会议记录 Notetaker。',
+    lead: '截至 12 月 10 日：Gemini agent 向全球企业开放，团队 minis 有自己的 Workspace 账号，管理员可加入 Claude 模型；豆包工作「AI 同事」向全部飞书企业客户开放，须经管理员和上级审批才上岗；ChatGPT 的 dot 有了自己的邮箱，Enterprise 默认关闭；Copilot 联合连接器可以在第三方服务里写入和删除；Notion 推出内置会议记录 Notetaker。',
     sum: {
-      agent: '豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件；Planner 基础计划可以和 Agent 对话。',
+      agent: 'Gemini agent 向全球企业开放，minis 有独立身份；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件；Planner 基础计划可以和 Agent 对话。',
       connect: 'Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
-      govern: 'ChatGPT Work 和 dot 可用 1Password 登录网站，密码不展示给模型。',
+      govern: 'ChatGPT Work 和 dot 可用 1Password 登录网站，密码不展示给模型；Workspace 管理后台可查看 Gemini Notebook 用量。',
       know: 'Notion 推出 Notetaker；Meet 会后自动生成视频回顾。',
     },
   },
@@ -179,5 +182,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-09', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-10', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
