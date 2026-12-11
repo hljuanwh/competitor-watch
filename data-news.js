@@ -1,5 +1,6 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-10。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-11。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   2026-12-11 补收 12-03、12-10 的 5 条，均读过官方原文。
    2026-12-09 补收 12-01 至 12-08 的 7 条，均读过原文或报道正文。
    2026-12-10 补收 12-09 的 5 条，均读过原文或报道正文。
    范围：模型发布、新产品、新功能、新趋势、资本动向、监管与行业事件，重点是前三类和趋势。
@@ -15,7 +16,11 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-10） ---------- */
+  /* ---------- 12 月（截至 12-11） ---------- */
+  ['12-10','anthropic','product','off','Claude Duet 退出研究预览，在 150 多个国家开放','主动干活的 Claude Duet 不再是研究预览，也没有等候名单，在 150 多个国家向 Pro、Max、Ultra 和 Team 用户开放，欧洲经济区、英国和瑞士仍在准备。它是独立应用，覆盖 iOS、安卓、Mac 和网页，默认用 Opus 5.5，自带云端电脑和浏览器，人离开后也能继续。它会查看已连接的邮件和日历，不等吩咐就接手工作，并在常用应用里备好草稿。开始处理邮件、日历和文档类工作前，请求确认的次数大约少了三分之一；付款和删除仍要批准。企业方案可以申请非公开测试。',['Claude 官方文章','https://claude.com/resources/articles/claude-duet-waitlist-lifted']],
+  ['12-10','google','model','off','Google 发布语音转写模型 Gemini Transcribe Live 1 和 Transcribe 1','这是第一批改用新命名的 Gemini Audio 模型。Live 1 做实时转写，面向级联语音代理和 8kHz 电话，支持 88 种语言，能处理短促、嘈杂的应答和字母数字串；Transcribe 1 做最长 8 小时的批量转写，带词级时间戳，15 分钟以内的录音最多区分 8 个说话人，支持 93 种语言。两者都可以加最多 1000 个自定义词。官方称 Live 1 在 Voice Arena 的流式词错误率和实体准确率排第一，预录音频排第三；在 Artificial Analysis 上，Live 1 流式词错误率 2.6%，Transcribe 1 非流式 2.2%（上一代为 2.6%）。开发者和企业客户当天可在 Google AI Studio 和 Gemini API 使用。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/']],
+  ['12-10','google','feature','off','Gemini 已接入 70 多个连接应用，可以在对话里交办','Google 称 Gemini 至今已接入 70 多个连接应用，把原本要切换应用的日常事务放在一处交办。当天继续推出的连接包括：用 any.do 管日历和待办、用 ReadAI 看会议回顾、用 GoDaddy 查域名、用 Hublocal 看店铺数据、用 Realtor.com 找房、用 Calm 放松，以及用 Cost Plus Drugs 比较药价。即将在 Gemini 应用和搜索里支持连接 Apple Health 等健康应用。可以在设置里连接，也可以在对话里用 @ 或直接写出应用名。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/']],
+  ['12-10','google','feature','off','Chrome 里的 Gemini 技能可以附参考文件，也能自动套用','技能上线后已有人创建了数百万个。这次有三项更新：技能可以附上参考文件，例如团队检查清单或写作样本；可以直接和 Gemini 对话来创建技能，它会追问细节，也可以改技能库里的现成技能，或导入、下载开放的 SKILL.md，保存前由 VirusTotal 扫描提示词注入、恶意软件和钓鱼链接；Gemini 还可以在技能和当前页面相关时自动套用，每项技能能单独开关，仍可用斜杠或加号手动运行。发邮件、加日历等敏感动作前会先请用户确认。',['Google 博客','https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/']],
   ['12-09','google','product','off','Google 把 Gemini agent 推向全球企业，并推出协作 Agent「minis」','Sundar Pichai 宣布 Gemini agent 面向企业全球开放，进入 Workspace 并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等；预览推出的 minis 是不用写代码就能配置的协作 Agent，团队 mini 有独立的 Workspace 账号。管理员当天起可加入 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型下周进入预览。他还提到近 90% 的财富 100 强企业在用 Gemini。',['Google 博客','https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/']],
   ['12-09','google','feature','off','Google AI Ultra 订阅可在第三方编程 Agent 里用 Gemini 4','Google 启动试点：Google AI Ultra 个人订阅用户可以在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 里直接用 Gemini 4 模型，单独享有每月额度，不占 Antigravity、Gemini App 和 AI Studio 的用量；额度用完可以接 Gemini API 密钥继续。连接只授予推理权限，试点到 2027 年 1 月 9 日，仅限个人 @gmail.com 账号。',['Google 博客','https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/']],
   ['12-09','google','feature','off','Gemini Notebook 换用 Gemini 4，幻觉减少 93%','Google 介绍 Gemini Notebook 对话的一轮升级：由 Gemini 4 推理模型驱动，内部评测中近九成回答比 Gemini 3 更受偏好，总幻觉减少 93%，引用频率提高 21%；最多 600 个来源的大笔记本检索更好，回答平均快 13%，复杂问题快 33% 以上。新增可完全关闭网页搜索的开关，让回答只基于自己提供的资料。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/']],
@@ -26,6 +31,7 @@ const U = [
   ['12-08','openai','feature','off','ChatGPT 的 dot 有了专属邮箱，转发邮件就能派活','可以给 dot 设一个专属邮箱：转发邮件或附件、抄送 dot 并说明要它做什么，它会回信和同步进展，不需要把自己的收件箱连到 ChatGPT，dot 只响应本人的邮件和指令。向 Pro 和 Business 全球推开；Enterprise 在预览期默认关闭，管理员可在工作区设置里打开。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   ['12-05','anthropic','event','off','Anthropic 与 OpenAI 联合声明：未发布模型发现部分密码学弱点','两家称，研究人员在测试未发布模型时分别发现保护互联网的部分密码学在底层数学上存在弱点；这些发现不影响 NIST 的后量子标准，也不构成对公众的即时威胁。双方已向美国政府报告并就披露内容和时机密切协商，政府在 12 月 2 日的公告中提到了这些发现；两家支持政府加快迁移到后量子密码的呼吁。',['Anthropic 新闻','https://www.anthropic.com/news/joint-statement-cryptography']],
   ['12-04','other','model','off','MiniMax 发布 2.74 万亿参数原生多模态模型 M4','M4 总参数 2.74 万亿、单 Token 激活 660 亿、支持百万 Token 上下文；全部 68 个注意力层采用新的稀疏注意力 MSA2，并配套 MFlashKV 降低单 Token 的 HBM 需求。官方称它在编程、专业知识、芯片设计、金融商业、设计和 Computer Use 等任务上处在国内和开源模型前沿。品玩报道 API 每百万 Token 输入 5 元、输出 20 元，权重将在安全评测完成后、预计数周内开放。',['MiniMax 官方博客','https://www.minimax.cn/blog/m4']],
+  ['12-03','google','feature','off','Meet 实时语音翻译换用 Gemini 4 Live Translate','实时语音翻译升级到 Gemini 4 Live Translate。在已扩展到 63 种语言的基础上，翻译开始前的典型等待从 3 秒以上降到 2 秒以内，说话人轮换和中途换语言时的自动语言检测更稳，并更好保留语气、节奏和音高。会议开始时翻译默认关闭，参与者可在会中打开。博文日期为 12 月 3 日。',['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html']],
   ['12-03','byte','product','media','豆包工作「AI 同事」全量开放，进飞书通讯录、走审批','由 9 月的「豆包工作伙伴」升级更名而来：AI 同事在飞书里有姓名、部门和直属上级，须经管理员同意，并经直属上级和部门负责人审批后才上岗。它可在群聊里被 @ 接任务、跨群对齐进度、读写云文档和多维表格，授权后还能进入业务系统查数、填台账、走审批；涉密群可开启群信息隔离。开通赠送 14 天免费试用额度。',['量子位','https://www.qbitai.com/2026/12/514978.html']],
   ['12-02','openai','product','off','ChatGPT 的主动助理 dot 向 Plus 开放','dot 是能在对话之间持续工作的主动助理，比如发现涨价并帮忙议价、提醒没注意到的日程冲突，或长期维护销售跟进表。12 月 2 日起向支持地区年满 18 岁的 Plus 用户开放，欧洲经济区、英国和瑞士的 Pro 用户也可以使用。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   /* ---------- 11 月（截至 11-28） ---------- */
@@ -118,11 +124,11 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，图像和视频模型<mark>更能精细地改</mark>',
-    lead: '截至 12 月 10 日：Google 把 Gemini agent 推向全球企业并推出协作 Agent minis；阿里成立企业 AI 事业部，整合千问办公和钉钉；Google 发布可拆图层编辑的 Nano Banana 3；阿里发布单次直出 45 秒的视频模型 HappyWan；MiniMax 发布 2.74 万亿参数的 M4；Anthropic 与 OpenAI 联合披露未发布模型发现的密码学弱点；豆包工作 AI 同事全量开放；ChatGPT 的 dot 向 Plus 开放并有了邮箱。',
+    lead: '截至 12 月 11 日：Claude Duet 退出研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 开放；Google 发布语音转写模型 Gemini Transcribe Live 1 和 Transcribe 1；Gemini 已接入 70 多个连接应用；Chrome 里的 Gemini 技能可以附参考文件并自动套用；Meet 实时语音翻译换用 Gemini 4 Live Translate。此前 Google 把 Gemini agent 推向全球企业并推出 minis，阿里成立企业 AI 事业部，并发布可拆图层的 Nano Banana 3 和单次直出 45 秒的 HappyWan。',
     sum: {
-      model: 'Nano Banana 3 支持选中物体单独编辑和拆图层；HappyWan 单次直出 45 秒、最多 70 个参考素材；MiniMax M4 总参数 2.74 万亿。',
-      product: 'Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
-      feature: 'dot 有了专属邮箱，可以转发邮件给它派活；Google AI Ultra 可在第三方编程 Agent 里用 Gemini 4；Gemini Notebook 换用 Gemini 4；ChatGPT 健康可接入化验结果。',
+      model: 'Gemini Transcribe Live 1 做 88 种语言的实时转写，Transcribe 1 支持最长 8 小时、93 种语言；Nano Banana 3 支持选中物体单独编辑和拆图层；HappyWan 单次直出 45 秒、最多 70 个参考素材；MiniMax M4 总参数 2.74 万亿。',
+      product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
+      feature: 'Gemini 已接入 70 多个连接应用；Chrome 里的 Gemini 技能可附参考文件、对话创建并自动套用；Meet 实时语音翻译换用 Gemini 4 Live Translate；dot 有了专属邮箱；Google AI Ultra 可在第三方编程 Agent 里用 Gemini 4。',
       event: 'Anthropic 与 OpenAI 联合声明，支持加快迁移到后量子密码；阿里成立企业 AI 事业部，由陈宇森统筹。',
     },
   },
@@ -181,5 +187,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-10', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-11', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

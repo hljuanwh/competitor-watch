@@ -1,5 +1,6 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-10。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-11。全部是公开信息，每条附来源链接。
+   2026-12-11 补收 12-03、12-10 的 3 条，均读过官方原文。
    2026-12-10 补收 12-02、12-09 的 2 条，均读过官方原文。
    2026-12-09 补收 12-01 至 12-08 的 6 条，均读过原文或报道正文。
    2026-11-17 补收 11-16 的 1 条（Google Docs 对比 Word 文件）。
@@ -18,13 +19,16 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-10） ---------- */
+  /* ---------- 12 月（截至 12-11） ---------- */
+  ['12-10','google','ship','off','Google 云端硬盘可以直接预览 HTML，看到 AI 做出的交互页面','网页版云端硬盘打开 HTML 文件时，显示渲染后的可交互页面，而不再是一堆源码。官方提到，Gemini 等工具越来越多地产出把数据、呈现和逻辑打在同一个文件里的仪表盘、报告和原型；现在可以在云端硬盘里查看、分享和评论这些产物，仍沿用原有的共享和访问控制。预览在隔离环境里进行，样式、脚本和图片必须写在同一个 HTML 文件里，相对路径和外部资源不会加载。没有管理员开关。快速发布和计划发布域从 12 月 8 日起逐步推出，面向所有 Workspace 客户和个人账号。',gw('2026/12/preview-html-files-natively-in-google-drive.html')],
+  ['12-10','google','ship','off','云端硬盘里的 HTML 可以在 Google Sites 里打开并发布','在云端硬盘里打开 HTML 文件，选择用 Google Sites 编辑，就会放进一个新的私人网站草稿，页面保持可交互，可以继续加内容、发布和分享；云端硬盘里的原文件不会被改。官方说，这样便于把 AI 工具做出的仪表盘、原型和追踪表分享给团队、客户或学生，不用转换格式。管理员没有新开关，但用户须已开启 Sites 并有权创建和编辑网站。12 月 10 日起向快速发布和计划发布域逐步推出，面向所有 Workspace 客户、Workspace Individual 和个人账号。',gw('2026/12/edit-html-files-from-google-drive-in-google-sites.html')],
   ['12-09','google','agent','off','Gemini agent 和 minis 进入 Workspace，可在 Docs 评论里 @ 它改稿','Google 把 Gemini agent 和专项 Agent「minis」带进 Workspace 各应用：在 Gmail 的 AI Inbox 里一键把多步工作交给 Gemini，Docs、Sheets、Slides 成为 Agent 起草方案、表格和演示的协作画布，对外发邮件前会停在确认步骤。团队 mini 有自己的 Workspace 账号和邮箱，可以在 Chat 里被 @，也可以在 Docs 评论里被 @，实时移动光标给出建议修改，每处改动记入版本历史。minis 先以预览形式推出团队 mini，个人 mini 后续分批上线。',['Google Workspace 博客','https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace']],
   ['12-08','google','inline','off','Google Pics 换用 Nano Banana 3，Slides 和 Docs 里也能分层改图','Google Pics 开始升级到 Nano Banana 3，新增分层编辑、一键去背景（透明背景）、单击移除或替换物体，以及可直接改用的灵感图库。独立的 Pics 应用和 Drive 集成都能用，大部分编辑功能也在 Slides 和 Docs 的集成里提供；新功能目前只有英文。面向 Business Standard/Plus、Enterprise Standard/Plus 和 Google AI Pro/Ultra 等版本。',gw('2026/12/google-pics-upgrades-to-nano-banana-3-with-layer-editing-one-click-image-tools-and-visual-inspiration.html')],
   ['12-08','google','meet','off','Meet 的「帮我记笔记」和会议转写扩到 25 种语言，含中文','「帮我记笔记」（线上和线下会议）、会议转写和录像字幕的口语支持从 8 种扩到 25 种，新增简体和繁体普通话、多个阿拉伯语地区变体、欧洲葡萄牙语等。新语言只生成标准长度的笔记，「快速笔记」和「更长」选项仍限原来的 8 种语言。12 月 8 日起逐步推开。',gw('2026/12/take-notes-for-me-and-meeting-transcripts-in-Google-Meet-expand-to-25-languages.html')],
   ['12-07','google','scope','off','Sheets 画布新增 28 种语言，含简体中文','用 Gemini 把表格数据做成交互式小应用的 Sheets 画布，此前只支持英文，现在扩到西班牙语、日语、韩语、简体中文等 28 种语言。用哪种语言描述，生成的标题、标签和控件就用哪种语言；日期、数字和货币按表格的区域设置显示，表格数据本身不翻译。创建和编辑受每人用量上限约束。',gw('2026/12/sheets-canvas-is-now-available-in-28-additional-languages.html')],
   ['12-04','google','ship','off','Google 幻灯片可以直接编辑客户端加密的 PowerPoint 文件','通过 Office 编辑，符合条件的客户可以在 Google 幻灯片里直接打开、查看、编辑并保存客户端加密的 .pptx 文件，文件保持原生格式，密钥仍由客户掌握。功能属于 CSE Office 互通测试计划，管理员可申请加入，已加入的组织直接可用。',gw('2026/12/now-in-beta-directly-edit-client-side-encrypted-CSE-Microsoft-PowerPoint-files-in-Google-Slides.html')],
   ['12-03','google','meet','off','Meet 会后自动生成带 AI 旁白的视频回顾','同时开启录制和「帮我记笔记」的会议，会由 Google Vids 生成一段短视频回顾，根据笔记和录像挑出关键片段并配 AI 旁白摘要。链接会放进会后邮件、日历活动、Chat 回顾和会议笔记文档；会议所有者可以在 Vids 里剪辑，回顾存进 Drive 并沿用录像的保留规则和共享权限。上线时只支持英文会议。',gw('2026/12/catch-up-on-missed-meetings-with-video-recaps-in-Google-Meet.html')],
+  ['12-03','google','meet','off','Meet 实时语音翻译换用 Gemini 4 Live Translate','实时语音翻译升级到 Gemini 4 Live Translate。在已扩展到 63 种语言（网页、安卓、iOS，会议室硬件可收听）的基础上，翻译开始前的典型等待从 3 秒以上降到 2 秒以内，说话人轮换和中途换语言时的自动语言检测更稳，并更好保留语气、节奏和音高。符合条件的版本自动升级；会议开始时翻译默认关闭，参与者可在会中打开。面向 Business Standard/Plus、Enterprise Standard/Plus、Google AI Pro/Ultra 等。博文日期为 12 月 3 日，快速发布和计划发布域从 12 月 2 日起逐步推出。',gw('2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html')],
   ['12-02','google','deck','off','Google 幻灯片一句话改整份演示','Gemini in Slides 可以一次更新指定页或整份演示：结合 Drive 文件调整讲稿要点、把文字过多的页面压成摘要，或让每页对齐品牌模板。每页仍可原生编辑，并附改动摘要、撤销和版本历史。同期的 12 月 Workspace Drops 还有：Meet 用「帮我记笔记」开会后，Gemini 自动把会议回顾卡片发到 Chat 对应讨论里。',['Google Workspace 博客 · 12 月 Drops','https://workspace.google.com/blog/product-announcements/december-workspace-drops-ai-inbox-in-gmail-longer-sharper-videos-in-vids-one-prompt-deck-editing-in-slides-and-more']],
   ['12-01','notion','meet','off','Notion 推出内置会议记录 Notion Notetaker','每位成员都有内置在 Notion 里的会议记录助手：转写通话（也可以一个人录音），生成摘要和待办，适用于各种视频会议工具，可与日历同步自动开始，桌面版体验最好。官方强调这些转写、任务和项目会成为 Agent 的上下文，整理好的上下文也能让 Agent 少用 token。',NTN('12-01')],
   /* ---------- 11 月（截至 11-28） ---------- */
@@ -109,13 +113,13 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，会议记录<mark>开始讲更多语言</mark>',
-    lead: '截至 12 月 10 日：Gemini agent 和 minis 进入 Workspace，可以在 Docs 评论里被 @ 改稿；Google 幻灯片可以一句话改整份演示；Meet 的「帮我记笔记」和会议转写扩到 25 种语言，会后还能自动生成视频回顾；Notion 推出内置会议记录 Notetaker；Sheets 画布新增 28 种语言；Google Pics 换用 Nano Banana 3，Slides 和 Docs 里也能分层改图；Google 幻灯片可以直接编辑加密的 PowerPoint 文件。',
+    lead: '截至 12 月 11 日：Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate，开译等待降到 2 秒以内。此前 Gemini agent 和 minis 进入 Workspace，可以在 Docs 评论里被 @ 改稿；Google 幻灯片可以一句话改整份演示；Meet 的「帮我记笔记」和会议转写扩到 25 种语言，会后还能自动生成视频回顾；Notion 推出内置会议记录 Notetaker。',
     sum: {
       agent: 'Gemini agent 和团队 minis 进入 Workspace，mini 有独立账号，可在 Chat 和 Docs 评论里被 @。',
       deck: 'Gemini in Slides 一句话改整份演示，保留改动摘要、撤销和版本历史。',
       inline: 'Google Pics 换用 Nano Banana 3，Slides 和 Docs 的集成里可以分层编辑、一键去背景和替换物体。',
-      ship: 'Google 幻灯片开放直接编辑客户端加密 .pptx 文件的测试。',
-      meet: 'Meet 的笔记和转写扩到 25 种语言并支持中文，会后可自动生成带 AI 旁白的视频回顾；Notion 推出内置 Notetaker。',
+      ship: '云端硬盘可以预览自包含的 HTML，并把这类文件放进 Google Sites 草稿后发布；Google 幻灯片开放直接编辑客户端加密 .pptx 文件的测试。',
+      meet: 'Meet 实时语音翻译换用 Gemini 4 Live Translate；笔记和转写扩到 25 种语言并支持中文，会后可自动生成带 AI 旁白的视频回顾；Notion 推出内置 Notetaker。',
       scope: 'Sheets 画布从只支持英文扩到 28 种语言，含简体中文。',
     },
   },
@@ -178,7 +182,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-10', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-11', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

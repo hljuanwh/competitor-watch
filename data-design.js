@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-10。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条。
+   截至 2026-12-11。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
    off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
    可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。 */
@@ -18,7 +18,9 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-10） ---------- */
+  /* ---------- 12 月（截至 12-11） ---------- */
+  ["12-10","figma","tool","off","Figma Agent 可以在画布上搭原型，外部 Agent 能通过 MCP 改连线","12 月 10 日的发布说明写：可以让 Figma Agent 在设计文件里用画框搭原型，生成画框之间的连线、修改已有连线，并做出一套可交互组件。Codex、Cursor 和其他外部 Agent 可以通过 Figma 的 MCP 创建、读取和编辑这些连线，再把原型交互翻译进代码库。同一批更新还包括：把动效变量用到交互上，控制时长、缓动和延迟；把任意动效实例放进原型后会自动播放并循环，不必再手动触发。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-10","sidebar","field","media","Sidebar 精选：OpenRouter 年度报告，智能体已占大部分 token","当期 AI 类精选是 Peter Walker 的《State of AI, 2026》。OpenRouter 用平台上 3.1 千万亿 token 回顾这一年：2025 年 12 月 1 日那一周处理了 5.4 万亿 token，当时 Grok 4.1 Fast 以 6520 亿居首；2026 年 11 月最后一个完整周达到 250 万亿。到 11 月，智能体 API 密钥发出的 token 占 79%，2025 年 12 月这个比例是 19%。10 月，智能体请求平均携带 86200 个 token，被归为人类使用的密钥大约 3500 个，相差约 24 倍。日期是 Sidebar 收录日期。",["Sidebar · 12 月 10 日精选","https://sidebar.io/date/2026-12-10"]],
   ["12-09","sidebar","tool","media","Sidebar 精选：独立设计师用 Claude Code 做原型","当期 AI 类精选是 Teisanu Tudor 的《How I use AI as a solo designer》：作者转到一家 B2B 电商公司做唯一的 UX 设计师后，先在纸上画方案，用 Figma 铺布局和状态、FigJam 画长流程，再用 Claude Code 把交互和动效做成单个 HTML 原型，发布到用 Figma Make 搭的内部原型库；他说从 2 月起只做过一两个 Figma 点击原型。同期还收了生成式 SVG 图案工具 Book of Shapes 和 52 个免费生成式设计小工具 Playgrnd。日期是 Sidebar 收录日期。",["Sidebar · 12 月 9 日精选","https://sidebar.io/date/2026-12-09"]],
   ["12-08","framer","system","off","Framer 推出工作区技能，Agent 在所有项目里复用","技能写一次，Framer Agent 就能在整个工作区的所有项目里使用，不必逐个项目复制。技能可以设为始终生效或按需调用，适合放品牌规则、设计系统、语气和交付检查清单；管理员和编辑可在工作区设置里维护，也可以让 Agent 在任意项目里代为创建。",["Framer 更新日志","https://www.framer.com/updates/workspace-skills"]],
   ["12-08","lovable","tool","off","Lovable 重做项目安全视图","新的安全视图把需要处理的问题集中展示：发布前先看标为严重的发现，每条都说明发现了什么、可能造成什么后果；开启自动修复后，Lovable 会在构建时尝试修复符合条件的数据库问题和有漏洞的依赖包。依赖页列出有已知问题的版本，可以让 Lovable 一起升级。",["Lovable 博客","https://lovable.dev/blog/redesigned-security-view"]],
@@ -26,6 +28,8 @@ const U = [
   ["12-08","uisdc","field","media","优设复盘 App Store 年度大奖：AI 退居幕后","苹果 12 月 3 日公布 2026 年 App Store Awards，17 款作品获奖。作者通读获奖名单后总结 7 个设计趋势，其中之一是「AI 退居幕后」：在人人都能用 AI 快速做出 App 的这一年，获奖作品更多靠打磨细节，例如 Things 3 把开始日期和截止日期分开，隐藏当天无需处理的任务。",["优设网 · 作者分析","https://www.uisdc.com/apple-app-awards"]],
   ["12-08","figma","field","off","Figma PM 分享团队共用的 AI 工具包 PM OS","Figma 产品经理 Ezra Mechaber 在播客《How I AI》里介绍 PM OS：一套给 Figma 产品经理共用的 AI 工具包，包含 31 个技能，每位 PM 下载同一套基础设置，并有自己的私人工作区。技能来自日常容易漏掉的事，比如发布前及时拉上支持团队、整理会议记录；团队办过一次全员线下会让大家试用、吐槽和改进，工程经理和数据科学家也在用或基于它分叉了自己的版本。",["Figma 博客","https://www.figma.com/blog/inside-a-figma-pms-ai-toolkit/"]],
   ["12-07","sidebar","field","media","Sidebar 精选：AI 时代的产品设计与 Google 新视觉语言","当期 AI 类精选包括 Harold Kim 的《Product design in an AI world》，作者把 AI 做的设计比作快时尚和速溶咖啡：生产时间压缩后，品味会转向无法量产的部分。另一篇来自 Google Design，介绍 Google 为 AI 时代统一视觉语言，涉及色相偏移的配色、动态图标和字体调整。日期是 Sidebar 收录日期。",["Sidebar · 12 月 7 日精选","https://sidebar.io/date/2026-12-07"]],
+  ["12-04","figma","tool","off","Figma Agent 的对话可以附上 MP4 当参考","可以给 Figma Agent 的对话附上最大 50 MB 的 MP4，当作创建或修改设计的视觉参考，也可以给 Figma Motion 当参考。发布说明写明几项限制：视频附件只在 Figma Design 里可用，还不支持音频，不能编辑原始画面，也不能把视频放进设计稿；Agent 还不能直接看画布上的视频，必须附在对话里。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-03","figma","ix","off","可以在 ChatGPT 里打开实时的 Figma 画布一起改","Figma 发布说明写，团队可以在 ChatGPT 里打开一块实时的 Figma 画布：能看到同事正在做的修改，直接改文字、形状和布局，并一起看反馈。需要在 ChatGPT 里安装 Figma 插件。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
   ["12-03","figma","system","off","Figma：Agent 用设计系统时怎样防止走样","Figma 博客文章指出，生成的代码可能看起来对，却丢掉了让设计系统可维护的连接，比如变体失去变量绑定、本该用 token 的颜色变成写死的值。作者把 Agent 比作不会提问的新工程师，只知道设计系统里写下来的东西；建议把组件状态和使用规则等决策分层写成文档，同一类问题反复纠正时就该补进上下文。",["Figma 博客","https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"]],
   ["12-03","framer","tool","off","Framer 推出轮播效果，可在画布上直接做轮播","对任意 Stack 用 Framer Agent 或效果菜单添加轮播效果，自带分页、吸附、拖动和滑动交互。可以点 + 添加现成控件，也能把任意绝对定位的子图层改成自定义控件；内置变量和交互可用来设置激活状态、显示页码和切换幻灯片。",["Framer 更新日志","https://www.framer.com/updates/carousel-effect"]],
   ["12-03","linear","tool","off","Linear 推出 Linear Documents","团队可以在计划、项目和 Agent 的上下文里写提案、规格和技术决策，用嵌套页面整理研究资料，并与 Linear Agent 或通过 MCP 接入的自有 Agent 协作；也可以用 MCP 连接现有文档工具，让 Linear Agent 帮忙迁移。同期 Automations（原 Loops）可先检查行为、调整指令再真正执行，Linear 的 MCP 连接也能限定到指定团队。",["Linear 更新日志","https://linear.app/changelog/2026-12-03-linear-documents"]],
@@ -93,18 +97,18 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '12 月刚开始，有两个案例已经可以跟着做。一段是用代码做的知识动画，另一份是在浏览器里运行的演示稿。它们都保留了文字、画面和动效的结构，适合那些内容经常要改、下一期还想复用的项目。之后一周，Framer、Figma 和 Smashing 的更新集中在让 Agent 读懂设计系统、照评论直接修改。',
+    lead: '截至 12 月 11 日：12 月刚开始的两个案例可以跟着做，一段是用代码做的知识动画，另一份是在浏览器里运行的演示稿，都保留了文字、画面和动效的结构。随后 Framer、Figma 和 Smashing 把更新集中在让 Agent 读懂设计系统、照评论直接修改。12 月 3 日可以在 ChatGPT 里打开实时的 Figma 画布；12 月 10 日，Figma Agent 可以在画布上搭原型连线，外部 Agent 也能通过 MCP 读写原型。Sidebar 当天收了 OpenRouter 的年度用量报告，11 月智能体密钥已占平台 token 的 79%。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
       ['换配音时，给口型留一次复核', '优设拿真实素材测试了 Seed Audio 的翻译和分轨。要做外语版本，可以先挑一段有清晰口型的对白，分开检查译文、配音和画面是否对得上，再决定这种流程能替你省掉哪一段剪辑。', ['https://www.uisdc.com/seed-audio-review']],
     ],
     sum: {
-      ix: 'Framer Agent 可以直接按评论修改页面。',
+      ix: 'Framer Agent 可以直接按评论修改页面。Figma 可以在 ChatGPT 里打开实时画布，一起改文字、形状和布局。',
       system: 'Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
       visual: 'Remotion 动画与浏览器演示都用代码保留了可编辑的画面结构，分别用于知识讲解和交互呈现。',
-      tool: '优设用 Seed Audio 测试视频翻译和分轨。Sidebar 关注协作约定和模型依赖。Framer 上线轮播效果，Lovable 重做安全视图，Linear 推出文档；Figma 介绍 Agent 沙箱的权限隔离。',
-      field: 'Figma 讨论协作中的 AI 质量，Creative Bloq 讨论生成式广告遭遇的质量质疑；优设从 App Store 年度大奖里看到「AI 退居幕后」。',
+      tool: 'Figma Agent 可以在画布上搭原型连线，外部 Agent 能通过 MCP 读写原型，对话也可以附上 MP4 当参考。优设用 Seed Audio 测试视频翻译和分轨。Framer 上线轮播效果，Lovable 重做安全视图，Linear 推出文档。',
+      field: 'Sidebar 收了 OpenRouter 年度报告：11 月智能体密钥占平台 token 的 79%。Figma 讨论协作中的 AI 质量，优设从 App Store 年度大奖里看到「AI 退居幕后」。',
     },
   },
   11: {
@@ -152,7 +156,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 10 日已收录 56 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月的新增内容集中在代码动画、交互演示、Agent 协作，以及写给 Agent 读的设计系统文档。',
+  lead: '截至 12 月 11 日已收录 60 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月的新增内容集中在代码动画、交互演示、Agent 协作，以及在画布和 ChatGPT 里改原型。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma 用代码图层和 Specs 串起原型、计划与协作；Framer 把 Agent 接进画布、CMS 和发布流程。'],
     ['设计系统开始直接服务 Agent', 'Help Scout 用 design.md 和对齐的 Figma、React 组件反复验证生成效果；Astryx 进入 v0，Figma 支持在工作区发布模板和技能。'],
@@ -160,5 +164,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-10', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-11', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
