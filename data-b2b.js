@@ -1,5 +1,6 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-11。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-12。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
    2026-12-09 补收 12-01 至 12-08 的 8 条，均读过原文或报道正文。
    2026-12-10 补收 12-09 的 2 条，均读过官方原文。
@@ -22,7 +23,10 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-11） ---------- */
+  /* ---------- 12 月（截至 12-12） ---------- */
+  ['12-11','chatgpt','price','off','ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra','发布说明写，GPT-6.3 Astra 分阶段向符合条件的 Plus、Pro、Business、Enterprise 和 Edu 账号开放，改进编程、视觉设计和分析。ChatGPT Work 和 Codex 里，Plus、Pro、Business 和 Enterprise 可以上传视频，询问画面和声音里发生了什么；音频理解也在向这些档位推出。同一账号在 Work 和 Codex 里的权限可以不同，托管工作区还取决于工作区设置。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-11','slack','connect','off','企业可以把自有 Agent 批量装进 Slack','自建 Agent 平台的公司可以用 Add to Slack：由一个管理应用为每个 Agent 创建、安装并管理对应的 Slack 应用，从而按规模把 Agent 放进 Slack。',['Slack 开发者更新日志','https://docs.slack.dev/changelog/2026/12/11/add-to-slack/']],
+  ['12-11','claude','agent','off','Claude Cowork 改在云端运行，桌面 Dispatch 退役','Dispatch 已对所有人退役，包括 Team 和 Enterprise。Cowork 可以在云端运行，从网页、桌面或手机就能发起和查看任务，不必再靠 Dispatch。不能再发 Dispatch 消息，原先在 Dispatch 里创建的定时任务也不再在电脑上运行。手机上可以改用云端 Cowork，或在符合条件的方案里用 Projects 测试版。记忆和聊天不会自动迁移；组织允许时可以下载，Pro、Max 和 Ultra 也可以复制到私人项目。',['Claude 更新日志','https://claude.com/changelog/dispatch-is-now-retired']],
   ['12-10','claude','agent','off','Claude Duet 退出研究预览，在 150 多个国家开放','主动干活的 Claude Duet 不再是研究预览，也没有等候名单，在 150 多个国家向 Pro、Max、Ultra 和 Team 用户开放，欧洲经济区、英国和瑞士仍在准备。它是独立应用，覆盖 iOS、安卓、Mac 和网页，默认用 Opus 5.5，自带云端电脑和浏览器，人离开后也能继续。它会查看已连接的邮件和日历，不等吩咐就接手工作，例如提议下次客户会议的时间、把拖着的幻灯片做出来，或按会议转写做网站原型，并在常用应用里备好草稿，发出去之前仍由人决定。开始处理邮件、日历和文档类工作前，它请求确认的次数大约少了三分之一；付款和删除仍要批准，重要动作会先由单独的分类器核对是否符合用户的要求。企业方案可以申请非公开测试。',['Claude 官方文章','https://claude.com/resources/articles/claude-duet-waitlist-lifted']],
   ['12-10','google','connect','off','Gemini 应用推出插件，把技能和连接应用打包','插件把连接应用和技能按主题捆在一起，用户安装后可以在对话里用 @ 调用。先上线三款，面向 18 岁及以上用户：效率套件做晨间简报、收件箱分拣、从邮件串提取待办、在日历上留出专注时间并做周报；旅行插件覆盖目的地、机票酒店、行程、预订和签证检查；商业插件给小企业主比较价格和评价、回顾上月结果、准备客户会议和做营销帖。须用户自己打开。快速发布和计划发布域已经可用，面向所有 Workspace 客户、Workspace Individual 和个人账号。',['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html']],
   ['12-09','google','agent','off','Gemini agent 向全球企业开放，团队 minis 有自己的 Workspace 账号','Sundar Pichai 宣布 Gemini agent 面向企业全球开放（网页和移动端），直接进入 Workspace，并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等。新推出的协作 Agent「minis」预览上线，无需写代码即可处理入职、周报、发布检查这类重复协调工作；个人 mini 和团队 mini 都有自己的身份，团队 mini 有独立 Workspace 账号。管理员当天起可以加入 Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型下周进入预览。',['Google 博客','https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/']],
@@ -121,10 +125,11 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
-    lead: '截至 12 月 11 日：Claude Duet 退出研究预览，在 150 多个国家向 Pro、Max、Ultra 和 Team 开放，自带云端电脑，付款和删除仍要人批准；Gemini 应用推出效率、旅行和商业三款插件。此前 Gemini agent 向全球企业开放，团队 minis 有自己的 Workspace 账号；豆包工作「AI 同事」向全部飞书企业客户开放，须经审批才上岗；ChatGPT 的 dot 有了自己的邮箱。',
+    lead: '截至 12 月 12 日：ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra，Work 和 Codex 里可以就上传的视频询问画面和声音；企业可以用 Add to Slack 把自有 Agent 批量装进工作区；Claude Cowork 改在云端运行，桌面 Dispatch 退役。此前 Claude Duet 退出研究预览，豆包工作「AI 同事」向全部飞书企业客户开放，须经审批才上岗。',
     sum: {
-      agent: 'Claude Duet 退出研究预览，自带云端电脑和浏览器，开始处理邮件、日历和文档前少问大约三分之一，付款和删除仍要批准；Gemini agent 向全球企业开放，minis 有独立身份；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件；Planner 基础计划可以和 Agent 对话。',
-      connect: 'Gemini 应用推出三款插件，把技能和连接应用打包，可在对话里用 @ 调用；Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
+      agent: 'Claude Cowork 可在云端发起和查看任务，Dispatch 退役；Claude Duet 退出研究预览，付款和删除仍要批准；Gemini agent 向全球企业开放；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件。',
+      connect: '企业可以用 Add to Slack 批量把自有 Agent 装进 Slack；Gemini 应用推出三款插件；Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
+      price: 'ChatGPT 的 Business 和 Enterprise 开始分阶段可用 GPT-6.3 Astra，Work 和 Codex 可分析上传的音视频。',
       govern: 'ChatGPT Work 和 dot 可用 1Password 登录网站，密码不展示给模型；Workspace 管理后台可查看 Gemini Notebook 用量。',
       know: 'Notion 推出 Notetaker；Meet 会后自动生成视频回顾。',
     },
@@ -185,5 +190,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-11', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-12', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

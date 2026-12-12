@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-11。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条。
+   截至 2026-12-12。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
    off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
    可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。 */
@@ -18,9 +18,12 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-11） ---------- */
+  /* ---------- 12 月（截至 12-12） ---------- */
+  ["12-11","lovable","study","off","Lovable 公开用真实应用评测模型的 LovaBench","Lovable 第一次说明内部基准 LovaBench 怎么工作：公开编程基准的分数并不能稳定预测用户是否喜欢生成的应用。它按用户真实会做的那类应用来重建，两个 Agent 分演用户：一个在构建对话里回答追问，另一个在浏览器里试用成品，按每个应用自己的量表打分，检查功能是否真的完成、设计和行为是否符合用途。评测覆盖网页展示、交易平台、业务工具、生成式工具和仪表盘等 13 类，并故意多放复杂应用。评判看的是交互和行为是否坏了，而不是个人审美；也用来比较模型和推理档位，再拿到线上实验里核对。",["Lovable 博客","https://lovable.dev/blog/the-app-is-the-benchmark"]],
+  ["12-11","sidebar","field","media","Sidebar 精选：设计师该如何参与 AI 评测","当期 AI 类精选是 UX Collective 的《The human-centered approach designers bring to AI evals》，提出既然设计师最了解用户，就应参与评估 AI 系统是否可靠。同期还有：在追逐 AI 收益时仍要观察真实用户、AI 能克隆 Lightroom 却复制不了使用者的信任，以及一款看起来像生成结果的免费字体 Slop Sans。日期是 Sidebar 收录日期。",["Sidebar · 12 月 11 日精选","https://sidebar.io/date/2026-12-11"]],
   ["12-10","figma","tool","off","Figma Agent 可以在画布上搭原型，外部 Agent 能通过 MCP 改连线","12 月 10 日的发布说明写：可以让 Figma Agent 在设计文件里用画框搭原型，生成画框之间的连线、修改已有连线，并做出一套可交互组件。Codex、Cursor 和其他外部 Agent 可以通过 Figma 的 MCP 创建、读取和编辑这些连线，再把原型交互翻译进代码库。同一批更新还包括：把动效变量用到交互上，控制时长、缓动和延迟；把任意动效实例放进原型后会自动播放并循环，不必再手动触发。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
   ["12-10","sidebar","field","media","Sidebar 精选：OpenRouter 年度报告，智能体已占大部分 token","当期 AI 类精选是 Peter Walker 的《State of AI, 2026》。OpenRouter 用平台上 3.1 千万亿 token 回顾这一年：2025 年 12 月 1 日那一周处理了 5.4 万亿 token，当时 Grok 4.1 Fast 以 6520 亿居首；2026 年 11 月最后一个完整周达到 250 万亿。到 11 月，智能体 API 密钥发出的 token 占 79%，2025 年 12 月这个比例是 19%。10 月，智能体请求平均携带 86200 个 token，被归为人类使用的密钥大约 3500 个，相差约 24 倍。日期是 Sidebar 收录日期。",["Sidebar · 12 月 10 日精选","https://sidebar.io/date/2026-12-10"]],
+  ["12-09","figma","field","off","Figma：持续的 AI 采用靠习惯，不靠把工具发出去","Figma 的 AI 模型设计总监 Emily Campbell 和洞察负责人 Andrew Hogan 对谈：让采用留下来，要给团队学习的时间、习惯和结构，还要看编制和考核，而不只是把工具交到做产品的人手里。他们把赢的团队说成「更快地少错」：AI 让速度变得平常，但如果做出的东西不能用，只是更快地跑错方向。体验、可读的信息和价值仍由人交付。面对画布上的设计，也可以让工具提出自己没想到的十个问题，用来定义什么叫好、约束是什么。",["Figma 博客","https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/"]],
   ["12-09","sidebar","tool","media","Sidebar 精选：独立设计师用 Claude Code 做原型","当期 AI 类精选是 Teisanu Tudor 的《How I use AI as a solo designer》：作者转到一家 B2B 电商公司做唯一的 UX 设计师后，先在纸上画方案，用 Figma 铺布局和状态、FigJam 画长流程，再用 Claude Code 把交互和动效做成单个 HTML 原型，发布到用 Figma Make 搭的内部原型库；他说从 2 月起只做过一两个 Figma 点击原型。同期还收了生成式 SVG 图案工具 Book of Shapes 和 52 个免费生成式设计小工具 Playgrnd。日期是 Sidebar 收录日期。",["Sidebar · 12 月 9 日精选","https://sidebar.io/date/2026-12-09"]],
   ["12-08","framer","system","off","Framer 推出工作区技能，Agent 在所有项目里复用","技能写一次，Framer Agent 就能在整个工作区的所有项目里使用，不必逐个项目复制。技能可以设为始终生效或按需调用，适合放品牌规则、设计系统、语气和交付检查清单；管理员和编辑可在工作区设置里维护，也可以让 Agent 在任意项目里代为创建。",["Framer 更新日志","https://www.framer.com/updates/workspace-skills"]],
   ["12-08","lovable","tool","off","Lovable 重做项目安全视图","新的安全视图把需要处理的问题集中展示：发布前先看标为严重的发现，每条都说明发现了什么、可能造成什么后果；开启自动修复后，Lovable 会在构建时尝试修复符合条件的数据库问题和有漏洞的依赖包。依赖页列出有已知问题的版本，可以让 Lovable 一起升级。",["Lovable 博客","https://lovable.dev/blog/redesigned-security-view"]],
@@ -33,6 +36,7 @@ const U = [
   ["12-03","figma","system","off","Figma：Agent 用设计系统时怎样防止走样","Figma 博客文章指出，生成的代码可能看起来对，却丢掉了让设计系统可维护的连接，比如变体失去变量绑定、本该用 token 的颜色变成写死的值。作者把 Agent 比作不会提问的新工程师，只知道设计系统里写下来的东西；建议把组件状态和使用规则等决策分层写成文档，同一类问题反复纠正时就该补进上下文。",["Figma 博客","https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"]],
   ["12-03","framer","tool","off","Framer 推出轮播效果，可在画布上直接做轮播","对任意 Stack 用 Framer Agent 或效果菜单添加轮播效果，自带分页、吸附、拖动和滑动交互。可以点 + 添加现成控件，也能把任意绝对定位的子图层改成自定义控件；内置变量和交互可用来设置激活状态、显示页码和切换幻灯片。",["Framer 更新日志","https://www.framer.com/updates/carousel-effect"]],
   ["12-03","linear","tool","off","Linear 推出 Linear Documents","团队可以在计划、项目和 Agent 的上下文里写提案、规格和技术决策，用嵌套页面整理研究资料，并与 Linear Agent 或通过 MCP 接入的自有 Agent 协作；也可以用 MCP 连接现有文档工具，让 Linear Agent 帮忙迁移。同期 Automations（原 Loops）可先检查行为、调整指令再真正执行，Linear 的 MCP 连接也能限定到指定团队。",["Linear 更新日志","https://linear.app/changelog/2026-12-03-linear-documents"]],
+  ["12-02","framer","tool","off","Framer 可通过 MCP 用外部 AI 工具翻译站点","Framer MCP 现已支持本地化，可以用自己常用的 AI 工具翻译站点。同期也加强了内置的 AI 本地化：无论在 Framer 里用 Agent，还是通过 MCP 用别的工具，都可以翻译内容。",["Framer 更新日志","https://www.framer.com/updates/localization-via-mcp"]],
   ["12-02","framer","ix","off","Framer Agent 可以直接按评论修改","在评论上点「Apply with agent」，Framer Agent 就会照评论直接修改；评论也能交给 Automations、Slack Agent 和 MCP 客户端处理。评论同时支持添加图片、按分支筛选、自选邮件通知，并会实时同步、在合并分支时跟着走。",["Framer 更新日志","https://www.framer.com/updates/agent-friendly-comments"]],
   ["12-02","figma","tool","off","Figma 介绍多人协作 Agent 沙箱的权限隔离","Figma 介绍如何为 Figma Make 和 Figma Agent 的多人协作沙箱做隔离：同一文件里多位编辑者和各自的 Agent 共同改画布和代码，而 Agent 会试遍它能拿到的凭据和接口，因此最小权限成了硬性要求。Figma 把每个 Agent 的权限限定得很窄、彼此隔离，并在沙箱之外的可信基础设施里执行授权。",["Figma 博客","https://www.figma.com/blog/how-we-secure-figmas-multiplayer-agent-platform/"]],
   ["12-02","uisdc","visual","media","优设作者开源 Remotion 动画制作流程","作者把知识讲解动画的画面、文案、声音和动效流程做成开源 Skill。文章示范如何按帧写 Remotion 动画、用组件复用镜头，并在代码难以表现真实质感时补入实拍素材。",["优设网 · 作者实践","https://www.uisdc.com/vibe-motion-workflow"]],
@@ -97,7 +101,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '截至 12 月 11 日：12 月刚开始的两个案例可以跟着做，一段是用代码做的知识动画，另一份是在浏览器里运行的演示稿，都保留了文字、画面和动效的结构。随后 Framer、Figma 和 Smashing 把更新集中在让 Agent 读懂设计系统、照评论直接修改。12 月 3 日可以在 ChatGPT 里打开实时的 Figma 画布；12 月 10 日，Figma Agent 可以在画布上搭原型连线，外部 Agent 也能通过 MCP 读写原型。Sidebar 当天收了 OpenRouter 的年度用量报告，11 月智能体密钥已占平台 token 的 79%。',
+    lead: '截至 12 月 12 日：Lovable 公开 LovaBench，用模拟用户和浏览器里的评判给生成的应用打分；Sidebar 收了设计师该如何参与 AI 评测。Figma 在 12 月 9 日的对谈里说，AI 采用要变成习惯和编制，速度本身不能代替能用的体验。补收 12 月 2 日：Framer 可通过 MCP 翻译站点。此前 Figma Agent 可以在画布上搭原型连线，也可以在 ChatGPT 里打开实时画布。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
@@ -107,8 +111,9 @@ const REPORT = {
       ix: 'Framer Agent 可以直接按评论修改页面。Figma 可以在 ChatGPT 里打开实时画布，一起改文字、形状和布局。',
       system: 'Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
       visual: 'Remotion 动画与浏览器演示都用代码保留了可编辑的画面结构，分别用于知识讲解和交互呈现。',
-      tool: 'Figma Agent 可以在画布上搭原型连线，外部 Agent 能通过 MCP 读写原型，对话也可以附上 MP4 当参考。优设用 Seed Audio 测试视频翻译和分轨。Framer 上线轮播效果，Lovable 重做安全视图，Linear 推出文档。',
-      field: 'Sidebar 收了 OpenRouter 年度报告：11 月智能体密钥占平台 token 的 79%。Figma 讨论协作中的 AI 质量，优设从 App Store 年度大奖里看到「AI 退居幕后」。',
+      study: 'Lovable 公开 LovaBench：两个 Agent 分别模拟构建对话和在浏览器里试用成品，按每个应用自己的量表打分。',
+      tool: 'Framer 可通过 MCP 翻译站点。Figma Agent 可以在画布上搭原型连线，外部 Agent 能通过 MCP 读写原型，对话也可以附上 MP4 当参考。优设用 Seed Audio 测试视频翻译和分轨。Framer 上线轮播效果，Lovable 重做安全视图，Linear 推出文档。',
+      field: 'Sidebar 收了设计师参与 AI 评测的讨论，也收过 OpenRouter 年度报告：11 月智能体密钥占平台 token 的 79%。Figma 对谈认为持续的 AI 采用靠习惯和编制。优设从 App Store 年度大奖里看到「AI 退居幕后」。',
     },
   },
   11: {
@@ -156,7 +161,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 11 日已收录 60 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月的新增内容集中在代码动画、交互演示、Agent 协作，以及在画布和 ChatGPT 里改原型。',
+  lead: '截至 12 月 12 日已收录 64 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月的新增内容集中在代码动画、交互演示、Agent 协作，以及用真实应用给生成结果打分。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma 用代码图层和 Specs 串起原型、计划与协作；Framer 把 Agent 接进画布、CMS 和发布流程。'],
     ['设计系统开始直接服务 Agent', 'Help Scout 用 design.md 和对齐的 Figma、React 组件反复验证生成效果；Astryx 进入 v0，Figma 支持在工作区发布模板和技能。'],
@@ -164,5 +169,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-11', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-12', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
