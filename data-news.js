@@ -1,5 +1,6 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-12。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-13。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
    2026-12-12 补收 12-11 的 5 条，均读过官方原文。
    2026-12-11 补收 12-03、12-10 的 5 条，均读过官方原文。
    2026-12-09 补收 12-01 至 12-08 的 7 条，均读过原文或报道正文。
@@ -17,7 +18,9 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-12） ---------- */
+  /* ---------- 12 月（截至 12-13） ---------- */
+  ['12-12','deepseek','feature','off','DeepSeek Harness 0.3.0 候选版可连飞书、钉钉和腾讯文档','官方 GitHub 发布说明写，0.3.0 系列的首个候选版 dsh-v0.3.0-rc.1 发布于 2026-12-12。新增 MCP 与 CLI 连接器，官方连接器包括 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉，可统一管理账号与授权、按需加载工具，也能从 Codex 和 Claude Code 导入 MCP 服务器。实验性即时通讯插件支持 QQ、Telegram、飞书和 Lark，可扫码绑定机器人，在群聊和私聊里派任务、收发文字和媒体。同期还有代码审阅页，可在页面里打开会话，和智能体一起审 PR。',['DeepSeek Harness 发布说明','https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1']],
+  ['12-11','other','feature','off','GitHub Copilot 正式可用 GPT-6.3 Astra','GitHub 更新日志日期为 December 11, 2026。GPT-6.3 Astra 在 GitHub Copilot 正式可用，面向智能体编程、长时间任务和终端操作。早期测试里，它完成终端任务的水平不低于 GPT-6.2 Astra，但用掉的 token 和步骤明显更少；代码审查里找出的真实问题将近 GPT-6.1 Sol 的两倍。按供应商标价、按用量计费。Pro+、Max、Business 和 Enterprise 可在 VS Code、Visual Studio、Copilot CLI、编程智能体、github.com、手机端、JetBrains、Xcode 和 Eclipse 的模型选择器里选用，逐步推出。Business 和 Enterprise 管理员可在模型策略里开关；若没关掉新模型默认启用，新模型会自动打开。',['GitHub 更新日志','https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/']],
   ['12-11','openai','model','off','OpenAI 发布 GPT-6.3 Astra，可直接理解音视频','OpenAI 称 GPT-6.3 Astra 是目前最强的编程、视觉设计和分析模型，12 月 11 日起在 ChatGPT、Codex 和 API 推出，API 模型名为 gpt-6.3-astra。它可以直接理解录音和视频：听得出语气变化和两人同时说话，视频里能把声音和画面动作对上，必要时再听一段或用更高帧率看几秒。持久模式让它就一个请求连续工作数小时，自己检查进展并换方法；在 Codex 里选中该模型后，点推理滑杆旁的无限符号开启，会明显多用 token。Responses API 的持久推理为测试版，单次请求最长 24 小时。',['ChatGPT Learn','https://learn.chatgpt.com/docs/whats-new/gpt-63-astra']],
   ['12-11','openai','feature','off','ChatGPT 停用 Advanced 和 Standard 语音，默认改用 GPT-Live','发布说明写，此前预告的退役已经生效：ChatGPT 语音里的 Advanced 和 Standard 已停用，默认改用 GPT-Live。符合条件的订阅用户仍可在 iOS 和安卓 App 里分享实时视频或屏幕；若 App 版本较旧，实时视频和屏幕共享仍走 Advanced Voice。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   ['12-11','openai','model','off','OpenAI API 上线三款医疗模型配置','GPT-6.3 Astra Healthcare、GPT-6 Luna Healthcare 和 GPT-6.1 Terra Healthcare 已通过 Responses API 向符合条件的客户提供。开启网页搜索后，这些配置可以检索专用的医疗索引并引用医学证据。',['OpenAI 模型发布说明','https://help.openai.com/en/articles/9624314-model-release-notes']],
@@ -27,6 +30,7 @@ const U = [
   ['12-10','google','model','off','Google 发布语音转写模型 Gemini Transcribe Live 1 和 Transcribe 1','这是第一批改用新命名的 Gemini Audio 模型。Live 1 做实时转写，面向级联语音代理和 8kHz 电话，支持 88 种语言，能处理短促、嘈杂的应答和字母数字串；Transcribe 1 做最长 8 小时的批量转写，带词级时间戳，15 分钟以内的录音最多区分 8 个说话人，支持 93 种语言。两者都可以加最多 1000 个自定义词。官方称 Live 1 在 Voice Arena 的流式词错误率和实体准确率排第一，预录音频排第三；在 Artificial Analysis 上，Live 1 流式词错误率 2.6%，Transcribe 1 非流式 2.2%（上一代为 2.6%）。开发者和企业客户当天可在 Google AI Studio 和 Gemini API 使用。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/']],
   ['12-10','google','feature','off','Gemini 已接入 70 多个连接应用，可以在对话里交办','Google 称 Gemini 至今已接入 70 多个连接应用，把原本要切换应用的日常事务放在一处交办。当天继续推出的连接包括：用 any.do 管日历和待办、用 ReadAI 看会议回顾、用 GoDaddy 查域名、用 Hublocal 看店铺数据、用 Realtor.com 找房、用 Calm 放松，以及用 Cost Plus Drugs 比较药价。即将在 Gemini 应用和搜索里支持连接 Apple Health 等健康应用。可以在设置里连接，也可以在对话里用 @ 或直接写出应用名。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-app/connected-apps/']],
   ['12-10','google','feature','off','Chrome 里的 Gemini 技能可以附参考文件，也能自动套用','技能上线后已有人创建了数百万个。这次有三项更新：技能可以附上参考文件，例如团队检查清单或写作样本；可以直接和 Gemini 对话来创建技能，它会追问细节，也可以改技能库里的现成技能，或导入、下载开放的 SKILL.md，保存前由 VirusTotal 扫描提示词注入、恶意软件和钓鱼链接；Gemini 还可以在技能和当前页面相关时自动套用，每项技能能单独开关，仍可用斜杠或加号手动运行。发邮件、加日历等敏感动作前会先请用户确认。',['Google 博客','https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/']],
+  ['12-10','anthropic','event','off','Anthropic 上调风险评估：失准维持「低」，自动化研发改为「不确定」','页面日期为 Dec 10, 2026。Anthropic 更新 8 月风险报告：失准造成的灾难性风险仍评为「低」，但高于 8 月认为证据所显示的「极低」；这次不是因为内部事故，而是当前最强内部模型 Model 7 能力明显更强，评估更难下定论，新判断部分依赖主观估计。自动化 AI 研发的风险从「低」改为「不确定」：还没有模型从零做出自己的后继，但已出现模型独立做出、可直接用于生产的改进；官方认为目前没有前沿实验室挡得住最强的模型权重窃取。下一代前沿模型的预训练推迟到 1 月，不满意还会再延；小规模研发和已有基座的后训练没有停。他们也在试验：新前沿模型先等 14 天，再用于能力研究。',['Anthropic 新闻','https://www.anthropic.com/news/risk-report-updates']],
   ['12-09','google','product','off','Google 把 Gemini agent 推向全球企业，并推出协作 Agent「minis」','Sundar Pichai 宣布 Gemini agent 面向企业全球开放，进入 Workspace 并连接 Jira、Microsoft 365、Salesforce、ServiceNow、Slack 等；预览推出的 minis 是不用写代码就能配置的协作 Agent，团队 mini 有独立的 Workspace 账号。管理员当天起可加入 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型下周进入预览。他还提到近 90% 的财富 100 强企业在用 Gemini。',['Google 博客','https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/']],
   ['12-09','google','feature','off','Google AI Ultra 订阅可在第三方编程 Agent 里用 Gemini 4','Google 启动试点：Google AI Ultra 个人订阅用户可以在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 里直接用 Gemini 4 模型，单独享有每月额度，不占 Antigravity、Gemini App 和 AI Studio 的用量；额度用完可以接 Gemini API 密钥继续。连接只授予推理权限，试点到 2027 年 1 月 9 日，仅限个人 @gmail.com 账号。',['Google 博客','https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/']],
   ['12-09','google','feature','off','Gemini Notebook 换用 Gemini 4，幻觉减少 93%','Google 介绍 Gemini Notebook 对话的一轮升级：由 Gemini 4 推理模型驱动，内部评测中近九成回答比 Gemini 3 更受偏好，总幻觉减少 93%，引用频率提高 21%；最多 600 个来源的大笔记本检索更好，回答平均快 13%，复杂问题快 33% 以上。新增可完全关闭网页搜索的开关，让回答只基于自己提供的资料。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/']],
@@ -130,12 +134,12 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，旗舰模型<mark>能直接听、直接看</mark>',
-    lead: '截至 12 月 12 日：OpenAI 发布 GPT-6.3 Astra，在 ChatGPT、Codex 和 API 推出，可直接理解音视频，持久模式能就一个请求连续工作数小时；ChatGPT 停用 Advanced 和 Standard 语音，默认改用 GPT-Live。Gemini 4 的缓存写入将从 2027 年 1 月 12 日起按基础输入价的 1.25 倍计费。Claude Cowork 可以在云端运行，Dispatch 已退役。此前 Claude Duet 退出研究预览，Google 发布 Gemini Transcribe，并发布可拆图层的 Nano Banana 3。',
+    lead: '截至 12 月 13 日：DeepSeek Harness 发布 0.3.0 候选版，可连接飞书、钉钉、企业微信、腾讯文档和 Notion，实验性即时通讯插件能在飞书群聊里派任务。GitHub Copilot 正式可用 GPT-6.3 Astra。Anthropic 把自动化 AI 研发的灾难性风险从「低」改为「不确定」，并把下一代前沿模型的预训练推迟到 1 月。此前 OpenAI 发布 GPT-6.3 Astra，可直接理解音视频，持久模式能连续工作数小时；ChatGPT 语音默认改为 GPT-Live；Gemini 4 缓存写入将从 2027 年 1 月 12 日起按 1.25 倍输入价计费；Claude Cowork 改在云端运行。',
     sum: {
       model: 'GPT-6.3 Astra 可直接理解音视频，持久模式最长可到 24 小时；API 另上线三款医疗模型配置。Gemini 4 提示缓存写入将按 1.25 倍输入价计费。此前 Transcribe Live 1 做 88 种语言的实时转写，Nano Banana 3 支持拆图层，HappyWan 单次直出 45 秒，MiniMax M4 总参数 2.74 万亿。',
       product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
-      feature: 'ChatGPT 语音默认改为 GPT-Live；Claude Cowork 可在云端发起和查看任务。此前 Gemini 已接入 70 多个连接应用，Chrome 技能可附参考文件，Meet 实时语音翻译换用 Gemini 4 Live Translate，dot 有了专属邮箱。',
-      event: 'Anthropic 与 OpenAI 联合声明，支持加快迁移到后量子密码；阿里成立企业 AI 事业部，由陈宇森统筹。',
+      feature: 'DeepSeek Harness 0.3.0 候选版可连接飞书、钉钉和腾讯文档，并试验在飞书群聊里派任务；GitHub Copilot 正式可用 GPT-6.3 Astra。此前 ChatGPT 语音默认改为 GPT-Live；Claude Cowork 可在云端发起和查看任务。Gemini 已接入 70 多个连接应用，Chrome 技能可附参考文件，Meet 实时语音翻译换用 Gemini 4 Live Translate，dot 有了专属邮箱。',
+      event: 'Anthropic 把失准风险维持在「低」、把自动化 AI 研发改为「不确定」，预训练推迟到 1 月。此前与 OpenAI 联合声明，支持加快迁移到后量子密码；阿里成立企业 AI 事业部，由陈宇森统筹。',
     },
   },
   11: {
@@ -193,5 +197,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-12', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-13', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
