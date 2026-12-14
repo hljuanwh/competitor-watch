@@ -1,5 +1,6 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-13。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-14。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
    2026-12-12 补收 12-11 的 5 条，均读过官方原文。
    2026-12-11 补收 12-03、12-10 的 5 条，均读过官方原文。
@@ -18,7 +19,9 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-13） ---------- */
+  /* ---------- 12 月（截至 12-14） ---------- */
+  ['12-13','other','feature','media','MiniMax 的 M Plan 上线自部署的 DeepSeek V4.1 Flash','IT之家 12 月 13 日 16:34 报道，MiniMax 称 M Plan 里 M4 消耗偏快，办法是给出不同价位，而不是再堆一长串模型。即日起，M Plan 全档位除自有模型外，正式支持 MiniMax 自部署的 DeepSeek V4.1 Flash，可在 MiniMax Code 以及各类 Agent 工具里直接用。要保持全局一致的复杂任务仍由 M4 从头做到尾；能拆开的任务由 M4 做规划与把关，Flash 做检索、编码和测试。MiniMax 称，常见基础研发任务上这种搭配接近 M4 单独做，token 成本降低 72%，同样额度能完成的任务量大约扩大到 3 倍。Flash 的 API 价格与 DeepSeek 官方刊例价一致，并按峰谷分时计价，M Plan 另给数倍用量倍率。MiniMax 还称，在 DeepSeek 开源的 DeepInfer 上做了投机解码和算子优化，同等算力和负载下 Prefill 吞吐提高 5%，Decode 提高 15%。',['IT之家','https://www.ithome.com/1/041/188.htm']],
+  ['12-13','kimi','feature','media','月之暗面称 Kimi K3.1 Pro 已在昇腾超节点完成推理适配和 LoRA 微调','第一财经 12 月 13 日 12:31 报道：12 月 12 日的 2026 昇腾开源软件大会上，月之暗面企业业务负责人黄震昕称，Kimi K3.1 Pro 已在昇腾超节点完成 0Day 推理适配，并在 128 卡昇腾 Atlas 950 SuperPOD 上完成 LoRA 训练微调验证。报道写，后续还会继续做通信与算子适配、联合评测、部署文档和参考架构。同一篇里，MiniMax 首席架构师介绍了 M4 与昇腾联合做的 MSA2 和 MFlashKV：单 token 的 KV 容量下降 4 倍，Prefill 和 Decode 吞吐分别提升 4.48 倍和 8 倍。DeepSeek 在昇腾上的生产级推理是此前已披露的情况，不是这次的新发布。',['第一财经','https://www.yicai.com/news/103479976.html']],
   ['12-12','deepseek','feature','off','DeepSeek Harness 0.3.0 候选版可连飞书、钉钉和腾讯文档','官方 GitHub 发布说明写，0.3.0 系列的首个候选版 dsh-v0.3.0-rc.1 发布于 2026-12-12。新增 MCP 与 CLI 连接器，官方连接器包括 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉，可统一管理账号与授权、按需加载工具，也能从 Codex 和 Claude Code 导入 MCP 服务器。实验性即时通讯插件支持 QQ、Telegram、飞书和 Lark，可扫码绑定机器人，在群聊和私聊里派任务、收发文字和媒体。同期还有代码审阅页，可在页面里打开会话，和智能体一起审 PR。',['DeepSeek Harness 发布说明','https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1']],
   ['12-11','other','feature','off','GitHub Copilot 正式可用 GPT-6.3 Astra','GitHub 更新日志日期为 December 11, 2026。GPT-6.3 Astra 在 GitHub Copilot 正式可用，面向智能体编程、长时间任务和终端操作。早期测试里，它完成终端任务的水平不低于 GPT-6.2 Astra，但用掉的 token 和步骤明显更少；代码审查里找出的真实问题将近 GPT-6.1 Sol 的两倍。按供应商标价、按用量计费。Pro+、Max、Business 和 Enterprise 可在 VS Code、Visual Studio、Copilot CLI、编程智能体、github.com、手机端、JetBrains、Xcode 和 Eclipse 的模型选择器里选用，逐步推出。Business 和 Enterprise 管理员可在模型策略里开关；若没关掉新模型默认启用，新模型会自动打开。',['GitHub 更新日志','https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot/']],
   ['12-11','openai','model','off','OpenAI 发布 GPT-6.3 Astra，可直接理解音视频','OpenAI 称 GPT-6.3 Astra 是目前最强的编程、视觉设计和分析模型，12 月 11 日起在 ChatGPT、Codex 和 API 推出，API 模型名为 gpt-6.3-astra。它可以直接理解录音和视频：听得出语气变化和两人同时说话，视频里能把声音和画面动作对上，必要时再听一段或用更高帧率看几秒。持久模式让它就一个请求连续工作数小时，自己检查进展并换方法；在 Codex 里选中该模型后，点推理滑杆旁的无限符号开启，会明显多用 token。Responses API 的持久推理为测试版，单次请求最长 24 小时。',['ChatGPT Learn','https://learn.chatgpt.com/docs/whats-new/gpt-63-astra']],
@@ -134,11 +137,11 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，旗舰模型<mark>能直接听、直接看</mark>',
-    lead: '截至 12 月 13 日：DeepSeek Harness 发布 0.3.0 候选版，可连接飞书、钉钉、企业微信、腾讯文档和 Notion，实验性即时通讯插件能在飞书群聊里派任务。GitHub Copilot 正式可用 GPT-6.3 Astra。Anthropic 把自动化 AI 研发的灾难性风险从「低」改为「不确定」，并把下一代前沿模型的预训练推迟到 1 月。此前 OpenAI 发布 GPT-6.3 Astra，可直接理解音视频，持久模式能连续工作数小时；ChatGPT 语音默认改为 GPT-Live；Gemini 4 缓存写入将从 2027 年 1 月 12 日起按 1.25 倍输入价计费；Claude Cowork 改在云端运行。',
+    lead: '截至 12 月 14 日：MiniMax 的 M Plan 上线自部署的 DeepSeek V4.1 Flash，能拆开的任务由 M4 规划、Flash 执行，官方称常见研发任务的 token 成本约降 72%。月之暗面在昇腾开源软件大会上称，Kimi K3.1 Pro 已在昇腾超节点完成推理适配，并在 128 卡上完成 LoRA 微调。此前 DeepSeek Harness 发布 0.3.0 候选版，可连接飞书、钉钉、企业微信、腾讯文档和 Notion；GitHub Copilot 正式可用 GPT-6.3 Astra；Anthropic 把自动化 AI 研发的灾难性风险从「低」改为「不确定」，并把下一代前沿模型的预训练推迟到 1 月。',
     sum: {
       model: 'GPT-6.3 Astra 可直接理解音视频，持久模式最长可到 24 小时；API 另上线三款医疗模型配置。Gemini 4 提示缓存写入将按 1.25 倍输入价计费。此前 Transcribe Live 1 做 88 种语言的实时转写，Nano Banana 3 支持拆图层，HappyWan 单次直出 45 秒，MiniMax M4 总参数 2.74 万亿。',
       product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
-      feature: 'DeepSeek Harness 0.3.0 候选版可连接飞书、钉钉和腾讯文档，并试验在飞书群聊里派任务；GitHub Copilot 正式可用 GPT-6.3 Astra。此前 ChatGPT 语音默认改为 GPT-Live；Claude Cowork 可在云端发起和查看任务。Gemini 已接入 70 多个连接应用，Chrome 技能可附参考文件，Meet 实时语音翻译换用 Gemini 4 Live Translate，dot 有了专属邮箱。',
+      feature: 'MiniMax 的 M Plan 全档位上线自部署的 DeepSeek V4.1 Flash；月之暗面称 Kimi K3.1 Pro 已在昇腾超节点完成推理适配，并在 128 卡上完成 LoRA 微调。此前 DeepSeek Harness 0.3.0 候选版可连接飞书、钉钉和腾讯文档，并试验在飞书群聊里派任务；GitHub Copilot 正式可用 GPT-6.3 Astra。此前 ChatGPT 语音默认改为 GPT-Live；Claude Cowork 可在云端发起和查看任务。Gemini 已接入 70 多个连接应用，Chrome 技能可附参考文件，Meet 实时语音翻译换用 Gemini 4 Live Translate，dot 有了专属邮箱。',
       event: 'Anthropic 把失准风险维持在「低」、把自动化 AI 研发改为「不确定」，预训练推迟到 1 月。此前与 OpenAI 联合声明，支持加快迁移到后量子密码；阿里成立企业 AI 事业部，由陈宇森统筹。',
     },
   },
@@ -197,5 +200,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-13', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-14', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
