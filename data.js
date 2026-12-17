@@ -1,5 +1,6 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-11。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-17。全部是公开信息，每条附来源链接。
+   2026-12-17 补收 12-15、12-16 的 5 条，均读过官方原文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-11 补收 12-03、12-10 的 3 条，均读过官方原文。
    2026-12-10 补收 12-02、12-09 的 2 条，均读过官方原文。
    2026-12-09 补收 12-01 至 12-08 的 6 条，均读过原文或报道正文。
@@ -19,7 +20,12 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-11） ---------- */
+  /* ---------- 12 月（截至 12-17） ---------- */
+  ['12-16','notion','deck','off','Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具','12 月 16 日的发布说明写，自定义块进入测试。可以用 Notion Agent，或常用的编程 Agent，基于 Notion 里的数据搭自定义块、数据库视图或全屏页面，用来做数据可视化和交互工具。',NTN('12-16')],
+  ['12-16','claude','deck','off','Claude for PowerPoint 可以同时生成多页幻灯片','更新日志日期为 Dec 16, 2026。Claude for PowerPoint 可以一次做多页，整份演示更快回来。它会沿用所在演示或模板的外观和惯例，从模板起步，并按数据选合适的图表。功能在 Pro、Max、Team 和 Enterprise 正式可用，覆盖网页、Windows 和 Mac 上受支持的 PowerPoint 版本，走现有 Claude 账号和用量上限。',['Claude 更新日志','https://claude.com/changelog/claude-for-powerpoint-parallel-slides']],
+  ['12-16','claude','inline','off','Claude for Word 把对对方修订的改动集中列出，逐条接受或拒绝','同一天的更新日志写，Claude for Word 会把针对对方修订稿所做的修改，作为修订集中列在一处，可以逐条接受或拒绝。',['Claude 更新日志','https://claude.com/changelog/claude-for-word-redlining']],
+  ['12-16','google','agent','off','Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent','12 月 16 日的更新写，符合条件的 Google Workspace Business 套餐开始包含 Gemini for business。Business Standard 和 Plus 在网页和手机上有更高的内置用量，同一个 Gemini agent 可以在 Gmail、Docs、Drive、日历、Chat 一对一私信和 Workspace Studio 里工作，跨应用带上上下文，也能做多步和定时任务。Business Starter 则是网页和手机上的 Gemini for business。团队可以把 Gmail 线程和 Drive 文件做成报告、做深度研究，并建立可复用的技能。已有的自助 Business 账号默认关闭，要超级管理员一次性启用；新开通的自助账号在推到该网域时默认打开。',gw('2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html')],
+  ['12-15','ms','inline','off','微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出','微软 Copilot 博客日期为 Dec 15, 2026。插件库在 Word 和 Excel 正式可用，PowerPoint 在 12 月内推出。在 Copilot 应用和 Cowork 里用的同一批插件，会出现在正在编辑的文件里；IT 批准一次，从哪个入口开始都能用。插件把可复用的技能和连接器等工具包在一起。对 IT 来说，微软、合作伙伴和自建插件在一处审批；开发者发布一次，就能覆盖已支持的各个入口。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/your-plugins-available-across-all-apps/4582076']],
   ['12-10','google','ship','off','Google 云端硬盘可以直接预览 HTML，看到 AI 做出的交互页面','网页版云端硬盘打开 HTML 文件时，显示渲染后的可交互页面，而不再是一堆源码。官方提到，Gemini 等工具越来越多地产出把数据、呈现和逻辑打在同一个文件里的仪表盘、报告和原型；现在可以在云端硬盘里查看、分享和评论这些产物，仍沿用原有的共享和访问控制。预览在隔离环境里进行，样式、脚本和图片必须写在同一个 HTML 文件里，相对路径和外部资源不会加载。没有管理员开关。快速发布和计划发布域从 12 月 8 日起逐步推出，面向所有 Workspace 客户和个人账号。',gw('2026/12/preview-html-files-natively-in-google-drive.html')],
   ['12-10','google','ship','off','云端硬盘里的 HTML 可以在 Google Sites 里打开并发布','在云端硬盘里打开 HTML 文件，选择用 Google Sites 编辑，就会放进一个新的私人网站草稿，页面保持可交互，可以继续加内容、发布和分享；云端硬盘里的原文件不会被改。官方说，这样便于把 AI 工具做出的仪表盘、原型和追踪表分享给团队、客户或学生，不用转换格式。管理员没有新开关，但用户须已开启 Sites 并有权创建和编辑网站。12 月 10 日起向快速发布和计划发布域逐步推出，面向所有 Workspace 客户、Workspace Individual 和个人账号。',gw('2026/12/edit-html-files-from-google-drive-in-google-sites.html')],
   ['12-09','google','agent','off','Gemini agent 和 minis 进入 Workspace，可在 Docs 评论里 @ 它改稿','Google 把 Gemini agent 和专项 Agent「minis」带进 Workspace 各应用：在 Gmail 的 AI Inbox 里一键把多步工作交给 Gemini，Docs、Sheets、Slides 成为 Agent 起草方案、表格和演示的协作画布，对外发邮件前会停在确认步骤。团队 mini 有自己的 Workspace 账号和邮箱，可以在 Chat 里被 @，也可以在 Docs 评论里被 @，实时移动光标给出建议修改，每处改动记入版本历史。minis 先以预览形式推出团队 mini，个人 mini 后续分批上线。',['Google Workspace 博客','https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace']],
@@ -113,7 +119,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，会议记录<mark>开始讲更多语言</mark>',
-    lead: '截至 12 月 11 日：Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate，开译等待降到 2 秒以内。此前 Gemini agent 和 minis 进入 Workspace，可以在 Docs 评论里被 @ 改稿；Google 幻灯片可以一句话改整份演示；Meet 的「帮我记笔记」和会议转写扩到 25 种语言，会后还能自动生成视频回顾；Notion 推出内置会议记录 Notetaker。',
+    lead: '截至 12 月 17 日：Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具；Claude for PowerPoint 可以同时生成多页，Claude for Word 把对对方修订的改动集中列出。Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent；微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出。此前 Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate，开译等待降到 2 秒以内。此前 Gemini agent 和 minis 进入 Workspace，可以在 Docs 评论里被 @ 改稿；Google 幻灯片可以一句话改整份演示；Meet 的「帮我记笔记」和会议转写扩到 25 种语言，会后还能自动生成视频回顾；Notion 推出内置会议记录 Notetaker。',
     sum: {
       agent: 'Gemini agent 和团队 minis 进入 Workspace，mini 有独立账号，可在 Chat 和 Docs 评论里被 @。',
       deck: 'Gemini in Slides 一句话改整份演示，保留改动摘要、撤销和版本历史。',
@@ -182,7 +188,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-11', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-17', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

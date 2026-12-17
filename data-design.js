@@ -1,5 +1,6 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-13。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-17。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
    off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
@@ -19,7 +20,21 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-13） ---------- */
+  /* ---------- 12 月（截至 12-17） ---------- */
+  ["12-17","uisdc","study","media","优设拆解 Skydive 背后的前苹果设计团队","优设文章的发布时间为 2026-12-17 00:56。作者顺着主创名单往回看：台上演示 Skydive 的 Ari Weinstein，2014 年做了 Workflow，次年拿下苹果设计大奖，2017 年被苹果收购后成为快捷指令；2023 年 8 月他离开苹果再次创业，拉上做过浏览器和信息应用的同事，以及参与过 Siri 和桌面搜索的设计师。2025 年 5 月他们放出悬浮在 Mac 桌面上的助手 Sky，当年 10 月 24 日被 OpenAI 收购。作者把这条线写成：2014 年要事先搭好流程，2025 年的 Sky 是告诉电脑想做什么，2026 年的 Skydive 则是一边说、电脑一边做。文中也写，它底层仍用两个月前的模型，速度是靠重做交互拉上来的。",["优设网 · 作者分析","https://www.uisdc.com/skydive-voice-control"]],
+  ["12-16","figma","ix","off","Figma Agent 进入 Slack，可以在讨论里 @ 它改设计","12 月 16 日的发布说明写，可以在团队的 Slack 对话里用 Figma agent。在话题或频道里 @Figma，它会用消息和附件里的上下文，把反馈改到已链接的设计文件、把讨论过的想法做成可交互原型，或把一段对话收成 FigJam 板。做的过程中它会在 Slack 里发进展和链接，同事可以在同一话题里继续问。须由 Slack 工作区管理员安装 Figma for Slack；若应用已安装，还要批准新权限。这些交互消耗 Figma AI 额度，并遵循所选方案的权限。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-16","figma","system","off","Figma 设计系统指南可以在编辑器里改，也能让 Agent 或 MCP 批量维护","同一天的发布说明写，设计系统指南有了更多维护方式：可以在 Figma 里直接打开已有指南并编辑；可以让 Figma agent 修改现有指南；也可以通过 MCP 在整个库里批量新增、编辑和删除。指南的改动要随库发布之后，agent 才会用上。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-16","cbloq","field","media","Creative Bloq 评论 Adobe 在 Photoshop 和 Lightroom 加入关闭生成式 AI 的设置","Creative Bloq 文章发布于 16 December 2026。作者把这看作 Adobe 对不满用户的回应：用户将可以按自己的需要打开或关闭 AI 功能，同时继续用 Adobe 的专业工具。文中写，这项设置会在 1 月扩到 Illustrator 和 InDesign，Premiere 和 After Effects 则在春季跟上；到 1 月底，Photoshop、Lightroom、Illustrator 和 InDesign 都会有这项偏好设置。",["Creative Bloq · 评论","https://www.creativebloq.com/news/adobes-new-ai-off-button-is-a-welcome-response-to-frustrated-users"]],
+  ["12-16","woshipm","ix","media","人人都是产品经理分析 Skydive 与旧版电脑操控的区别","人人都是产品经理文章日期为 2026-12-16。作者转述 Dan Shipper 的说法：Skydive 做的事和以前的电脑操控一样，仍是替人点按钮、切窗口、打字，差别在速度和准度。旧工具是回合制，截一张屏给模型、操作一步、再截一张；Skydive 把整个桌面的实时视频流和语音流连续交给模型，一句话往往还没说完，第一步已经点完。文中引用 OpenAI 的测试：默认档比旧版快 17 倍，极速档到 26 倍；在 OSWorld 2.1 上准确率差不多，单任务耗时从 11 分钟压到大约 2 分钟。",["人人都是产品经理 · 原创分析","https://www.woshipm.com/ai/6511313.html"]],
+  ["12-16","sidebar","field","media","Sidebar 精选：Ramp 品牌团队的「设计工厂」","当期带 AI 标签的精选是 josefrichter.design 的《You too need a design factory》，简介写 Ramp 的品牌团队展示了设计工厂能做什么，标签还有品牌和设计系统。日期是 Sidebar 收录日期。",["Sidebar · 12 月 16 日精选","https://sidebar.io/date/2026-12-16"]],
+  ["12-15","figma","ix","off","Figma Agent 十二月更新：可在评论里 @Figma，记住偏好，可排队任务","12 月 15 日的发布说明列出八项更新。可以在评论话题里 @Figma，agent 会读讨论、必要时追问，再改设计。记忆会把设计偏好、项目目标和决定带到同一文件的后续对话里。Prompt queuing 允许在 agent 工作时装入后续提示，按顺序执行，也可以拖动改顺序。评论里的 agent、记忆，以及模型和投入程度控制，会在接下来几周推出；这些能力面向已开通 Figma agent 的 Figma Design 用户。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-15","figma","ix","off","FigJam、Specs 和 Slides 也能在 ChatGPT 里打开","同一天的发布说明写，可以在 ChatGPT 里用 FigJam 做头脑风暴、用 Specs 对齐需求、用 Slides 分享计划。在画布上和 ChatGPT 一起工作，也可以邀请团队实时协作。需要在 ChatGPT 里安装 Figma 插件。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-15","lovable","ix","off","Lovable 生成图片、视频或音频前，会先请你确认预计花费的额度","更新日志的日期标题是 Dec 15, 2026。当一次图片、视频或音频请求会用掉 5 个及以上 build credits，或费用难以估计时，Lovable 会先问。它说明将要生成什么、预计花费多少额度，然后等你回答。如果预计花费超过余额，它会建议一个放得下的版本，例如更短的片段。对视频和音频，这个确认取代了账号权限里 Media generation 下的那几行。",["Lovable 更新日志","https://docs.lovable.dev/changelog"]],
+  ["12-14","figma","tool","off","Figma 社区可以浏览和搜索连接器","12 月 14 日的发布说明写，可以在 Figma 社区里浏览和搜索精选连接器。连接器把其他工具里的上下文带进 Figma agent，覆盖 Figma Design、FigJam、Slides、Specs 和 Make，例如客户研究、产品数据、团队讨论、项目工单和 PR，也可以从 Figma 把更新发回那些工具。在连接器页面选 Try in，再选一个文件；第一次使用要登录对方服务。也可以在文件里的 agent 对话中，点加号、选 Connectors，再点 Manage。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-14","figma","study","off","Figma 演示用 MCP 把现有代码里的页面带回画布再改版","Figma 博客日期为 December 14, 2026。开发者倡导者 Oscar Watson-Smith 演示：当代码里的产品已经走到设计稿前面时，用 Figma 的 MCP 服务器把应用现有页面拉回画布，不必手工重画，再让编程 agent 在画布上改设计。例子是虚构的网页应用 Tally，他先改入职流程的设计，之后才动生产代码。",["Figma 博客","https://www.figma.com/blog/workflow-lab-mcp/"]],
+  ["12-14","lovable","tool","off","Lovable 接入 Databricks，应用可部署到企业自己的 Databricks 工作区","Lovable 博客日期为 December 14, 2026。和 Databricks 合作后，用 Lovable 做的应用可以部署到公司自己的 Databricks 工作区，并沿用那里的 Unity Catalog 权限。用自己的 Databricks 账号连接，按描述在实时数据上构建，权限由 Unity Catalog 控制，审计日志记的是本人的名字；团队共用的连接可以用服务主体。做好之后，再把应用部署成 Databricks App。",["Lovable 博客","https://lovable.dev/blog/databricks-partnership"]],
+  ["12-14","lovable","visual","off","Lovable 应用的视频功能默认改用 Gemini Omni 1.2 Flash","同一天的更新日志写，应用里的视频功能现在可以用 Google 的 Gemini Omni 1.2 Flash（google/gemini-omni-1.2-flash），并成为新的默认视频模型。它能做最长 15 秒的片段，参考视频可以引导新片段里的运动。已经建在 Gemini Omni 1.1 Flash 上的应用会继续用旧模型，直到让 Lovable 切换。",["Lovable 更新日志","https://docs.lovable.dev/changelog"]],
+  ["12-14","sidebar","field","media","Sidebar 精选：用 AI 设计的流程，从纸上草图到带评论的代码原型","当期 AI 类精选包括 vanjek.co 的《AI design process》。简介写，作者按步骤记录自己的设计流程：从纸上的草图，到带评论的代码原型。标签是 AI、UX 和资源。日期是 Sidebar 收录日期。",["Sidebar · 12 月 14 日精选","https://sidebar.io/date/2026-12-14"]],
   ["12-11","lovable","ix","off","Lovable 可以登录你的账号浏览网页，付款和发送前会先问","更新日志的日期标题是 Dec 11, 2026。可以在只有自己能看的对话里让 Lovable 浏览网站，并登录你自己的账号，例如查看供应商门户上的订单或登录后的仪表盘。它用自己运行的云浏览器，或通过扩展用你本机基于 Chrome 的浏览器。你没有要求的关键步骤，例如付款或发送，会先问你；它不读取密码。网站要登录验证码时，会请你接管浏览器。浏览按对话用量计，浏览器本身不另收费。",["Lovable 更新日志","https://docs.lovable.dev/changelog"]],
   ["12-11","lovable","visual","off","Lovable 应用可用 Seedream 5.5 生成和改图","同一天的更新日志写，应用里的 AI 功能可以用字节的 Seedream 5.5（bytedance/seedream-5.5），比 Seedream 5 Pro 更快、更便宜。可以用文字和最多 10 张参考图生成或修改产品图、广告和海报，也能出透明背景。工作区管理员或所有者要先在连接器里打开字节，然后可以让 Lovable 在应用里使用，或在对话里用它做图。",["Lovable 更新日志","https://docs.lovable.dev/changelog"]],
   ["12-11","lovable","study","off","Lovable 公开用真实应用评测模型的 LovaBench","Lovable 第一次说明内部基准 LovaBench 怎么工作：公开编程基准的分数并不能稳定预测用户是否喜欢生成的应用。它按用户真实会做的那类应用来重建，两个 Agent 分演用户：一个在构建对话里回答追问，另一个在浏览器里试用成品，按每个应用自己的量表打分，检查功能是否真的完成、设计和行为是否符合用途。评测覆盖网页展示、交易平台、业务工具、生成式工具和仪表盘等 13 类，并故意多放复杂应用。评判看的是交互和行为是否坏了，而不是个人审美；也用来比较模型和推理档位，再拿到线上实验里核对。",["Lovable 博客","https://lovable.dev/blog/the-app-is-the-benchmark"]],
@@ -104,7 +119,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '截至 12 月 13 日：Lovable 可以登录你自己的账号浏览网页，付款和发送前会先问；应用里也能用 Seedream 5.5 生成和改图。此前 Lovable 公开 LovaBench，用模拟用户和浏览器里的评判给生成的应用打分；Sidebar 收了设计师该如何参与 AI 评测。Figma 在 12 月 9 日的对谈里说，AI 采用要变成习惯和编制。补收 12 月 2 日：Framer 可通过 MCP 翻译站点。Figma Agent 可以在画布上搭原型连线，也可以在 ChatGPT 里打开实时画布。',
+    lead: '截至 12 月 17 日：优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；设计系统指南可以在编辑器里改，也能让 Agent 或 MCP 批量维护。Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。此前 Lovable 可以登录你自己的账号浏览网页，付款和发送前会先问；应用里也能用 Seedream 5.5 生成和改图。此前 Lovable 公开 LovaBench，用模拟用户和浏览器里的评判给生成的应用打分；Sidebar 收了设计师该如何参与 AI 评测。Figma 在 12 月 9 日的对谈里说，AI 采用要变成习惯和编制。补收 12 月 2 日：Framer 可通过 MCP 翻译站点。Figma Agent 可以在画布上搭原型连线，也可以在 ChatGPT 里打开实时画布。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
@@ -172,5 +187,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-13', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-17', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

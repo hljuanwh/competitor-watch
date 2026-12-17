@@ -1,5 +1,6 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-14。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-17。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   2026-12-17 补收 12-14 至 12-16 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
    2026-12-12 补收 12-11 的 5 条，均读过官方原文。
@@ -19,7 +20,21 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-14） ---------- */
+  /* ---------- 12 月（截至 12-17） ---------- */
+  ['12-16','google','model','off','Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1','Google 博客日期为 Dec 16, 2026。Gemini Live 1 和 Gemini Live Duplex 1 都做低延迟的音视频对话。Duplex 1 是全双工模型，可以同时看、听和说；Live 1 则是面向全球规模的生产引擎升级。当天可以在 Google AI Studio 试用两个模型，手机上的 Gemini 应用可以用 Gemini Live 1。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/']],
+  ['12-16','google','model','off','Google 发布网络安全模型 Gemini Titanium，只向审核通过的合作方开放','同一天的博客介绍 Gemini Titanium，称为面向网络防御的前沿安全模型。它通过 Fairwind 计划里新的 Fairwind Beacon 档位提供给通过额外审核的合作方，这一档要求更严的治理和该计划里最强的安全控制。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/']],
+  ['12-16','google','feature','off','Gemini Notebook 推出沉浸式音频概览测试版','同一天的博客写，Gemini Notebook 最常用的功能之一推出沉浸式音频概览测试版，原有的 Deep Dive 和 Brief 格式继续保留。新格式可以自选音乐、音效，以及多名说话人、语言和口音；Notebook 会按资料建议格式，也可以自己做。官方称人们已经做过超过 2.5 亿个音频概览。未来几周向符合条件的个人、Workspace 和教育账号推出，须年满 18 岁，覆盖网页和手机。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/']],
+  ['12-16','byte','model','media','字节发布视频模型 Seedance 2.6、Seed 2.2 Turbo 和世界模型 Seed-World 1.0 Preview','爱范儿 12 月 16 日 14:16 报道火山引擎 FORCE 原动力大会：火山引擎发布视频生成模型 Seedance 2.6、豆包大模型 Seed 2.2 Turbo，以及世界模型 Seed-World 1.0 Preview。Seedance 2.6 计划本周上线旗舰版和 Flash 版，官方称高动态画面、画面美感和长镜头一致性有提升，对提示词的遵循也更强；下一代 Seedance 3.0 已在路上。Seed 2.2 Turbo 新增音频输入，并加强游戏开发和三维建模等多模态 Agent 任务。现场演示里，Seed-World 可以把一张画还原成可探索的场景，用键盘移动、拖动物体或用自然语言触发事件，并记住已经发生的改变。',['爱范儿','https://www.ifanr.com/1701883']],
+  ['12-15','ali','model','media','阿里发布实时视频生成世界模型 HappyOyster 1.5，文本指令响应快至 1 秒','AIBase 写，发布时间是 2026-12-15 17:54。阿里巴巴 ATH 推出实时视频生成世界模型 HappyOyster 1.5，官方定位为全球首个主动式实时交互的开放式世界模型。它支持 720p、超过 3 分钟的长程生成，并针对闪烁和纹理漂移做了优化。新增实时文本指令控制，除移动和视角外，还可以用文字引导角色行动、编辑场景，从指令到画面响应快至 1 秒；同时引入 3D 增强型时空记忆，镜头折返或主体重新入镜时更稳定地保持场景和身份。1.0 于今年 4 月发布。报道称模型已在官网开放体验。',['AIBase','https://news.aibase.cn/news/32912']],
+  ['12-15','google','model','off','Google 发布决策模型 Gemini Decision 2，支持文本、图像、音视频和 PDF','Google 博客日期为 Dec 15, 2026。Gemini Decision 2 原生支持文本、图像、音频、视频和 PDF。官方称它在 Artificial Analysis Decision Index 上领先，比上一代高 13 分，也比 Gemini Decision 1 更快，输入价仍是每百万 token 0.10 美元，输出 token 不计费。当天可通过 Google AI Studio 里的 Gemini Decisions API 使用，并在 Gemini for business 公开预览。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/']],
+  ['12-15','google','model','off','Google 发布音乐模型 Lyria 4，可围绕自己的录音作曲并局部修改','同一天的博客介绍 Lyria 4。它会先规划整首歌再生成，可以围绕用户自己的录音来写，也能只改一段或一件乐器，已经满意的部分保留下来。当天起在 Google Flow Music、Gemini API、Google AI Studio 和 Gemini 应用推出。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/']],
+  ['12-15','meta','feature','media','Meta 的 Muse 推出 Windows 应用','The Verge 的文章时间是 Dec 15, 2026, 6:46 PM UTC。Meta 开始推出 Muse 的 Windows 应用，可从 Microsoft Store 下载。这是完整的 Windows 应用，不是渐进式网页应用，支持 x64 和 ARM64；可以把电脑权限授给应用，但权限是可选的。Meta 曾在 10 月说 Windows 版会推出，Mac 版已在 9 月发布。',['The Verge','https://www.theverge.com/games/1056824/meta-muse-windows-app']],
+  ['12-15','openai','trend','off','OpenAI 报告：领先企业与一般企业的 AI 用量差距从 4.9 倍扩大到 8.1 倍','OpenAI 文章日期为 December 15, 2026。2026 年企业 AI 用量增长很快，接近中位数的一般企业过去一年用量增加了一倍多；领先企业（前 10%）与一般企业的差距仍从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。用 AI agent 浏览网站和操作软件的经常性使用，领先企业是一般企业的 7 倍。文中举例，Asana 的工程师最多并行使用 4 个 Codex agent，替换一套让代码更难升级的旧测试系统。',['OpenAI','https://openai.com/index/enterprise-ai-in-2027']],
+  ['12-14','deepseek','model','off','DeepSeek 发布 V4.1-Flash-1214，强化自主操作电脑和并行工具调用','DeepSeek 新闻页日期为 2026/12/14。V4.1 Flash 更新到 V4.1-Flash-1214，官方网页、App 和 API 已同步换成新模型，API 调用方式不变。相比 1017 版本，在总输出长度相近时，并行工具调用减少了等待工具返回的次数和时间。页面着重写它通过 Agent 框架自主使用电脑：用户给出权限和明确指令后，模型可以在后台看屏幕并完成一连串操作。这项能力可在 DeepSeek Harness 0.3.0-rc2、Codex、Claude Code 和 OpenCode 里调用。',['DeepSeek 新闻','https://api-docs.deepseek.com/zh-cn/news/news261214/']],
+  ['12-14','openai','product','off','OpenAI 发布 Skydive，在 Mac 上用语音或文字实时操作电脑','OpenAI 文章日期为 December 14, 2026。Skydive 把说出或打出的话变成电脑上的动作，可以看见屏幕、点击、输入并在各个应用间切换，速度超过 ChatGPT 现有电脑操作能力的 10 倍。用户可以看着它做、中途改方向；用语音时，对着它说就能做电脑上的任务。它还能在屏幕上叠一层图示，说明自己在做什么。当天起通过 macOS 版 ChatGPT 桌面应用向欧洲经济区、英国和瑞士以外的全部 Pro 用户，以及全球的 Business Premium 用户推出。',['OpenAI','https://openai.com/index/meet-skydive']],
+  ['12-14','openai','feature','off','ChatGPT 把 Chat 和 Work 合到同一个对话','发布说明日期为 December 14, 2026。ChatGPT 取消单独的 Chat 和 Work 标签，从随口一问到复杂项目都可以在同一个对话里做。更复杂的任务会自动从 Instant 切到更高推理档；中等或更高推理时，任何模型都可以在云端创建或编辑文件，并用内置浏览器在网上操作。统一体验当日起向 Plus、Pro 和 Business 推出，企业版以测试版开始推出。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-14','google','product','off','Google 推出新版 Gemini agent，在一段连续对话里处理日常事务','Google 博客日期为 Dec 14, 2026。新版 Gemini agent 在一段连续对话里处理跨应用和网页的日常事务：主动呈上收件箱里的更新、协调日程，并在后台办杂事。先在美国、加拿大、澳大利亚和韩国推出，可在 Gemini 应用里打开 Agent 标签试用。同一篇还把新的 Gemini Live 能力带到全球 70 多种语言。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/']],
+  ['12-14','google','feature','off','Gemini Live 可以边聊边并行处理多个任务，挂断后继续完成','同一天的博客写，Gemini Live 从回答问题的助手变成能把事做完的 agent。它可以在对话继续的同时并行处理多项请求，在说话的间隙自然插进进展；人挂断之后它仍会继续。也可以中途打断，让它另做一件事，其他任务接着跑。摄像头和屏幕共享做在 Live 里，可以对着眼前的东西直接派任务。这些更新免费，在已有的 Gemini Live 对话里使用。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/']],
   ['12-13','other','feature','media','MiniMax 的 M Plan 上线自部署的 DeepSeek V4.1 Flash','IT之家 12 月 13 日 16:34 报道，MiniMax 称 M Plan 里 M4 消耗偏快，办法是给出不同价位，而不是再堆一长串模型。即日起，M Plan 全档位除自有模型外，正式支持 MiniMax 自部署的 DeepSeek V4.1 Flash，可在 MiniMax Code 以及各类 Agent 工具里直接用。要保持全局一致的复杂任务仍由 M4 从头做到尾；能拆开的任务由 M4 做规划与把关，Flash 做检索、编码和测试。MiniMax 称，常见基础研发任务上这种搭配接近 M4 单独做，token 成本降低 72%，同样额度能完成的任务量大约扩大到 3 倍。Flash 的 API 价格与 DeepSeek 官方刊例价一致，并按峰谷分时计价，M Plan 另给数倍用量倍率。MiniMax 还称，在 DeepSeek 开源的 DeepInfer 上做了投机解码和算子优化，同等算力和负载下 Prefill 吞吐提高 5%，Decode 提高 15%。',['IT之家','https://www.ithome.com/1/041/188.htm']],
   ['12-13','kimi','feature','media','月之暗面称 Kimi K3.1 Pro 已在昇腾超节点完成推理适配和 LoRA 微调','第一财经 12 月 13 日 12:31 报道：12 月 12 日的 2026 昇腾开源软件大会上，月之暗面企业业务负责人黄震昕称，Kimi K3.1 Pro 已在昇腾超节点完成 0Day 推理适配，并在 128 卡昇腾 Atlas 950 SuperPOD 上完成 LoRA 训练微调验证。报道写，后续还会继续做通信与算子适配、联合评测、部署文档和参考架构。同一篇里，MiniMax 首席架构师介绍了 M4 与昇腾联合做的 MSA2 和 MFlashKV：单 token 的 KV 容量下降 4 倍，Prefill 和 Decode 吞吐分别提升 4.48 倍和 8 倍。DeepSeek 在昇腾上的生产级推理是此前已披露的情况，不是这次的新发布。',['第一财经','https://www.yicai.com/news/103479976.html']],
   ['12-12','deepseek','feature','off','DeepSeek Harness 0.3.0 候选版可连飞书、钉钉和腾讯文档','官方 GitHub 发布说明写，0.3.0 系列的首个候选版 dsh-v0.3.0-rc.1 发布于 2026-12-12。新增 MCP 与 CLI 连接器，官方连接器包括 Linear、Notion、腾讯文档、飞书、企业微信、腾讯会议和钉钉，可统一管理账号与授权、按需加载工具，也能从 Codex 和 Claude Code 导入 MCP 服务器。实验性即时通讯插件支持 QQ、Telegram、飞书和 Lark，可扫码绑定机器人，在群聊和私聊里派任务、收发文字和媒体。同期还有代码审阅页，可在页面里打开会话，和智能体一起审 PR。',['DeepSeek Harness 发布说明','https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.1']],
@@ -137,7 +152,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，旗舰模型<mark>能直接听、直接看</mark>',
-    lead: '截至 12 月 14 日：MiniMax 的 M Plan 上线自部署的 DeepSeek V4.1 Flash，能拆开的任务由 M4 规划、Flash 执行，官方称常见研发任务的 token 成本约降 72%。月之暗面在昇腾开源软件大会上称，Kimi K3.1 Pro 已在昇腾超节点完成推理适配，并在 128 卡上完成 LoRA 微调。此前 DeepSeek Harness 发布 0.3.0 候选版，可连接飞书、钉钉、企业微信、腾讯文档和 Notion；GitHub Copilot 正式可用 GPT-6.3 Astra；Anthropic 把自动化 AI 研发的灾难性风险从「低」改为「不确定」，并把下一代前沿模型的预训练推迟到 1 月。',
+    lead: '截至 12 月 17 日：Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1，以及只向审核通过的合作方开放的网络安全模型 Gemini Titanium。OpenAI 发布可在 Mac 上用语音或文字实时操作电脑的 Skydive，并称领先企业与一般企业的 AI 用量差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。DeepSeek 更新至 V4.1-Flash-1214，强化自主操作电脑和并行工具调用。此前 MiniMax 的 M Plan 上线自部署的 DeepSeek V4.1 Flash，能拆开的任务由 M4 规划、Flash 执行，官方称常见研发任务的 token 成本约降 72%。月之暗面在昇腾开源软件大会上称，Kimi K3.1 Pro 已在昇腾超节点完成推理适配，并在 128 卡上完成 LoRA 微调。此前 DeepSeek Harness 发布 0.3.0 候选版，可连接飞书、钉钉、企业微信、腾讯文档和 Notion；GitHub Copilot 正式可用 GPT-6.3 Astra；Anthropic 把自动化 AI 研发的灾难性风险从「低」改为「不确定」，并把下一代前沿模型的预训练推迟到 1 月。',
     sum: {
       model: 'GPT-6.3 Astra 可直接理解音视频，持久模式最长可到 24 小时；API 另上线三款医疗模型配置。Gemini 4 提示缓存写入将按 1.25 倍输入价计费。此前 Transcribe Live 1 做 88 种语言的实时转写，Nano Banana 3 支持拆图层，HappyWan 单次直出 45 秒，MiniMax M4 总参数 2.74 万亿。',
       product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
@@ -200,5 +215,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-14', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-17', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

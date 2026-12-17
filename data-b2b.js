@@ -1,5 +1,6 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-12。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-17。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
    2026-12-09 补收 12-01 至 12-08 的 8 条，均读过原文或报道正文。
@@ -23,7 +24,19 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-12） ---------- */
+  /* ---------- 12 月（截至 12-17） ---------- */
+  ['12-16','google','govern','off','Gemini for business 进入 Workspace Business 套餐，管理员启用后可用','12 月 16 日的更新写，符合条件的 Workspace Business 套餐开始包含 Gemini for business。已有的自助 Business 账号默认关闭，超级管理员在 admin.google.com 的 AI and agents、Settings、Gemini for business 做一次性启用后，全组织可用，再按组织单位或群组调整；新开通的自助账号在推到该网域时默认打开。第三方模型和预付按量额度默认关闭，须管理员另行打开。启用后，Standard 和 Plus 可在 Gmail、Docs、Drive、日历、Chat 一对一和 Workspace Studio 里用同一个 Gemini agent。',gw('2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html')],
+  ['12-16','google','entry','off','Google Chat 里的 AI Agent 支持消息流式输出和会话','同一天的更新写，Google Chat API 可以让开发者用实时消息流和会话来做 AI Agent，网页、安卓和 iOS 都能用。在 Google Cloud 控制台打开 Agentic 功能后，应用会标成 Agent，一对一私信会按会话分开，可以新开话题，也能从最近列表回到旧线程。流式输出会显示正在进行的状态和中间步骤，文字边生成边出现，用户可以随时停止。没有管理员开关，开发者启用后用户就能看到；快速发布和计划发布域已经可用，面向所有 Workspace 客户、Workspace Individual 和个人账号。',gw('2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html')],
+  ['12-16','claude','connect','off','Claude Enterprise 的 MCP tunnels 正式可用','更新日志日期为 Dec 16, 2026。MCP tunnels 在 Claude Enterprise 正式可用，可以把 Claude 连到私有网络里的 MCP 服务器，不必对外开放入站端口。要开通须联系 Anthropic 客户团队。基础设施团队在网络内运行隧道软件，成员再把这些服务器当作自定义连接器使用。HIPAA-ready 组织不可用。研究预览期的隧道会继续工作，但不会自动迁过来。',['Claude 更新日志','https://claude.com/changelog/mcp-tunnels-is-generally-available']],
+  ['12-16','claude','govern','off','Claude Enterprise 安全中心覆盖 Microsoft 365 里的 Claude','同一天的更新日志写，Claude Enterprise 的安全中心现在展示 Excel、Word、PowerPoint 和 Outlook 里 Claude 的安全控制，可以和本组织其他 Claude 设置放在一起看，并对照 Anthropic 的推荐配置。入口在组织设置的 Security posture。覆盖谁能使用 Microsoft 365 里的 Claude、Claude 能否跨 Office 应用工作、代码执行，以及 Microsoft Purview 敏感度标签。',['Claude 更新日志','https://claude.com/changelog/security-center-covers-microsoft-365']],
+  ['12-16','m365','know','off','Copilot 连接器接入 Slack、Zoom 和 Workday 的对话、会议和人员信息','微软 Copilot 博客日期为 Dec 16, 2026。Slack、Zoom 和 Workday 等应用的 Copilot 连接器，把这些应用里的信息连同 Outlook 和 Teams 的内容一起交给 Microsoft 365 Copilot。Slack 连接器处于私人预览。可以检索聊天和消息线程里说过什么、会议应用里的转写、笔记和摘要，以及人力资源系统里的岗位、汇报线和技能。回答会附上来源，链回原来的消息、会议或人员资料。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/find-the-right-people-expertise-context-and-decisions-with-copilot/4582460']],
+  ['12-16','feishu','agent','media','豆包工作开放 AI 同事实时参会技术预览','爱范儿 12 月 16 日 14:16 报道火山引擎 FORCE 原动力大会：豆包工作开放了 AI 同事实时参与会议的技术预览。报道写，它借助豆包大模型的全双工实时 Agent 技术，能在多人会议里判断谁在说话、什么时候该回应，也能一边参与讨论，一边调用工具改文档；人可以随时打断、追问，或让它共享屏幕，在会里把一些工作做完。',['爱范儿','https://www.ifanr.com/1701883']],
+  ['12-15','m365','price','off','Copilot Cowork 开始推出 Mistral Large 4，Grok 模型扩大可用范围','微软 Copilot 博客日期为 Dec 15, 2026。Mistral Large 4 开始通过 Copilot Cowork 向 Frontier 计划客户推出，Copilot Studio 里已有的 Mistral 模型继续可用；位于欧盟和欧洲自由贸易联盟的客户，其数据和处理结果由 Mistral 在该区域内处理。Grok 模型开始向 Frontier 以外的更多组织推出，覆盖 Copilot Chat、Cowork、Word、Excel、PowerPoint 里的 Copilot，以及 Copilot Studio。两者按用量计费，用 Copilot Credits 支付，管理员在 Microsoft 365 管理中心配置谁可以用、怎么计费。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-mistral-large-4-and-more-grok-availability-in-microsoft-copilot/4582112']],
+  ['12-15','claude','connect','off','Salesforce in Claude 在 Team 和 Enterprise 正式可用','更新日志日期为 Dec 15, 2026。Salesforce in Claude 正式可用，在 Salesforce 已做的销售技能之外，新增 Marketing、Revenue Cloud 和 B2B Commerce 的技能。可以在 Claude 里调研客户、准备通话、查看销售管道，并更新 Salesforce。面向 Team 和 Enterprise。管理员先为组织接上 Salesforce，成员再从 Customize、Plugins 添加插件，用自己的 Salesforce 账号登录；插件只在本人已有的 Salesforce 权限内工作。',['Claude 更新日志','https://claude.com/changelog/salesforce-in-claude-is-generally-available']],
+  ['12-15','slack','connect','off','Slack MCP 服务器新增置顶消息工具','Slack 开发者更新日志日期为 December 15, 2026。Slack MCP 服务器新增三项工具：代表已登录用户把消息置顶到频道、取消置顶，以及列出频道里已置顶的消息。置顶和取消置顶不能用于 Slack Connect 频道。',['Slack 开发者更新日志','https://docs.slack.dev/changelog/']],
+  ['12-15','chatgpt','agent','off','ChatGPT Plus 上的 dot 可以用邮件收任务，也能代发邮件','发布说明日期为 December 15, 2026。Plus 上的 dot 开始可以用邮件：认领一个地址后，可以从收件箱给它派任务、转发邮件串或附件，也可以抄送它并说明要怎么帮忙；它会回信并同步进展，不必把收件箱连到 ChatGPT。Plus、Pro 和 Business 还可以让 dot 代为给别人发信，例如询问场地档期；对方可以回复，但只有本人能下指令。已经批准过发给谁、发什么之后，它可以不再逐封询问就发出，默认把本人留在抄送里。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-14','chatgpt','entry','off','ChatGPT 把 Chat 和 Work 合到同一个对话，企业版先以测试版推出','发布说明日期为 December 14, 2026。ChatGPT 取消单独的 Chat 和 Work 标签，从随口一问到复杂项目都可以在同一个对话里做。更复杂的任务会自动从 Instant 切到更高推理档；中等或更高推理时，任何模型都可以在云端创建或编辑文件，并用内置浏览器在网上操作。套餐里的模型不变。ChatGPT 和 Codex 共用一份用量，Instant 上的文字对话在用完额度后仍不限量。统一体验当日起向 Plus、Pro 和 Business 在手机、网页和桌面端推出。企业版以测试版开始推出，管理员可以选择哪些角色能用。桌面应用里的 Codex 仍是单独入口。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
+  ['12-14','google','govern','off','Workspace Studio 可以为单个步骤要求人工批准','12 月 14 日的更新写，Workspace Studio 可以为任意一个动作步骤打开 My approval required。这项开关默认关闭；打开后画布上会标出需要批准，执行到这一步会停下，直到创建者在审批页回应，也盖过自动批准的默认设置。打开 Chat 通知的话，审批请求还会发到 Chat。同一次更新还可以用自定义 Gmail 标签触发流程，并在发送 webhook 时附加自定义 HTTP 头。快速发布和计划发布域已经可用。',gw('2026/12/more-control-over-workspace-studio-flows-with-per-step-approvals-custom-Gmail-label-triggers-and-webhook-headers.html')],
   ['12-11','chatgpt','price','off','ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra','发布说明写，GPT-6.3 Astra 分阶段向符合条件的 Plus、Pro、Business、Enterprise 和 Edu 账号开放，改进编程、视觉设计和分析。ChatGPT Work 和 Codex 里，Plus、Pro、Business 和 Enterprise 可以上传视频，询问画面和声音里发生了什么；音频理解也在向这些档位推出。同一账号在 Work 和 Codex 里的权限可以不同，托管工作区还取决于工作区设置。',['ChatGPT 发布说明','https://help.openai.com/en/articles/6825453-chatgpt-release-notes']],
   ['12-11','slack','connect','off','企业可以把自有 Agent 批量装进 Slack','自建 Agent 平台的公司可以用 Add to Slack：由一个管理应用为每个 Agent 创建、安装并管理对应的 Slack 应用，从而按规模把 Agent 放进 Slack。',['Slack 开发者更新日志','https://docs.slack.dev/changelog/2026/12/11/add-to-slack/']],
   ['12-11','claude','agent','off','Claude Cowork 改在云端运行，桌面 Dispatch 退役','Dispatch 已对所有人退役，包括 Team 和 Enterprise。Cowork 可以在云端运行，从网页、桌面或手机就能发起和查看任务，不必再靠 Dispatch。不能再发 Dispatch 消息，原先在 Dispatch 里创建的定时任务也不再在电脑上运行。手机上可以改用云端 Cowork，或在符合条件的方案里用 Projects 测试版。记忆和聊天不会自动迁移；组织允许时可以下载，Pro、Max 和 Ultra 也可以复制到私人项目。',['Claude 更新日志','https://claude.com/changelog/dispatch-is-now-retired']],
@@ -125,7 +138,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
-    lead: '截至 12 月 12 日：ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra，Work 和 Codex 里可以就上传的视频询问画面和声音；企业可以用 Add to Slack 把自有 Agent 批量装进工作区；Claude Cowork 改在云端运行，桌面 Dispatch 退役。此前 Claude Duet 退出研究预览，豆包工作「AI 同事」向全部飞书企业客户开放，须经审批才上岗。',
+    lead: '截至 12 月 17 日：Gemini for business 进入 Workspace Business 套餐，已有账号须管理员启用；Claude Enterprise 的 MCP tunnels 正式可用，安全中心覆盖 Microsoft 365 里的 Claude。Copilot 连接器接入 Slack、Zoom 和 Workday，豆包工作开放 AI 同事实时参会技术预览。此前 ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra，Work 和 Codex 里可以就上传的视频询问画面和声音；企业可以用 Add to Slack 把自有 Agent 批量装进工作区；Claude Cowork 改在云端运行，桌面 Dispatch 退役。此前 Claude Duet 退出研究预览，豆包工作「AI 同事」向全部飞书企业客户开放，须经审批才上岗。',
     sum: {
       agent: 'Claude Cowork 可在云端发起和查看任务，Dispatch 退役；Claude Duet 退出研究预览，付款和删除仍要批准；Gemini agent 向全球企业开放；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件。',
       connect: '企业可以用 Add to Slack 批量把自有 Agent 装进 Slack；Gemini 应用推出三款插件；Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
@@ -190,5 +203,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-12', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-17', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
