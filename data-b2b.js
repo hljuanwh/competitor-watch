@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-17。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-18。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
@@ -7,7 +7,9 @@
    2026-12-10 补收 12-09 的 2 条，均读过官方原文。
    「官方」= 厂商自己的博客、新闻稿或更新日志；「媒体」= 新闻报道、转载，或发布说明的第三方索引（官方页面无法直接读取时使用）。
    和「CCM 云文档」空间重叠的条目（Notion、Google、微软等）沿用那边已核实的文字和来源。
-   没检索到可核实发布的月份如实留空：钉钉 9 月以外、Slack 9 月以外、企业微信 8 月（报道页无法打开，未收）。 */
+   没检索到可核实发布的月份如实留空：钉钉 9 月以外、Slack 9 月以外、企业微信 8 月（报道页无法打开，未收）。
+   2026-12-18 新增 4 条，均读过原文或报道正文。
+*/
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
 const MSA = ['Microsoft Copilot 博客 · 8 月更新', 'https://techcommunity.microsoft.com/blog/microsoft365copilotblog/what%E2%80%99s-new-in-microsoft-copilot--august-2026/4551960'];
@@ -24,7 +26,11 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-17） ---------- */
+  /* ---------- 12 月（截至 12-18） ---------- */
+  ['12-17','m365','price','off','Microsoft Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出','微软 Copilot 博客日期为 Dec 17, 2026。OpenAI 的 GPT-6.3 Astra 加入 Microsoft Copilot 的模型列表，符合条件的用户可以从当天起在 Copilot Cowork、Word、Excel、PowerPoint 和 Copilot Studio 里选用，Copilot Chat 通过 Frontier 计划推出。Work IQ 用文件、会议、聊天和业务数据为 Astra 提供依据。每个进入 Copilot 的模型都经过测试和安全验证，并按微软负责任 AI 要求审查，Astra 的审查包括针对网络安全风险的评估。Astra 按用量计费，可用范围因地区和组织而异；IT 管理员决定开放哪些模型、给谁用，并在 Microsoft 365 管理中心控制访问和支出。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376']],
+  ['12-17','m365','know','off','Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览','微软 Copilot 博客日期为 Dec 17, 2026。Work IQ 在 Copilot（Chat、Cowork、Autopilot）里已有更深入的内容理解能力，现在向 Microsoft Copilot Studio 和 Work IQ MCP 服务器开放公开预览。它按原格式解析文件里的文字、表格、图片和扫描页，建立标题、段落、表格、页面、图片和评论之间的结构，再转成保留结构的易读文本；Agent 还能拿到文件里的图片和缩略图、长文档目录和文件内语义搜索。微软内部早期测试显示延迟约降低 10%，工具调用少 13%，文件下载少约 79%。它沿用现有权限，和公开预览中的 Work IQ SharePoint 工具配合使用。面向使用 Work IQ 的自定义 Agent，有 Microsoft 365 Copilot 许可的客户按用量用 Copilot Credits 计费。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/now-available-work-iq-context-enhancements-for-agents/4583052']],
+  ['12-17','claude','know','off','Claude Data 的认证查询和实时共享正式可用','更新日志日期为 Dec 17, 2026。Claude Data 的认证查询和实时共享结束测试，正式可用。数据团队可以把批准过的官方查询标为认证查询，新仪表盘可以复用，基于认证查询做的图表会带上标记。实时共享让组织里打开你所分享仪表盘的人，即使没有背后数据源的访问权限，也能看到来自你的连接的结果，范围只包括仪表盘需要的查询。Team 套餐默认开启这两项；多数 Enterprise 组织的认证查询在 2027 年 1 月 6 日默认开启，实时共享在 Enterprise 默认关闭。两者面向 Team 和 Enterprise，覆盖网页、桌面和手机，需要数据仓库或 CRM 这类数据连接器；管理员可以在组织设置的 Artifacts 里分别开关。',['Claude 更新日志','https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga']],
+  ['12-17','claude','govern','off','Smart Reports MCP 进入测试：Claude Enterprise 管理员可以在对话里询问组织的 Claude 用量','更新日志日期为 Dec 17, 2026。Claude Enterprise 管理员可以在普通对话里问 Claude 组织如何使用它，并把回答和 CRM 等自有连接器的数据对照。开始前，所有者要在组织设置的能力 > 分析里打开 Smart Reports MCP，想用的人再在自己的设置 > 能力里打开；打开后可能要几天才会显示组织的用量数据。该功能面向符合条件的 Claude Enterprise 组织测试，默认关闭，所有者、管理员和有分析权限的自定义角色可以使用。',['Claude 更新日志','https://claude.com/changelog/smart-reports-mcp']],
   ['12-16','google','govern','off','Gemini for business 进入 Workspace Business 套餐，管理员启用后可用','12 月 16 日的更新写，符合条件的 Workspace Business 套餐开始包含 Gemini for business。已有的自助 Business 账号默认关闭，超级管理员在 admin.google.com 的 AI and agents、Settings、Gemini for business 做一次性启用后，全组织可用，再按组织单位或群组调整；新开通的自助账号在推到该网域时默认打开。第三方模型和预付按量额度默认关闭，须管理员另行打开。启用后，Standard 和 Plus 可在 Gmail、Docs、Drive、日历、Chat 一对一和 Workspace Studio 里用同一个 Gemini agent。',gw('2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html')],
   ['12-16','google','entry','off','Google Chat 里的 AI Agent 支持消息流式输出和会话','同一天的更新写，Google Chat API 可以让开发者用实时消息流和会话来做 AI Agent，网页、安卓和 iOS 都能用。在 Google Cloud 控制台打开 Agentic 功能后，应用会标成 Agent，一对一私信会按会话分开，可以新开话题，也能从最近列表回到旧线程。流式输出会显示正在进行的状态和中间步骤，文字边生成边出现，用户可以随时停止。没有管理员开关，开发者启用后用户就能看到；快速发布和计划发布域已经可用，面向所有 Workspace 客户、Workspace Individual 和个人账号。',gw('2026/12/ai-agents-in-google-chat-now-support-message-streaming-and-sessions-for-an-improved-experience.html')],
   ['12-16','claude','connect','off','Claude Enterprise 的 MCP tunnels 正式可用','更新日志日期为 Dec 16, 2026。MCP tunnels 在 Claude Enterprise 正式可用，可以把 Claude 连到私有网络里的 MCP 服务器，不必对外开放入站端口。要开通须联系 Anthropic 客户团队。基础设施团队在网络内运行隧道软件，成员再把这些服务器当作自定义连接器使用。HIPAA-ready 组织不可用。研究预览期的隧道会继续工作，但不会自动迁过来。',['Claude 更新日志','https://claude.com/changelog/mcp-tunnels-is-generally-available']],
@@ -138,7 +144,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
-    lead: '截至 12 月 17 日：Gemini for business 进入 Workspace Business 套餐，已有账号须管理员启用；Claude Enterprise 的 MCP tunnels 正式可用，安全中心覆盖 Microsoft 365 里的 Claude。Copilot 连接器接入 Slack、Zoom 和 Workday，豆包工作开放 AI 同事实时参会技术预览。此前 ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra，Work 和 Codex 里可以就上传的视频询问画面和声音；企业可以用 Add to Slack 把自有 Agent 批量装进工作区；Claude Cowork 改在云端运行，桌面 Dispatch 退役。此前 Claude Duet 退出研究预览，豆包工作「AI 同事」向全部飞书企业客户开放，须经审批才上岗。',
+    lead: '截至 12 月 18 日：Microsoft Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出；Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览。Claude Data 的认证查询和实时共享正式可用，Smart Reports MCP 进入测试，Claude Enterprise 管理员可以在对话里询问组织的 Claude 用量。此前 Gemini for business 进入 Workspace Business 套餐，已有账号须管理员启用；Claude Enterprise 的 MCP tunnels 正式可用，安全中心覆盖 Microsoft 365 里的 Claude。Copilot 连接器接入 Slack、Zoom 和 Workday，豆包工作开放 AI 同事实时参会技术预览。',
     sum: {
       agent: 'Claude Cowork 可在云端发起和查看任务，Dispatch 退役；Claude Duet 退出研究预览，付款和删除仍要批准；Gemini agent 向全球企业开放；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件。',
       connect: '企业可以用 Add to Slack 批量把自有 Agent 装进 Slack；Gemini 应用推出三款插件；Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
@@ -203,5 +209,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-17', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-18', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-17。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-18。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    2026-12-17 补收 12-14 至 12-16 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
@@ -10,7 +10,9 @@
    范围：模型发布、新产品、新功能、新趋势、资本动向、监管与行业事件，重点是前三类和趋势。
    「官方」= 公司自己的博客或新闻稿；「媒体」= 新闻报道、周报或第三方索引。
    周报类来源（Tech Startups、Digital Applied、AI Funding）只用于它们明确写出日期和主体的条目。
-   OpenAI 官方页面检索时返回 403，相关条目用媒体报道或发布说明索引。 */
+   OpenAI 官方页面检索时返回 403，相关条目用媒体报道或发布说明索引。
+   2026-12-18 新增 4 条，均读过原文或报道正文。
+*/
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
 const TS  = ['Tech Startups · 10 月 5–9 日周报', 'https://techstartups.com/2026/10/09/top-ai-news-stories-this-week-october-5-9-2026/'];
@@ -20,7 +22,11 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-17） ---------- */
+  /* ---------- 12 月（截至 12-18） ---------- */
+  ['12-17','anthropic','trend','off','Anthropic 发布 Claude Conjectures：Claude 从公开科学数据找出的生物学候选发现目录，并提供最多 1 亿美元资助','Anthropic 页面标注 Published Dec 17, 2026。过去两个月，Anthropic 分子生物团队和多组 Claude Agent 一起分析公开的基因组数据，做出数万个候选发现。现在公开其中精选的数百个，作为开放目录 Claude Conjectures，研究者可以查看每条背后的证据，挑选自己认为值得的继续研究；同时启动资助计划，提供最多 1 亿美元，支持科学家验证这些猜想。',['Anthropic','https://www.anthropic.com/conjectures']],
+  ['12-17','meta','model','off','Meta 向开发者开放语音到语音模型 Muse Realtime Voice，可接到自己的 Agent 上','Meta 开发者博客日期为 Dec 17, 2026。Muse Realtime Voice 是面向 Agent 场景、低延迟的语音到语音模型，已在 Meta Model API 上线。它自己处理对话轮次，需要查询、深入推理或执行动作时，把工作交给开发者已有的 Agent，或交给 Muse 推理模型；后台工作进行时对话可以继续。可选 200 多种音色、11 种语言，可以设定人设和回复前等待的时长。价格为每分钟会话 0.02 美元，加上委派产生的推理 token。Meta AI Research 博客同日的文章写，它已经支撑 Muse 的语音能力。',['Meta 开发者博客','https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice']],
+  ['12-17','other','model','off','Mistral 预览开放权重模型 Mistral 5 Nano 和 Mistral 5 Flash','Mistral 官方博客日期为 December 17, 2026。Mistral 与 NVIDIA 及 Nemotron 联盟合作，发布 Mistral 5 系列的预览版 Mistral 5 Nano 和 Mistral 5 Flash，均为开放权重。Nano 有 950 亿参数（70 亿激活），约为一般前沿模型体积的十分之一，可在单张 NVIDIA Hopper GPU 上运行；Flash 有 4220 亿参数（240 亿激活），官方称其表现与 DeepSeek、GLM、千问的最新模型相当，在 Artificial Analysis 智能指数上得 40.4 分。',['Mistral 官方博客','https://mistral.ai/news/mistral-5/']],
+  ['12-17','tencent','model','media','腾讯混元发布图像模型 Hy Image 3.5，可直出透明背景素材','量子位文章时间为 2026-12-17 11:24，正文写 12 月 17 日腾讯混元正式发布混元图像 3.5（Hy Image 3.5）。它支持文生图和图生图，单次最多上传 5 张参考图，最高 2K 分辨率，支持基于历史上下文的连续创作与编辑；新增透明图生成，可直出带 Alpha 通道的素材，也能抠图和分割图层；支持英语及日语、韩语、法语等 10 余种语言的指令，并在画面中渲染对应文字。腾讯内部数百名设计师盲测显示，较上一代 Hy Image 3.5 preview 文生图提升 20%、图生图提升 27%、多轮生成一致性提升近 50%。2K 图像在腾讯云 API 的价格为 0.20 元/张，已上线元宝、WorkBuddy、ima 等产品。',['量子位','https://www.qbitai.com/2026/12/517675.html']],
   ['12-16','google','model','off','Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1','Google 博客日期为 Dec 16, 2026。Gemini Live 1 和 Gemini Live Duplex 1 都做低延迟的音视频对话。Duplex 1 是全双工模型，可以同时看、听和说；Live 1 则是面向全球规模的生产引擎升级。当天可以在 Google AI Studio 试用两个模型，手机上的 Gemini 应用可以用 Gemini Live 1。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/']],
   ['12-16','google','model','off','Google 发布网络安全模型 Gemini Titanium，只向审核通过的合作方开放','同一天的博客介绍 Gemini Titanium，称为面向网络防御的前沿安全模型。它通过 Fairwind 计划里新的 Fairwind Beacon 档位提供给通过额外审核的合作方，这一档要求更严的治理和该计划里最强的安全控制。',['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/']],
   ['12-16','google','feature','off','Gemini Notebook 推出沉浸式音频概览测试版','同一天的博客写，Gemini Notebook 最常用的功能之一推出沉浸式音频概览测试版，原有的 Deep Dive 和 Brief 格式继续保留。新格式可以自选音乐、音效，以及多名说话人、语言和口音；Notebook 会按资料建议格式，也可以自己做。官方称人们已经做过超过 2.5 亿个音频概览。未来几周向符合条件的个人、Workspace 和教育账号推出，须年满 18 岁，覆盖网页和手机。',['Google 博客','https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/']],
@@ -152,7 +158,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，旗舰模型<mark>能直接听、直接看</mark>',
-    lead: '截至 12 月 17 日：Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1，以及只向审核通过的合作方开放的网络安全模型 Gemini Titanium。OpenAI 发布可在 Mac 上用语音或文字实时操作电脑的 Skydive，并称领先企业与一般企业的 AI 用量差距从 5 月的 4.9 倍扩大到 11 月的 8.1 倍。DeepSeek 更新至 V4.1-Flash-1214，强化自主操作电脑和并行工具调用。此前 MiniMax 的 M Plan 上线自部署的 DeepSeek V4.1 Flash，能拆开的任务由 M4 规划、Flash 执行，官方称常见研发任务的 token 成本约降 72%。月之暗面在昇腾开源软件大会上称，Kimi K3.1 Pro 已在昇腾超节点完成推理适配，并在 128 卡上完成 LoRA 微调。此前 DeepSeek Harness 发布 0.3.0 候选版，可连接飞书、钉钉、企业微信、腾讯文档和 Notion；GitHub Copilot 正式可用 GPT-6.3 Astra；Anthropic 把自动化 AI 研发的灾难性风险从「低」改为「不确定」，并把下一代前沿模型的预训练推迟到 1 月。',
+    lead: '截至 12 月 18 日：Anthropic 发布 Claude Conjectures，公开 Claude 从公开科学数据里找出的生物学候选发现目录，并提供最多 1 亿美元资助。Meta 向开发者开放语音到语音模型 Muse Realtime Voice，Mistral 预览开放权重模型 Mistral 5 Nano 和 Mistral 5 Flash，腾讯混元发布图像模型 Hy Image 3.5。此前 Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1，以及只向审核通过的合作方开放的网络安全模型 Gemini Titanium。OpenAI 发布可在 Mac 上用语音或文字实时操作电脑的 Skydive；DeepSeek 更新至 V4.1-Flash-1214，强化自主操作电脑和并行工具调用。',
     sum: {
       model: 'GPT-6.3 Astra 可直接理解音视频，持久模式最长可到 24 小时；API 另上线三款医疗模型配置。Gemini 4 提示缓存写入将按 1.25 倍输入价计费。此前 Transcribe Live 1 做 88 种语言的实时转写，Nano Banana 3 支持拆图层，HappyWan 单次直出 45 秒，MiniMax M4 总参数 2.74 万亿。',
       product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
@@ -215,5 +221,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-17', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-18', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

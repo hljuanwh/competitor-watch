@@ -1,5 +1,5 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-17。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-18。全部是公开信息，每条附来源链接。
    2026-12-17 补收 12-15、12-16 的 5 条，均读过官方原文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-11 补收 12-03、12-10 的 3 条，均读过官方原文。
    2026-12-10 补收 12-02、12-09 的 2 条，均读过官方原文。
@@ -7,7 +7,9 @@
    2026-11-17 补收 11-16 的 1 条（Google Docs 对比 Word 文件）。
    7 月 15 条沿用 2026-11-07 检索结果；8–11 月 45 条于 2026-11-15 检索并逐条读过原文（含补查的 Google 8、9 月上中旬 7 条）。
    「官方」= 厂商自己的更新日志或博客；「媒体」= 新闻报道或转载（官方原文没能读到时使用）。
-   WPS 8–11 月、钉钉文档除 9/23 外，没有检索到可核实的新发布，如实留空。 */
+   WPS 8–11 月、钉钉文档除 9/23 外，没有检索到可核实的新发布，如实留空。
+   2026-12-18 新增 4 条，均读过原文或报道正文。
+*/
 window.CW_DATA = (function () {
 const GWU7 = ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/2026/07'];
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -20,7 +22,11 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-17） ---------- */
+  /* ---------- 12 月（截至 12-18） ---------- */
+  ['12-17','claude','deck','off','Claude Sheets 正式可用：一句话生成可协作编辑的表格','更新日志日期为 Dec 17, 2026。Claude Sheets 正式可用，正在向包括 Free 在内的所有套餐推出。在任意对话里让 Claude 做一个追踪表、预算或财务模型，会得到带多个标签页和公式的表格，你和团队可以继续和 Claude 一起编辑。同时可用的还有：连接表格，从连接器填入一个标签页，点一下刷新，不用重新导出数据；动态表格，拖动滑块测试模型里的不同情景，也能把任意数字追溯到它的公式；自定义图表，描述一种图表，直接画在表格上；导览，由 Claude 一步步带你看懂一张大表。Claude Data 现在能读取 Claude Sheets 里的数据，另外新增数据透视表、筛选视图、更多函数，也能容纳更大的表格。Enterprise 套餐里，没有做过设置的符合条件组织会在 1 月 6 日默认开启。',['Claude 更新日志','https://claude.com/changelog/claude-sheets-is-generally-available']],
+  ['12-17','google','ship','off','Google Docs 和云端硬盘手机应用可以直接查看、编辑和协作 Markdown 文件','Google Workspace Updates 页面日期为 December 17, 2026。Google 今年早些时候让 Markdown（.md 或 .markdown）文件能在 Google Docs 里原生查看、编辑和共同编写，并在云端硬盘里预览；现在这项能力扩展到 Android 和 iOS 手机。可以在手机上直接处理 Markdown 文件，文件保持原生格式；官方举例包括在外查看技术文档、修改项目说明，以及审阅 AI 生成的草稿。没有管理员开关，快速发布和计划发布域均已可用，面向所有 Workspace 客户和个人 Google 账号。',['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/view-edit-and-collaborate-on-markdown-files-natively-on-Google-Docs-and-Drive-mobile-apps.html']],
+  ['12-17','google','ship','off','Google Vids 把文档和 PDF 转成视频，可以选类型、时长和风格','Google Workspace Updates 页面日期为 December 17, 2026。用 Google Vids 把 Google 文档或 PDF 转成视频时，可以选择做摘要、推介或分步指南，也可以直接把文档文字当视频脚本；时长可选 30 秒、1 分钟或 2–3 分钟；视觉风格可选 3D 插画、图形波普、世纪中叶极简等更新后的风格，也可以上传自己的参考图。Vids 还会把文档或 PDF 里相关的图片自动放进视频，让结果更接近原文。可以从 Google Vids 或 Google Docs 使用。快速发布和计划发布域从 12 月 10 日起逐步推出。',['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/turn-google-docs-and-pdfs-into-higher-quality-customizable-videos-with-Google-Vids.html']],
+  ['12-17','ms','scope','off','Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.3 Astra','微软 Copilot 博客日期为 Dec 17, 2026。OpenAI 的 GPT-6.3 Astra 加入 Microsoft Copilot 的模型列表，符合条件的用户可以从当天起在 Copilot Cowork、Word、Excel、PowerPoint 和 Copilot Studio 里选用，Copilot Chat 通过 Frontier 计划推出。Work IQ 用文件、会议、聊天和业务数据为 Astra 提供依据。Astra 按用量计费，可用范围因地区和组织而异；IT 管理员在 Microsoft 365 管理中心决定开放哪些模型、给谁用，以及控制支出。',['Microsoft Copilot 博客','https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376']],
   ['12-16','notion','deck','off','Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具','12 月 16 日的发布说明写，自定义块进入测试。可以用 Notion Agent，或常用的编程 Agent，基于 Notion 里的数据搭自定义块、数据库视图或全屏页面，用来做数据可视化和交互工具。',NTN('12-16')],
   ['12-16','claude','deck','off','Claude for PowerPoint 可以同时生成多页幻灯片','更新日志日期为 Dec 16, 2026。Claude for PowerPoint 可以一次做多页，整份演示更快回来。它会沿用所在演示或模板的外观和惯例，从模板起步，并按数据选合适的图表。功能在 Pro、Max、Team 和 Enterprise 正式可用，覆盖网页、Windows 和 Mac 上受支持的 PowerPoint 版本，走现有 Claude 账号和用量上限。',['Claude 更新日志','https://claude.com/changelog/claude-for-powerpoint-parallel-slides']],
   ['12-16','claude','inline','off','Claude for Word 把对对方修订的改动集中列出，逐条接受或拒绝','同一天的更新日志写，Claude for Word 会把针对对方修订稿所做的修改，作为修订集中列在一处，可以逐条接受或拒绝。',['Claude 更新日志','https://claude.com/changelog/claude-for-word-redlining']],
@@ -119,7 +125,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，会议记录<mark>开始讲更多语言</mark>',
-    lead: '截至 12 月 17 日：Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具；Claude for PowerPoint 可以同时生成多页，Claude for Word 把对对方修订的改动集中列出。Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent；微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出。此前 Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate，开译等待降到 2 秒以内。此前 Gemini agent 和 minis 进入 Workspace，可以在 Docs 评论里被 @ 改稿；Google 幻灯片可以一句话改整份演示；Meet 的「帮我记笔记」和会议转写扩到 25 种语言，会后还能自动生成视频回顾；Notion 推出内置会议记录 Notetaker。',
+    lead: '截至 12 月 18 日：Claude Sheets 正式可用，在对话里一句话生成可协作编辑的表格；Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.3 Astra。Google Docs 和云端硬盘手机应用可以直接查看、编辑和协作 Markdown 文件，Google Vids 把文档和 PDF 转成视频时可以选类型、时长和风格。此前 Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具；Claude for PowerPoint 可以同时生成多页，Claude for Word 把对对方修订的改动集中列出。Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent；微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出。此前 Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate。',
     sum: {
       agent: 'Gemini agent 和团队 minis 进入 Workspace，mini 有独立账号，可在 Chat 和 Docs 评论里被 @。',
       deck: 'Gemini in Slides 一句话改整份演示，保留改动摘要、撤销和版本历史。',
@@ -188,7 +194,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-17', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-18', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

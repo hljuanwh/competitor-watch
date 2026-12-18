@@ -1,10 +1,12 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-17。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-18。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
    off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
-   可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。 */
+   可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。
+   2026-12-18 新增 9 条，均读过原文或报道正文。
+*/
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
 const FIG3 = ['Figma 博客', 'https://www.figma.com/blog/how-3d-transforms-and-figmas-agent-brought-a-launch-video-to-life/'];
@@ -20,7 +22,16 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-17） ---------- */
+  /* ---------- 12 月（截至 12-18） ---------- */
+  ["12-18","uisdc","ix","media","优设讨论 AI 产品的「摩擦设计」：何时该让用户停一下","优设文章的发布时间为 2026-12-18 00:55。文章认为，AI 从对话框变成直接替人干活的智能体后，一味追求顺滑可能放大失误的代价。作者把摩擦分为四种强度：不打断、提醒、确认、阻断，并主张选最低有效强度；摩擦出现的时机分为开始前对齐方向、运行中展示真实进度并允许中途干预、完成后让 AI 主动暴露最不确定的假设或与用户习惯冲突的改动。文章还提出「自适应摩擦」：配合顺利时摩擦逐步减弱，出现失误或进入未授权的新场景时再提高。",["优设网 · 作者文章","https://www.uisdc.com/ai-friction-design"]],
+  ["12-18","uisdc","field","media","优设介绍淘宝设计团队把 AI 接入设计审核流程","优设文章的发布时间为 2026-12-18 01:55，作者为淘宝设计团队。文章写营销活动会产生大量投放素材，设计师要逐一核对品牌标识、活动信息、文字、构图和媒介要求。团队先拆解设计师审核一张素材时的判断过程，再按标志与字体、IP 形象、营销海报分别梳理审核重点，把素材识别与分类、规范核对、视觉评估组织成工作流，并把 AI 辅助审核接入法务审核流程，供审核人员查看规范核对结果和问题提示。文章最后写，AI 处理重复工作，对场景的理解和视觉判断仍要设计师来做。",["优设网 · 淘宝设计","https://www.uisdc.com/brand-ai-review"]],
+  ["12-18","uisdc","tool","media","优设实测：用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏","优设文章的发布时间为 2026-12-18 00:15。作者拿一张园区效果图，在 Codex 里让 GPT-6.3 Astra 用 Three.js 在浏览器里搭出可交互的智慧园区大屏：白模过渡到夜景、拆开楼层、定位报警点。作者边看边提修改意见，例如调整流光强弱、比较四版标题和底部导航排版、把消防监测改成只标异常点。作者估计，前期方案用简模、现成图表和模拟数据，半个多小时到一个小时能出一版；按以往排期会先留一到两个工作日。作者认为，能亲手点一遍、在开发还原前发现漏掉的交互步骤，比单纯出图快更有吸引力。",["优设网 · 实测","https://www.uisdc.com/smart-campus-dashboard"]],
+  ["12-17","lovable","tool","off","Lovable 可以做原生 iPhone 和 Android 应用，并准备上架材料","Lovable 博客日期为 December 17, 2026。可以在新项目或已有项目里用 Lovable 做原生 iPhone 和 Android 应用，在云端的 iPhone、Android 模拟器或自己的手机上测试，再发布到 App Store 和 Google Play。连接开发者账号后，Lovable 构建并签名应用，准备图标、应用信息、商店描述、关键词、截图、可选的预览视频和给审核人员的测试账号；App Store 的构建由 Lovable 上传到 App Store Connect，再由你提交审核；Google Play 则打包成一个文件，由你在 Play Console 上传。做手机应用包含在所有套餐里，用常规额度；12 月 31 日前，开启手机应用的第一条提示免费，最多 20 个额度。更新日志同一天也记录了这项测试版功能。",["Lovable 博客","https://lovable.dev/blog/native-mobile-apps-in-lovable"]],
+  ["12-17","figma","tool","off","Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，也能导出 PDF","12 月 17 日的发布说明写，Figma Specs 更新：可以给文字加下划线或高亮，标出需求或决定；可以 @ 同事，请对方在需要的地方给意见；可以加入视频，展示交互怎么运作或做简短演示；可以把代码图层拖进 Spec，让同事看到设计的行为，并从 Spec 打开代码图层修改；粘贴 Figma 文件链接时，可以选择显示为紧凑链接或可预览的嵌入；按 Cmd+F 可以搜索独立的和画布上的 Spec；也可以把 Spec 导出为 PDF 分享或打印。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
+  ["12-17","figma","field","off","Figma 介绍内部给数据团队 Agent 共用的上下文与技能系统 Data OS","Figma 博客日期为 December 17, 2026。Figma 数据团队做了一个叫 Data OS 的共享系统，汇集业务背景、上下文、技能和工作流，供团队的 AI Agent 自动使用。它是一个 Git 仓库，分为每位数据科学家的个人目录、各团队目录和全组织目录；agents.md 指示 Agent 依次查个人、团队和组织目录。个人目录里，只要让 Agent「记住」就能保存上下文。要把上下文分享给团队或全组织时，先由 AI Agent 检查是否值得长期保留、是否重复、是否含敏感信息、是否有明确负责人和资产 ID，再由团队成员批准。",["Figma 博客","https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/"]],
+  ["12-17","smashing","study","media","Smashing：vibe coding 加快开发，也会积累无障碍方面的欠账","文章署名日期为 Dec 17, 2026。作者写，vibe coding 让 AI 生成网站和应用的大部分基础，人再按感觉调整，交付更快，但大语言模型会漏掉让残障人士能用界面的东西，无障碍欠账随之累积。文章讨论 AI 工具为什么会复制无障碍不佳的设计模式、自动化测试能查出什么和查不出什么，以及怎样把无障碍放进工作流的每个阶段。",["Smashing Magazine","https://www.smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"]],
+  ["12-17","sidebar","field","media","Sidebar 精选：为什么 AI 还不能承担全部知识工作","当期带 AI 标签的精选包括 michaelrbock.com 的《The most interesting question in the world right now》，简介问 AI 为什么至今不能承担全部知识工作，为什么企业仍在雇人而不是雇 Agent；anthropic.com 的《Evidence from scaling agents at Anthropic》，简介写 Anthropic 八个月的 Agent 工作，以及更大的 Agent 团队在 AI 研究等领域带来什么；还有 UX Collective 的《AI won't tell you what you need to hear》，简介写研究可以印证、推翻或指向没想到的方向，但仍需要真人。日期是 Sidebar 收录日期。",["Sidebar · 12 月 17 日精选","https://sidebar.io/date/2026-12-17"]],
+  ["12-17","figma","tool","off","Figma 在 ChatGPT 里支持托管授权，成员不用单独登录","同一天的发布说明写，配置了 SAML SSO 的 Figma Enterprise 和 Organization 套餐管理员，可以用 OpenAI 签发的身份或 Okta Cross App Access，为团队一次性设置好 Figma 插件。之后团队成员可以沿用已有的 Figma 权限，在 ChatGPT、Codex 和 dots 里使用 Figma，不用另外登录或设置。该功能在符合条件的 ChatGPT Business 和 Enterprise 套餐上以测试版提供。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
   ["12-17","uisdc","study","media","优设拆解 Skydive 背后的前苹果设计团队","优设文章的发布时间为 2026-12-17 00:56。作者顺着主创名单往回看：台上演示 Skydive 的 Ari Weinstein，2014 年做了 Workflow，次年拿下苹果设计大奖，2017 年被苹果收购后成为快捷指令；2023 年 8 月他离开苹果再次创业，拉上做过浏览器和信息应用的同事，以及参与过 Siri 和桌面搜索的设计师。2025 年 5 月他们放出悬浮在 Mac 桌面上的助手 Sky，当年 10 月 24 日被 OpenAI 收购。作者把这条线写成：2014 年要事先搭好流程，2025 年的 Sky 是告诉电脑想做什么，2026 年的 Skydive 则是一边说、电脑一边做。文中也写，它底层仍用两个月前的模型，速度是靠重做交互拉上来的。",["优设网 · 作者分析","https://www.uisdc.com/skydive-voice-control"]],
   ["12-16","figma","ix","off","Figma Agent 进入 Slack，可以在讨论里 @ 它改设计","12 月 16 日的发布说明写，可以在团队的 Slack 对话里用 Figma agent。在话题或频道里 @Figma，它会用消息和附件里的上下文，把反馈改到已链接的设计文件、把讨论过的想法做成可交互原型，或把一段对话收成 FigJam 板。做的过程中它会在 Slack 里发进展和链接，同事可以在同一话题里继续问。须由 Slack 工作区管理员安装 Figma for Slack；若应用已安装，还要批准新权限。这些交互消耗 Figma AI 额度，并遵循所选方案的权限。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
   ["12-16","figma","system","off","Figma 设计系统指南可以在编辑器里改，也能让 Agent 或 MCP 批量维护","同一天的发布说明写，设计系统指南有了更多维护方式：可以在 Figma 里直接打开已有指南并编辑；可以让 Figma agent 修改现有指南；也可以通过 MCP 在整个库里批量新增、编辑和删除。指南的改动要随库发布之后，agent 才会用上。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
@@ -119,7 +130,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '截至 12 月 17 日：优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；设计系统指南可以在编辑器里改，也能让 Agent 或 MCP 批量维护。Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。此前 Lovable 可以登录你自己的账号浏览网页，付款和发送前会先问；应用里也能用 Seedream 5.5 生成和改图。此前 Lovable 公开 LovaBench，用模拟用户和浏览器里的评判给生成的应用打分；Sidebar 收了设计师该如何参与 AI 评测。Figma 在 12 月 9 日的对谈里说，AI 采用要变成习惯和编制。补收 12 月 2 日：Framer 可通过 MCP 翻译站点。Figma Agent 可以在画布上搭原型连线，也可以在 ChatGPT 里打开实时画布。',
+    lead: '截至 12 月 18 日：优设讨论 AI 产品的「摩擦设计」，何时该让用户停一下；也介绍淘宝设计团队把 AI 接入设计审核流程，并实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏。Lovable 可以做原生 iPhone 和 Android 应用；Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，Figma 在 ChatGPT 里支持托管授权。此前优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
@@ -187,5 +198,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-17', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-18', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
