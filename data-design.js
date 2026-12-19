@@ -1,11 +1,12 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-18。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-19。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
    off 表示厂商或研究机构的一手发布，media 表示编辑媒体、作者专栏或精选。
    可后续抓取的来源见 spaces.js 里本空间的 FEEDS（RSS / 更新日志，均单独请求确认过）。
    2026-12-18 新增 9 条，均读过原文或报道正文。
+   2026-12-19 新增 6 条（含补收 12-17 的 2 条），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -22,10 +23,16 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-18） ---------- */
+  /* ---------- 12 月（截至 12-19） ---------- */
+  ["12-18","lovable","tool","off","Lovable 工作区可要求发布前完成高级安全检查，生成配音或带语音的视频前可选声音","更新日志的日期标题是 Dec 18, 2026。工作区管理员和所有者可以要求发布前完成高级安全检查，在高级检查覆盖项目最新版本之前，任何人都不能发布或更新项目；在发布对话框里点 Run checks 开始检查，检查完成后即可发布。设置入口在 Workspace settings → Admin → App permissions → Publishing。同一天的更新还写，让 Lovable 做配音或带语音的视频时，可以在生成前选择声音：说明想自己选，Lovable 会打开声音选择器，可以试听并浏览所有声音；选择器在 Chats 和项目对话里可用，覆盖网页和桌面应用。", ["Lovable 更新日志","https://docs.lovable.dev/changelog"]],
+  ["12-18","figma","field","off","Figma 整理思科总裁 Jeetu Patel 谈规模化打造 AI 产品的 10 条原则","Figma 博客日期为 December 18, 2026。思科总裁兼首席产品官 Jeetu Patel 今年早些时候与 Figma 联合创始人兼 CEO Dylan Field 对谈，讨论如何在思科这样规模的公司建立重视工艺的文化，Figma 整理了其中的要点。前几条包括：让用户感受到你在乎，靠打动人的细节带来情感反应，形成口碑传播；和真正做事的设计师、工程师和产品经理一起评审，而不是先层层经过他们的上级；像设计师一样思考，让设计师在产品开发中与工程师有平等的话语权。", ["Figma 博客","https://www.figma.com/blog/jeetu-patels-10-rules/"]],
+  ["12-18","sidebar","field","media","Sidebar 精选：多邻国的连续打卡与无障碍是否降低 AI 成本","当期带 AI 标签的精选有两条。UX Collective 的《How to lose a streak of loyal users》，简介写多邻国揭示了用 AI 做更多这件事诱人的承诺，标签为 AI、UX 和学习。karlgroves.com 的《Does accessibility reduce the cost of AI?》，简介写把无障碍当作 AI 的省钱手段听起来是双赢，但支撑这一说法的数字并不牢靠，标签为无障碍、UX 和 AI。日期是 Sidebar 收录日期。", ["Sidebar · 12 月 18 日精选","https://sidebar.io/date/2026-12-18"]],
+  ["12-18","cbloq","field","media","Creative Bloq 解释 Agent 式 AI 对创意工作者意味着什么","文章署名日期为 18 December 2026。作者写，生成式 AI 仍需要人逐条点击或输入提示，Agent 式 AI 则可以把一个目标交给 AI Agent，由它接着完成，既可能用到生成，也可能只是用传统工具整理图层。文章以摄影师整理和修 300 张产品图为例，说明 Agent 可以决定在哪个软件里执行哪些操作、检查进度，再把结果交给人确认。文中列举 Adobe 在 Photoshop、Illustrator、Premiere 中推进的 Creative Agent 和 AI Assistant，以及跨应用编排工作流的 Firefly AI Assistant，并提到 Canva 的 AI 创意伙伴 Cora。", ["Creative Bloq","https://www.creativebloq.com/features/what-agentic-ai-actually-means-for-creatives"]],
   ["12-18","uisdc","ix","media","优设讨论 AI 产品的「摩擦设计」：何时该让用户停一下","优设文章的发布时间为 2026-12-18 00:55。文章认为，AI 从对话框变成直接替人干活的智能体后，一味追求顺滑可能放大失误的代价。作者把摩擦分为四种强度：不打断、提醒、确认、阻断，并主张选最低有效强度；摩擦出现的时机分为开始前对齐方向、运行中展示真实进度并允许中途干预、完成后让 AI 主动暴露最不确定的假设或与用户习惯冲突的改动。文章还提出「自适应摩擦」：配合顺利时摩擦逐步减弱，出现失误或进入未授权的新场景时再提高。",["优设网 · 作者文章","https://www.uisdc.com/ai-friction-design"]],
   ["12-18","uisdc","field","media","优设介绍淘宝设计团队把 AI 接入设计审核流程","优设文章的发布时间为 2026-12-18 01:55，作者为淘宝设计团队。文章写营销活动会产生大量投放素材，设计师要逐一核对品牌标识、活动信息、文字、构图和媒介要求。团队先拆解设计师审核一张素材时的判断过程，再按标志与字体、IP 形象、营销海报分别梳理审核重点，把素材识别与分类、规范核对、视觉评估组织成工作流，并把 AI 辅助审核接入法务审核流程，供审核人员查看规范核对结果和问题提示。文章最后写，AI 处理重复工作，对场景的理解和视觉判断仍要设计师来做。",["优设网 · 淘宝设计","https://www.uisdc.com/brand-ai-review"]],
   ["12-18","uisdc","tool","media","优设实测：用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏","优设文章的发布时间为 2026-12-18 00:15。作者拿一张园区效果图，在 Codex 里让 GPT-6.3 Astra 用 Three.js 在浏览器里搭出可交互的智慧园区大屏：白模过渡到夜景、拆开楼层、定位报警点。作者边看边提修改意见，例如调整流光强弱、比较四版标题和底部导航排版、把消防监测改成只标异常点。作者估计，前期方案用简模、现成图表和模拟数据，半个多小时到一个小时能出一版；按以往排期会先留一到两个工作日。作者认为，能亲手点一遍、在开发还原前发现漏掉的交互步骤，比单纯出图快更有吸引力。",["优设网 · 实测","https://www.uisdc.com/smart-campus-dashboard"]],
+  ["12-17","framer","ix","off","Framer 插件进入 ChatGPT 和 Codex，可在对话里搭建、修改并发布网站","Framer 更新页日期为 December 17, 2026。现在可以直接在 ChatGPT 和 Codex 里搭建并发布 Framer 网站：安装 Framer 插件并新建项目，例如让它做一个符合品牌和语气的产品发布落地页。可以在同一段对话里预览页面、提出修改并发布，也可以打开 Framer 画布，实时微调页面布局和字体排印。", ["Framer 更新日志","https://www.framer.com/updates/chatgpt-plugin"]],
+  ["12-17","linear","tool","off","Linear 在 Orbit 发布会上推出 Workbench、Linear Code、Review Agent 等","Linear 更新日志日期为 December 17, 2026。Linear 在 Orbit 上介绍把客户反馈、规划、编程 Agent 和评审放进 Linear 的新方式。Workbench 是与编程 Agent 协作的新地方，可以并行运行本地和云端 Agent，看到哪些需要你处理，并在对话旁评审改动，目前是可选择加入的测试版。Linear Code 用云端编程 Agent 把 issue 变成经过测试的拉取请求，可以从 Linear 或 Slack 发起，再在 Workbench 里评审改动并在实时预览中测试。Review Agent 结合原 issue、客户请求和过往决定评审拉取请求，可以用自然语言添加自定义评审标准。Signals 处于预览，从反馈中找出反复出现的客户问题，并可打开原始对话。Autopilot 即将推出，由 Agent 调查新 bug、记录项目决定，并处理拉取请求反馈、失败的检查和合并冲突。Documents 可以把规格、计划和决定放在相关工作旁边，支持私有草稿、嵌套页面和共享控制。", ["Linear 更新日志","https://linear.app/changelog/2026-12-17-orbit-launches"]],
   ["12-17","lovable","tool","off","Lovable 可以做原生 iPhone 和 Android 应用，并准备上架材料","Lovable 博客日期为 December 17, 2026。可以在新项目或已有项目里用 Lovable 做原生 iPhone 和 Android 应用，在云端的 iPhone、Android 模拟器或自己的手机上测试，再发布到 App Store 和 Google Play。连接开发者账号后，Lovable 构建并签名应用，准备图标、应用信息、商店描述、关键词、截图、可选的预览视频和给审核人员的测试账号；App Store 的构建由 Lovable 上传到 App Store Connect，再由你提交审核；Google Play 则打包成一个文件，由你在 Play Console 上传。做手机应用包含在所有套餐里，用常规额度；12 月 31 日前，开启手机应用的第一条提示免费，最多 20 个额度。更新日志同一天也记录了这项测试版功能。",["Lovable 博客","https://lovable.dev/blog/native-mobile-apps-in-lovable"]],
   ["12-17","figma","tool","off","Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，也能导出 PDF","12 月 17 日的发布说明写，Figma Specs 更新：可以给文字加下划线或高亮，标出需求或决定；可以 @ 同事，请对方在需要的地方给意见；可以加入视频，展示交互怎么运作或做简短演示；可以把代码图层拖进 Spec，让同事看到设计的行为，并从 Spec 打开代码图层修改；粘贴 Figma 文件链接时，可以选择显示为紧凑链接或可预览的嵌入；按 Cmd+F 可以搜索独立的和画布上的 Spec；也可以把 Spec 导出为 PDF 分享或打印。",["Figma 发布说明","https://www.figma.com/release-notes/"]],
   ["12-17","figma","field","off","Figma 介绍内部给数据团队 Agent 共用的上下文与技能系统 Data OS","Figma 博客日期为 December 17, 2026。Figma 数据团队做了一个叫 Data OS 的共享系统，汇集业务背景、上下文、技能和工作流，供团队的 AI Agent 自动使用。它是一个 Git 仓库，分为每位数据科学家的个人目录、各团队目录和全组织目录；agents.md 指示 Agent 依次查个人、团队和组织目录。个人目录里，只要让 Agent「记住」就能保存上下文。要把上下文分享给团队或全组织时，先由 AI Agent 检查是否值得长期保留、是否重复、是否含敏感信息、是否有明确负责人和资产 ID，再由团队成员批准。",["Figma 博客","https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/"]],
@@ -130,7 +137,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '截至 12 月 18 日：优设讨论 AI 产品的「摩擦设计」，何时该让用户停一下；也介绍淘宝设计团队把 AI 接入设计审核流程，并实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏。Lovable 可以做原生 iPhone 和 Android 应用；Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，Figma 在 ChatGPT 里支持托管授权。此前优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。',
+    lead: '截至 12 月 19 日：Lovable 工作区可要求发布前完成高级安全检查；Framer 插件进入 ChatGPT 和 Codex，Linear 在 Orbit 发布会上推出 Workbench、Linear Code 等。Figma 整理 Jeetu Patel 谈打造 AI 产品的 10 条原则，Creative Bloq 解释 Agent 式 AI 对创意工作者意味着什么。此前 优设讨论 AI 产品的「摩擦设计」，何时该让用户停一下；也介绍淘宝设计团队把 AI 接入设计审核流程，并实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏。Lovable 可以做原生 iPhone 和 Android 应用；Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，Figma 在 ChatGPT 里支持托管授权。此前优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
@@ -198,5 +205,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-18', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-19', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
