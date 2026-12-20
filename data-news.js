@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-19。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-20。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    2026-12-17 补收 12-14 至 12-16 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
@@ -13,6 +13,7 @@
    OpenAI 官方页面检索时返回 403，相关条目用媒体报道或发布说明索引。
    2026-12-18 新增 4 条，均读过原文或报道正文。
    2026-12-19 新增 6 条（含补收 12-17 的 1 条），均读过原文或报道正文。
+   2026-12-20 新增 3 条，均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -23,7 +24,10 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-19） ---------- */
+  /* ---------- 12 月（截至 12-20） ---------- */
+  ['12-20','openai','event','media','美国《新闻周刊》起诉 OpenAI，指控其擅用该刊数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元','IT之家页面时间为 2026/12/20 7:30:11。报道援引路透社称，美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对 OpenAI 提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。报道称，本案是首起由新闻机构针对 AI 训练提起的集体诉讼。《新闻周刊》在起诉书中称，OpenAI 抓取了该刊数万篇文章，用于训练 ChatGPT 背后的模型，并要求为每篇涉案作品支付最高 15 万美元的赔偿金。OpenAI 发言人周四回应称，其模型使用公开可获取的数据进行训练，符合合理使用原则。此前包括《纽约时报》在内的多家新闻媒体已分别起诉 OpenAI，这些案件目前已在曼哈顿合并审理。',['IT之家', 'https://www.ithome.com/1/044/646.htm']],
+  ['12-20','anthropic','event','media','Anthropic 进一步限制 Claude 协助研究如何训练大模型，联合创始人称旨在防止出现安全措施更少的竞品','IT之家页面时间为 2026/12/20 7:28:25。报道援引 The Information 称，Anthropic 在当地时间周五进一步限制了 Claude 帮助用户研究如何训练自有大语言模型的能力，引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。批评者认为此举可能损害市场竞争，并质疑相关限制能否真正提升 AI 安全性；投资人 Sarah Guo 将这一做法形容为「过河拆桥」。Anthropic 联合创始人兼负责任扩展事务负责人 Sam McCandlish 表示，此举有助于防止 Anthropic 以外的研究人员发现更高效的模型训练方法，避免他们据此开发出安全防护措施少于 Anthropic 自家模型的竞品。报道提到，今年 6 月推出 Claude Fable 5 时，用户询问前沿 AI 研究相关问题时会被自动降级到能力较弱的模型且不通知，Anthropic 当时已公开道歉并增加了可见提示。',['IT之家', 'https://www.ithome.com/1/044/645.htm']],
+  ['12-19','anthropic','product','media','Anthropic 开源类 Rust 的依赖类型语言 Rattle（研究预览），可把程序正确性证明到 x86-64 可执行文件层面','IT之家页面时间为 2026/12/19 22:50:23。报道写，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源编程语言 Rattle（anthropics/rattle），目前处于预览状态。Rattle 是一门类似 Rust 的依赖类型语言，面向高性能系统编程与形式化验证，主要针对未来由大语言模型大量生成代码的场景，目标是让 AI 写出的代码可以通过证明检验，并证明到 x86-64 Linux 可执行文件的字节层面。仓库还包含依赖类型理论与证明助手 AnTT，以及用 Lean 和 AnTT 构建的 x86 处理器与 Linux 进程形式化模型。函数可用 requires 和 ensures 契约声明前置条件与结果保证。官方展示了经验证的 zlib 实现、经验证的光线追踪程序等案例。官方说明项目尚未维护、不接受外部贡献、未经安全审计，不应用于生产环境。',['IT之家', 'https://www.ithome.com/1/044/616.htm']],
   ['12-19','anthropic','money','media','Anthropic 股价单日涨 12% 创新高，市值首次突破 2 万亿美元','IT之家页面时间为 2026/12/19 6:43:42。报道写，Anthropic 美东时间 12 月 18 日周五收盘股价报 155.07 美元，涨幅 12.78%，为上市以来第二大单日涨幅，此前已连续六天上涨；市值达到 2.03 万亿美元，首次突破 2 万亿美元。', ['IT之家','https://www.ithome.com/1/044/349.htm']],
   ['12-18','openai','model','off','OpenAI 发布语音模型 GPT-Live-1.2，ChatGPT 可以同时听、说、看','OpenAI 页面日期为 December 18, 2026。GPT-Live-1.2 原生支持全双工视频，ChatGPT 可以一边听、一边说、一边看。实时视频适合分步指导、主动反馈和翻译文字，例如把摄像头对准正在组装的家具，在每一步得到实时提示，或在国外旅行时翻译路牌；也可以共享手机屏幕，边聊边看屏幕上的内容。摄像头只在用户打开实时视频时启用。GPT-Live-1.2 成为 Plus、Pro、Business 和 Enterprise 用户在 ChatGPT 里的默认语音模型，在 iOS 和 Android 上包含实时视频和屏幕共享，也用于 Codex 的语音和与 dot 的通话。Free 和 Go 用户的默认语音模型是 GPT-Live-1.2 Quip。同时新增 15 种声音，覆盖英式、印度、澳大利亚、爱尔兰英语，埃及阿拉伯语，普通话，西班牙语（西班牙）和土耳其语，ChatGPT 共有 11 种语言、41 种声音。开发者可以在 OpenAI API 中使用 GPT-Live-1.2，包括全双工视频。ChatGPT 发布说明同一天也记录了 Live 1.2、视频和屏幕共享。', ['OpenAI','https://openai.com/index/introducing-gpt-live-1-2/']],
   ['12-18','google','model','off','Google 发布 Gemini Helium，面向高并发任务，输出 token 比 Hydrogen 少 40% 以上','Google 博客日期为 Dec 18, 2026。Gemini Helium 面向速度、效率和高并发任务，也用于并行子 Agent 和复杂的日常事务。官方称，在默认思考设置下，它达到 Hydrogen 最高智能得分，同时输出 token 少 40% 以上；内部实时编程测试中，中等思考设置下估算成本降低 20% 到 30%，xhigh 设置下完成编程回合最快可达两倍速度。当天可在 Gemini API 和 Google AI Studio 里使用，也可以在 Gemini 应用和 Google 搜索里试用。', ['Google 博客','https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/']],
@@ -165,7 +169,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，旗舰模型<mark>能直接听、直接看</mark>',
-    lead: '截至 12 月 19 日：OpenAI 发布语音模型 GPT-Live-1.2，ChatGPT 可以同时听、说、看；Google 发布 Gemini Helium，Meta 开放 Muse Glimmer 1.5；ChatGPT 的 Skydive 登陆 Windows；Anthropic 市值首次突破 2 万亿美元。此前 Anthropic 发布 Claude Conjectures，公开 Claude 从公开科学数据里找出的生物学候选发现目录，并提供最多 1 亿美元资助。Meta 向开发者开放语音到语音模型 Muse Realtime Voice，Mistral 预览开放权重模型 Mistral 5 Nano 和 Mistral 5 Flash，腾讯混元发布图像模型 Hy Image 3.5。此前 Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1，以及只向审核通过的合作方开放的网络安全模型 Gemini Titanium。OpenAI 发布可在 Mac 上用语音或文字实时操作电脑的 Skydive；DeepSeek 更新至 V4.1-Flash-1214，强化自主操作电脑和并行工具调用。',
+    lead: '截至 12 月 20 日：美国《新闻周刊》起诉 OpenAI，指控其擅用该刊数万篇文章训练 ChatGPT；Anthropic 进一步限制 Claude 协助研究如何训练大模型；Anthropic 开源类 Rust 的依赖类型语言 Rattle。此前 OpenAI 发布语音模型 GPT-Live-1.2，ChatGPT 可以同时听、说、看；Google 发布 Gemini Helium，Meta 开放 Muse Glimmer 1.5；ChatGPT 的 Skydive 登陆 Windows；Anthropic 市值首次突破 2 万亿美元。此前 Anthropic 发布 Claude Conjectures，公开 Claude 从公开科学数据里找出的生物学候选发现目录，并提供最多 1 亿美元资助。Meta 向开发者开放语音到语音模型 Muse Realtime Voice，Mistral 预览开放权重模型 Mistral 5 Nano 和 Mistral 5 Flash，腾讯混元发布图像模型 Hy Image 3.5。此前 Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1，以及只向审核通过的合作方开放的网络安全模型 Gemini Titanium。OpenAI 发布可在 Mac 上用语音或文字实时操作电脑的 Skydive；DeepSeek 更新至 V4.1-Flash-1214，强化自主操作电脑和并行工具调用。',
     sum: {
       model: 'GPT-6.3 Astra 可直接理解音视频，持久模式最长可到 24 小时；API 另上线三款医疗模型配置。Gemini 4 提示缓存写入将按 1.25 倍输入价计费。此前 Transcribe Live 1 做 88 种语言的实时转写，Nano Banana 3 支持拆图层，HappyWan 单次直出 45 秒，MiniMax M4 总参数 2.74 万亿。',
       product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
@@ -228,5 +232,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-19', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-20', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

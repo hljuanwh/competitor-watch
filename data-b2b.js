@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-19。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-20。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
@@ -10,6 +10,7 @@
    没检索到可核实发布的月份如实留空：钉钉 9 月以外、Slack 9 月以外、企业微信 8 月（报道页无法打开，未收）。
    2026-12-18 新增 4 条，均读过原文或报道正文。
    2026-12-19 新增 5 条，均读过原文或报道正文。
+   2026-12-20 没有检索到可核验的新条目。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -27,7 +28,7 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-19） ---------- */
+  /* ---------- 12 月（截至 12-20） ---------- */
   ['12-18','google','entry','off','Google Chat 新增 Agents 分区，集中放置与 AI Agent 的对话','Google Workspace Updates 页面日期为 December 18, 2026。Google Chat 在桌面端、Android 和 iOS 的对话列表里新增专门的 Agents 分区，把与 Agent 的对话放在一处；有一个或以上可用 Agent 时自动出现，桌面端位于快捷方式下方，手机端位于分区标签页顶部。可以置顶常用 Agent，也可以像其他分区一样调整顺序、排序、大小和筛选。分区包含：Gemini agent（原在快捷方式里，随新版 Gemini agent 推出，名称从「Ask Gemini」改为「Gemini」）、团队 minis，以及你或组织创建的自定义 Agent 和第三方 Agent。默认开启，没有管理员开关；组织原有的 Gemini 和 Agent 安装设置仍决定用户能用哪些 Agent。快速发布和计划发布域当天可用。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html']],
   ['12-18','google','connect','off','Workspace MCP 和 CLI 新增 Tasks、Chat 工具，Workspace Studio 可查看和撤销第三方 Agent 的已保存授权','Google Workspace Updates 页面日期为 December 18, 2026。Google 扩展 Workspace MCP 工具和 Workspace CLI 命令，覆盖 Google Tasks 和 Chat，并让用户在 Workspace Studio 里查看和控制使用 MCP、CLI 的第三方 AI Agent。Tasks 新增 3 个工具：新建任务列表、重命名任务列表、移动或重排任务；原有工具还支持给任务加星标、创建时设定顺序、附上 Gmail 邮件和查看只读来源链接。Chat 新增 5 个工具：给消息加表情回应、新建空间、私信或群聊、添加成员、移除成员或退出、修改成员角色。Workspace CLI 里同样提供这些操作，gwscli tasks create_task_list、gwscli chat add_reaction 等；gwscli commands 会列出每条命令是读还是写，便于让读取直接执行、写入先审核，用户审核仍然适用；CLI 通过 npm 安装，需要 Node.js 22 或更新版本。用户可以在 Workspace Studio 的审批记录里查看第三方 MCP 工具的历史授权，在设置的 Permissions 里随时撤销已保存的「Always allow」授权；已保存的授权仍会在 90 天后自动过期。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html']],
   ['12-18','google','know','off','Gemini Notebook 的沉浸式音频概览扩展格式，并新增用 Nano Banana 3 生成漫画','Google Workspace Updates 页面日期为 December 18, 2026。Gemini Notebook 扩展 Studio 产物：音频概览新增测试版的沉浸式格式，并新增由 Nano Banana 3 驱动的漫画生成。沉浸式音频概览可以自定义音乐、音效，以及多个讲述者、语言和口音；Notebook 会根据资料推荐格式，也可以自己定制，例如把密集的笔记或研究变成通勤时听的音频回顾。漫画把笔记和想法变成基于所选资料的视觉故事或概念讲解，可在网页和手机上创建和修改，选择视觉风格、语言、格式和长度；手机上竖版漫画可以逐页顺畅滚动。两项功能面向 18 岁及以上用户，默认开启，没有管理员开关，快速发布和计划发布域当天可用。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html']],
@@ -150,7 +151,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
-    lead: '截至 12 月 19 日：Google Chat 新增 Agents 分区，Workspace MCP 和 CLI 新增 Tasks、Chat 工具，Gemini Notebook 新增漫画生成；Claude Enterprise 的项目标签正式可用，Claude 浏览器任务可以保存登录。此前 Microsoft Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出；Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览。Claude Data 的认证查询和实时共享正式可用，Smart Reports MCP 进入测试，Claude Enterprise 管理员可以在对话里询问组织的 Claude 用量。此前 Gemini for business 进入 Workspace Business 套餐，已有账号须管理员启用；Claude Enterprise 的 MCP tunnels 正式可用，安全中心覆盖 Microsoft 365 里的 Claude。Copilot 连接器接入 Slack、Zoom 和 Workday，豆包工作开放 AI 同事实时参会技术预览。',
+    lead: '截至 12 月 20 日：Google Chat 新增 Agents 分区，Workspace MCP 和 CLI 新增 Tasks、Chat 工具，Gemini Notebook 新增漫画生成；Claude Enterprise 的项目标签正式可用，Claude 浏览器任务可以保存登录。此前 Microsoft Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出；Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览。Claude Data 的认证查询和实时共享正式可用，Smart Reports MCP 进入测试，Claude Enterprise 管理员可以在对话里询问组织的 Claude 用量。此前 Gemini for business 进入 Workspace Business 套餐，已有账号须管理员启用；Claude Enterprise 的 MCP tunnels 正式可用，安全中心覆盖 Microsoft 365 里的 Claude。Copilot 连接器接入 Slack、Zoom 和 Workday，豆包工作开放 AI 同事实时参会技术预览。',
     sum: {
       agent: 'Claude Cowork 可在云端发起和查看任务，Dispatch 退役；Claude Duet 退出研究预览，付款和删除仍要批准；Gemini agent 向全球企业开放；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件。',
       connect: '企业可以用 Add to Slack 批量把自有 Agent 装进 Slack；Gemini 应用推出三款插件；Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
@@ -215,5 +216,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-19', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-20', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

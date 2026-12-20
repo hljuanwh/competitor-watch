@@ -1,5 +1,5 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-19。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-20。全部是公开信息，每条附来源链接。
    2026-12-17 补收 12-15、12-16 的 5 条，均读过官方原文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-11 补收 12-03、12-10 的 3 条，均读过官方原文。
    2026-12-10 补收 12-02、12-09 的 2 条，均读过官方原文。
@@ -9,6 +9,7 @@
    「官方」= 厂商自己的更新日志或博客；「媒体」= 新闻报道或转载（官方原文没能读到时使用）。
    WPS 8–11 月、钉钉文档除 9/23 外，没有检索到可核实的新发布，如实留空。
    2026-12-19 新增 5 条（含补收 12-17 的 2 条），均读过原文或报道正文。
+   2026-12-20 没有检索到可核验的新条目。
    2026-12-18 新增 4 条，均读过原文或报道正文。
 */
 window.CW_DATA = (function () {
@@ -23,7 +24,7 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-19） ---------- */
+  /* ---------- 12 月（截至 12-20） ---------- */
   ['12-18','wps','agent','media','WPS 灵犀独立客户端 2.0 上线：可直接交付可编辑的文档、表格和 PPT，并加入记忆空间','中国经济新闻网页面日期为 2026-12-18 18:55，来源为信阳新闻网。报道写，12 月 18 日金山办公旗下原生 AI 办公智能体 WPS 灵犀独立客户端全新 2.0 版本上线。新版本深化 WPS CLI 底层调用能力，融合 AI 内容生成与专业排版，可直接输出规范可编辑的文档、表格、PPT 终稿；PPT 支持同款风格复用，上传历史汇报模板即可生成同版式文稿；表格保留动态数组与真实公式，支持数据联动修改。「我的灵犀」记忆空间在用户授权后可沉淀历史文档与工作习惯；配套主动式 Agent 推荐引擎，可识别待续任务、提示补齐资料。「边聊边改」改为左侧对话、右侧实时同步修改，支持段落级精修；个人专属智能体 LinX 同步开放，覆盖日程统筹、事务提醒等场景，并支持多端进度同步。', ['中国经济新闻网','https://www.cet.com.cn/cms/show-10687008.html']],
   ['12-18','google','scope','off','Gemini Helium 进入 Google Workspace，用于 Gemini 应用和 Docs、Sheets、Slides、Apps Script 的部分功能','Google Workspace Updates 页面日期为 December 18, 2026。Google 从当天起把 Gemini Helium 带给 Workspace 客户，用于 Gemini 应用，以及 Google Docs、Sheets、Slides 和 Apps Script 里的部分 Gemini 功能。官方称 Helium 擅长高并发任务和复杂的日常事务，多步骤待办处理更快，回答更可靠，推理更强。Docs 里用于与 Gemini 共同编辑，Sheets 里用于与 Gemini 搭建表格，Slides 里用于生成和编辑演示及单页，Apps Script 里用于在 IDE 里写代码。Gemini 应用在网页、手机和桌面端可用。Gemini 应用当天可用；部分 Workspace 功能从 12 月 18 日起延长推出。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/introducing-gemini-helium-in-google-workspace.html']],
   ['12-18','google','deck','off','Google Vids 配音新增 186 种地区预设声音，可按语言、地区和音高筛选','Google Workspace Updates 页面日期为 December 18, 2026。Google Vids 的配音新增 186 种地区预设声音，现在共有 216 种预设声音，覆盖 84 种语言、47 个地区，例如达拉斯英语、蒙特利尔法语和东京日语。声音由 Gemini 文字转语音驱动。可以按语言、地区或音高筛选，与账号语言匹配的声音排在前面；插入前可以先试听。地区声音可用于配音、文档转视频和幻灯片转视频。没有管理员开关，快速发布和计划发布域当天可用。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/choose-from-200-regional-voices-for-voiceovers-in-Google-Vids.html']],
@@ -131,7 +132,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，会议记录<mark>开始讲更多语言</mark>',
-    lead: '截至 12 月 19 日：WPS 灵犀独立客户端 2.0 上线，可直接交付可编辑的文档、表格和 PPT；Gemini Helium 进入 Google Workspace，Google Vids 配音新增 186 种地区预设声音。此前 Claude Sheets、Claude Whiteboards 和 Claude Motion 正式可用；Claude Sheets 正式可用，在对话里一句话生成可协作编辑的表格；Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.3 Astra。Google Docs 和云端硬盘手机应用可以直接查看、编辑和协作 Markdown 文件，Google Vids 把文档和 PDF 转成视频时可以选类型、时长和风格。此前 Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具；Claude for PowerPoint 可以同时生成多页，Claude for Word 把对对方修订的改动集中列出。Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent；微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出。此前 Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate。',
+    lead: '截至 12 月 20 日：WPS 灵犀独立客户端 2.0 上线，可直接交付可编辑的文档、表格和 PPT；Gemini Helium 进入 Google Workspace，Google Vids 配音新增 186 种地区预设声音。此前 Claude Sheets、Claude Whiteboards 和 Claude Motion 正式可用；Claude Sheets 正式可用，在对话里一句话生成可协作编辑的表格；Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.3 Astra。Google Docs 和云端硬盘手机应用可以直接查看、编辑和协作 Markdown 文件，Google Vids 把文档和 PDF 转成视频时可以选类型、时长和风格。此前 Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具；Claude for PowerPoint 可以同时生成多页，Claude for Word 把对对方修订的改动集中列出。Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent；微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出。此前 Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate。',
     sum: {
       agent: 'Gemini agent 和团队 minis 进入 Workspace，mini 有独立账号，可在 Chat 和 Docs 评论里被 @。',
       deck: 'Gemini in Slides 一句话改整份演示，保留改动摘要、撤销和版本历史。',
@@ -200,7 +201,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-19', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-20', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */
