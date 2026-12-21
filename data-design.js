@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-20。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-21。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
@@ -8,6 +8,7 @@
    2026-12-18 新增 9 条，均读过原文或报道正文。
    2026-12-19 新增 6 条（含补收 12-17 的 2 条），均读过原文或报道正文。
    2026-12-20 新增 2 条，均读过原文或报道正文。
+   2026-12-21 新增 1 条（12-20 发布），读过原文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -24,7 +25,9 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-20） ---------- */
+  /* ---------- 12 月（截至 12-21） ---------- */
+  ["12-20", "lovable", "tool", "off", "Lovable 应用可以连接 Holded，查询和更新联系人、创建发票", "更新日志的日期标题是 Dec 20, 2026。Lovable 应用现在可以连接发票、会计和 ERP 软件 Holded。连接后，应用可以查询、创建和更新联系人，列出和创建发票，并读取估价单和产品。官方称它适合发票看板、客户信息收集表单，以及销售和财务团队的内部工具。可以从 Connectors 添加，也可以在项目里让 Lovable 连接它。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
+
   ["12-19", "lovable", "tool", "off", "Lovable 企业版可要求公司邮箱域名下的新账号只能通过 SSO 注册", "更新日志的日期标题是 Dec 19, 2026。在 Enterprise 套餐中，工作区管理员和所有者可以在「Workspace settings → Admin → Identity」里，为工作区已验证的域名开启 Require SSO。开启后，这些域名下的新用户只能通过公司的 SSO 提供方注册，已有账号不受影响。在组织中，由组织管理员在「Organization settings → Access → Identity」里为组织的域名开启。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
   ["12-19", "woshipm", "visual", "media", "人人都是产品经理作者记录用 Seedance 2.5 Flash 做 9 条 AI 动态海报的流程", "人人都是产品经理页面日期为 2026-12-19。作者月鹿造物用 AI 视频工具里的 Seedance 2.5 Flash 做了 9 条会动的杂志风海报，例如小狗自己走上台、听到铃声回头、杂志上的字跟着亮起来，并按「通用流程、逐条拆解」记录每一步的做法，附上生图、改图和实际跑通的视频提示词。作者的经验是，卡住的往往不是写提示词，而是顺序：要先想清楚想要的海报是视频开始时的画面还是结束时的画面。做法之一是先把完整封面做完，再往回拆出首帧，提前锁定主体姿势、光影和文字位置。", ["人人都是产品经理", "https://www.woshipm.com/ai/6513075.html"]],
   ["12-18","lovable","tool","off","Lovable 工作区可要求发布前完成高级安全检查，生成配音或带语音的视频前可选声音","更新日志的日期标题是 Dec 18, 2026。工作区管理员和所有者可以要求发布前完成高级安全检查，在高级检查覆盖项目最新版本之前，任何人都不能发布或更新项目；在发布对话框里点 Run checks 开始检查，检查完成后即可发布。设置入口在 Workspace settings → Admin → App permissions → Publishing。同一天的更新还写，让 Lovable 做配音或带语音的视频时，可以在生成前选择声音：说明想自己选，Lovable 会打开声音选择器，可以试听并浏览所有声音；选择器在 Chats 和项目对话里可用，覆盖网页和桌面应用。", ["Lovable 更新日志","https://docs.lovable.dev/changelog"]],
@@ -140,7 +143,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '截至 12 月 20 日：Lovable 企业版可要求公司邮箱域名下的新账号只能通过 SSO 注册；人人都是产品经理作者记录用 Seedance 2.5 Flash 做 9 条 AI 动态海报的流程。此前 Lovable 工作区可要求发布前完成高级安全检查；Framer 插件进入 ChatGPT 和 Codex，Linear 在 Orbit 发布会上推出 Workbench、Linear Code 等。Figma 整理 Jeetu Patel 谈打造 AI 产品的 10 条原则，Creative Bloq 解释 Agent 式 AI 对创意工作者意味着什么。此前 优设讨论 AI 产品的「摩擦设计」，何时该让用户停一下；也介绍淘宝设计团队把 AI 接入设计审核流程，并实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏。Lovable 可以做原生 iPhone 和 Android 应用；Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，Figma 在 ChatGPT 里支持托管授权。此前优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。',
+    lead: '截至 12 月 21 日：Lovable 应用可以连接 Holded，查询和更新联系人、创建发票。此前 Lovable 企业版可要求公司邮箱域名下的新账号只能通过 SSO 注册；人人都是产品经理作者记录用 Seedance 2.5 Flash 做 9 条 AI 动态海报的流程。此前 Lovable 工作区可要求发布前完成高级安全检查；Framer 插件进入 ChatGPT 和 Codex，Linear 在 Orbit 发布会上推出 Workbench、Linear Code 等。Figma 整理 Jeetu Patel 谈打造 AI 产品的 10 条原则，Creative Bloq 解释 Agent 式 AI 对创意工作者意味着什么。此前 优设讨论 AI 产品的「摩擦设计」，何时该让用户停一下；也介绍淘宝设计团队把 AI 接入设计审核流程，并实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏。Lovable 可以做原生 iPhone 和 Android 应用；Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，Figma 在 ChatGPT 里支持托管授权。此前优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。',
     sections: [
       ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
       ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
@@ -208,5 +211,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-20', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-21', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
