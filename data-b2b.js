@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-21。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-22。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
@@ -12,6 +12,7 @@
    2026-12-19 新增 5 条，均读过原文或报道正文。
    2026-12-20 没有检索到可核验的新条目。
    2026-12-21 没有检索到可核验的新条目。
+   2026-12-22 新增 4 条（均为 12-21 发布），均读过官方原文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -29,7 +30,11 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-21） ---------- */
+  /* ---------- 12 月（截至 12-22） ---------- */
+  ["12-21", "claude", "govern", "off", "Claude Opus 5.6 和 Sonnet 5.6 上线，Enterprise 默认关闭，由所有者在组织设置里开启", "更新日志日期为 Dec 21, 2026。Claude Opus 5.6 和 Claude Sonnet 5.6 上线，在编程和专业工作上比 Opus 5.5、Sonnet 5.5 有提升。Opus 5.6 可以在较少引导下连续工作数小时，例如审查大型代码库或追查故障根因，也更擅长理解图表、示意图和 3D 设计；Sonnet 5.6 面向日常编程和专业工作，适合修 bug、起草报告、填表等高频任务。付费套餐可在 Claude 应用和 Claude Code 里使用两者，Free 套餐可在 Claude 应用里使用 Sonnet 5.6。Enterprise 默认关闭，所有者可以在「Organization settings > Models」里开启；1 月 5 日 Enterprise 的访问范围和默认设置会按当前设置更新，除非所有者事先选择退出。两者也可在 AWS、Google Cloud 和 Microsoft Foundry 上使用。Anthropic 官方文章写，12 月 21 日至 1 月 3 日，符合条件的付费套餐用量上限最高提高到 2 倍。", ["Claude 更新日志", "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"]],
+  ["12-21", "claude", "agent", "off", "Claude Duet 可以选模型和投入程度，Team 套餐在组织允许时也能选", "更新日志日期为 Dec 21, 2026。Pro、Max 和 Ultra 套餐的 Claude Duet 可以选模型和投入程度，Team 套餐在组织允许时也可以选。可以在设置里为 Claude Duet 选择模型和投入程度，选择会用于之后开始的对话和任务。能看到哪些模型取决于套餐和组织设置。", ["Claude 更新日志", "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"]],
+  ["12-21", "claude", "govern", "off", "Claude Enterprise 的 Admin API 可以读取成员的 Claude Academy 报名记录", "更新日志日期为 Dec 21, 2026。符合条件的 Claude Enterprise 组织可以通过 Admin API 读取当前成员在计入组织的 Claude Academy 课程中的报名、状态和完成日期。新增只读接口 GET /v1/organizations/academy/enrollments，组织自己的软件可以读取与有分析权限的人在 Claude Academy 组织报告页看到并下载的几乎相同的报名记录。组织的 primary owner 先创建一个带新权限 read:academy 的 Admin API 密钥。Enterprise 套餐正式可用。密钥不会过期，也不绑定某个人，系统无需有人登录就能读取这些记录。每条记录还显示最后变更时间，可以看出某人何时开始或退出课程。", ["Claude 更新日志", "https://claude.com/changelog/academy-enrollments-in-the-admin-api"]],
+  ["12-21", "muse", "entry", "off", "Muse Network 上线：你的 Muse 可以和亲友、同事的 Muse 协作安排计划、推进项目和跟进", "Meta 新闻室页面日期为 December 21, 2026。Muse Network 让用户把自己的 Muse 与信任的人的 Muse 连接起来，由它们在后台协作比较日程、传递信息、获取答案，并让大家保持同步；每个人保留自己的 Muse、偏好和上下文。官方举例：伴侣和父母可以协调接送孩子或航班延误后的行程，朋友可以一起安排生日聚餐或旅行，同事可以协调内容日历或准备待审批的客户跟进。在 Muse 应用侧边菜单的 Network 标签页发起，也可以让 Muse 帮忙发送邀请，对方接受后建立连接；之后也会在 WhatsApp 里提供。同时，Muse 里创建的 spaces 可以分享给别人一起编辑，例如家庭共享购物清单、和同事做情绪板。两个 Muse 之间通过加密通道直接沟通，用户可以在连接页面实时查看完整对话；用户决定和谁连接、Muse 能分享什么，默认情况下 Muse 在分享超出该连接允许范围的信息前会先询问用户。Muse Network 和共享 spaces 会在所有已提供 Muse 的地区开放。", ["Meta 新闻室", "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"]],
   ['12-18','google','entry','off','Google Chat 新增 Agents 分区，集中放置与 AI Agent 的对话','Google Workspace Updates 页面日期为 December 18, 2026。Google Chat 在桌面端、Android 和 iOS 的对话列表里新增专门的 Agents 分区，把与 Agent 的对话放在一处；有一个或以上可用 Agent 时自动出现，桌面端位于快捷方式下方，手机端位于分区标签页顶部。可以置顶常用 Agent，也可以像其他分区一样调整顺序、排序、大小和筛选。分区包含：Gemini agent（原在快捷方式里，随新版 Gemini agent 推出，名称从「Ask Gemini」改为「Gemini」）、团队 minis，以及你或组织创建的自定义 Agent 和第三方 Agent。默认开启，没有管理员开关；组织原有的 Gemini 和 Agent 安装设置仍决定用户能用哪些 Agent。快速发布和计划发布域当天可用。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/find-and-organize-your-ai-agents-in-new-Agents-section-in-Google-Chat.html']],
   ['12-18','google','connect','off','Workspace MCP 和 CLI 新增 Tasks、Chat 工具，Workspace Studio 可查看和撤销第三方 Agent 的已保存授权','Google Workspace Updates 页面日期为 December 18, 2026。Google 扩展 Workspace MCP 工具和 Workspace CLI 命令，覆盖 Google Tasks 和 Chat，并让用户在 Workspace Studio 里查看和控制使用 MCP、CLI 的第三方 AI Agent。Tasks 新增 3 个工具：新建任务列表、重命名任务列表、移动或重排任务；原有工具还支持给任务加星标、创建时设定顺序、附上 Gmail 邮件和查看只读来源链接。Chat 新增 5 个工具：给消息加表情回应、新建空间、私信或群聊、添加成员、移除成员或退出、修改成员角色。Workspace CLI 里同样提供这些操作，gwscli tasks create_task_list、gwscli chat add_reaction 等；gwscli commands 会列出每条命令是读还是写，便于让读取直接执行、写入先审核，用户审核仍然适用；CLI 通过 npm 安装，需要 Node.js 22 或更新版本。用户可以在 Workspace Studio 的审批记录里查看第三方 MCP 工具的历史授权，在设置的 Permissions 里随时撤销已保存的「Always allow」授权；已保存的授权仍会在 90 天后自动过期。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/new-workspace-mcp-and-cli-updates-and-workspace-studio-approval-controls.html']],
   ['12-18','google','know','off','Gemini Notebook 的沉浸式音频概览扩展格式，并新增用 Nano Banana 3 生成漫画','Google Workspace Updates 页面日期为 December 18, 2026。Gemini Notebook 扩展 Studio 产物：音频概览新增测试版的沉浸式格式，并新增由 Nano Banana 3 驱动的漫画生成。沉浸式音频概览可以自定义音乐、音效，以及多个讲述者、语言和口音；Notebook 会根据资料推荐格式，也可以自己定制，例如把密集的笔记或研究变成通勤时听的音频回顾。漫画把笔记和想法变成基于所选资料的视觉故事或概念讲解，可在网页和手机上创建和修改，选择视觉风格、语言、格式和长度；手机上竖版漫画可以逐页顺畅滚动。两项功能面向 18 岁及以上用户，默认开启，没有管理员开关，快速发布和计划发布域当天可用。', ['Google Workspace Updates','https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html']],
@@ -217,5 +222,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-21', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-22', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

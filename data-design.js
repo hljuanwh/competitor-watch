@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-21。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-22。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
@@ -9,6 +9,7 @@
    2026-12-19 新增 6 条（含补收 12-17 的 2 条），均读过原文或报道正文。
    2026-12-20 新增 2 条，均读过原文或报道正文。
    2026-12-21 新增 1 条（12-20 发布），读过原文。
+   2026-12-22 新增 9 条（12-21 发布 8 条、12-22 发布 1 条），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -25,7 +26,16 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-21） ---------- */
+  /* ---------- 12 月（截至 12-22） ---------- */
+  ["12-22", "uisdc", "ix", "media", "优设「细节猎人」讨论 Claude 手机桌面小组件：AI 生成的界面可以变成长期使用的工具", "优设细节猎人页面显示「时间: 8小时前」，页面元数据 article:published_time 为 2026-12-22 00:42:22。作者写，AI 在对话里生成的带界面小工具用完容易被遗忘，之后再看要翻聊天记录或重写提示词；Claude 这次可以直接在手机桌面生成个性化小组件，把临时生成的界面变成可以长期使用的工具。作者认为，用提示词沟通虽然方便，但每次都要组织语言，GUI 直观、稳定，适合高频操作，未来 AI 和 GUI 可能长期共存：用自然语言创造和修改工具，用图形界面快速使用工具。", ["优设网 · 细节猎人", "https://www.uisdc.com/hunter/0221692789.html"]],
+  ["12-21", "lovable", "tool", "off", "Lovable 应用和对话可以连接 Freshdesk、Twenty CRM 和 Axiom，应用的 AI 功能可用 Gemini Helium", "更新日志的日期标题是 Dec 21, 2026。Lovable 新增三个应用和对话连接器：Freshdesk 可以让应用列出、创建和更新支持工单，发送公开回复和内部备注，查询联系人和公司，并阅读帮助文章；Twenty CRM 可以让应用在 Twenty Cloud 中读取、创建、更新和删除联系人、公司、商机、任务和备注；Axiom 可以让应用向 Axiom 数据集发送事件和日志，并用 APL 查询。应用的 AI 功能可以用 Google 的 Gemini Helium，价格与 Gemini 4 Hydrogen 相同。开发者设置集中到「Workspace settings → Build」下的 Developer 页面；工作区安全地图改为安全中心的 Map 标签页。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
+  ["12-21", "uisdc", "study", "media", "优设作者公开用 GPT-6.3 Astra 配合 Blender 复原圆明园的 3D 工作流", "优设文章页面元数据 article:published_time 为 2026-12-21 02:25:30，页面显示「1天前」。作者分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整流程：在 Codex 中选择 GPT-6.3 Astra，让它通过 Python 代码操控 Blender 建模、调灯光和设计镜头运动。作者写，场景规模放大后，模型会犯很多基础的工程和性能错误，因此整理了让 Agent 自主审视和迭代作品、优化大型场景性能和并行渲染的做法。", ["优设网", "https://www.uisdc.com/astra-yuanmingyuan-workflow"]],
+  ["12-21", "uisdc", "study", "media", "优设拆解用一张参考图让 GPT-6.3 Astra 通过 Three.js 在浏览器里还原 3D 场景的提示词写法", "优设文章页面元数据 article:published_time 为 2026-12-21 01:25:31，页面显示「1天前」。作者从大量 AI 3D 案例「货不对版」的反馈出发，拆解 pixiv 首席产品官清水智雄（账号 norio）公开的案例：只用一张参考照片和 GPT-6.3 Astra，用 38 分钟在浏览器里还原《灌篮高手》片头的镰仓海边道口。作者把提示词分为场景与材质、光照与大气、相机与体验、开发流程与质量检查四块，指出写明锈蚀、磨损等真实痕迹，用代码搭骨架并调用免费真实贴图，以及要求模型在浏览器里多角度截图自检，是画面更真实、别人也能复现的原因。", ["优设网", "https://www.uisdc.com/instant-3d-world"]],
+  ["12-21", "uisdc", "field", "media", "优设专访摩根大通设计师刘逸纯：团队不怎么用 Figma 了，改用 AI 直接做代码原型", "优设文章页面元数据 article:published_time 为 2026-12-21 00:52:30，页面显示「1天前」。文章写，在摩根大通担任高级体验设计师的刘逸纯和身边同行「都不怎么用 Figma 了」，改用 Claude、Cursor 和 Copilot：面对新构想不再先画静态线框图，而是用 AI 写低保真代码原型，拉真实用户测试、与相关方对齐，再迭代成高保真原型；小项目她会自己提交合并请求。文章还讲了她从会计转设计、在合规约束较强的私人银行借贷平台改版中的做法。", ["优设网", "https://www.uisdc.com/liu-yichun-story"]],
+  ["12-21", "uisdc", "visual", "media", "优设「细节猎人」拆解 Gemini 首页的 Nano Banana 3 沉浸式画廊设计", "优设细节猎人页面显示「时间: 24小时前」，页面元数据 article:published_time 为 2026-12-21 08:32:45。作者写，一般产品推广新功能多用弹窗、Banner、气泡引导或按钮打标，Gemini 这次把整个首页变成 Nano Banana 3 的宣传海报，创意作品和小元素散落在输入框四周，不挡打字；点「探索」进入沉浸式画廊，背景色随当前选中的作品变化，选中喜欢的图可以直接套用现成提示词。作者认为，这把新功能推广、品牌视觉、灵感发现和用户教学融合在一套交互体验里。", ["优设网 · 细节猎人", "https://www.uisdc.com/hunter/0221692710.html"]],
+  ["12-21", "woshipm", "tool", "media", "人人都是产品经理作者用 Fotor Agent 以「代码成片」方式做了 3 条 MG 动画视频", "人人都是产品经理文章页面显示 2026-12-21。作者写，自从 9 月 Opus 5.5 带火「代码成片」后，多家模型跟进；视频模型生成的画面里文字和数字常乱码，而且输出的是难以修改的 mp4。作者用 Fotor Agent 一口气做了 3 条 MG 动画视频：上传产品 PDF、选择风格和旁白，Agent 自动生成分镜、配音并合成时间线，还能按一句模糊指令只改某一镜。文章给出三套制作流程、提示词和实测效果。", ["人人都是产品经理", "https://www.woshipm.com/ai/6514011.html"]],
+  ["12-21", "woshipm", "ix", "media", "人人都是产品经理从 Skydive 谈「流式上下文」：让 AI 实时感知环境变化，减少用户组织信息的负担", "人人都是产品经理文章页面显示 2026-12-21。文章认为，当前 AI 能获得的上下文很大程度上取决于用户组织上下文的能力，模型越聪明，用户反而要花更多精力描述问题、提供背景和维护上下文。作者以 Skydive 带来的流式上下文为例，说明 AI 可以实时感知环境变化，在用户还没想好怎么重新描述任务时就获得改变判断的信息，并认为这可能意味着 AI 从被动回答问题转向主动参与用户的动态生活。", ["人人都是产品经理", "https://www.woshipm.com/ai/6514128.html"]],
+  ["12-21", "cbloq", "field", "media", "Creative Bloq：Adobe 加入关闭生成式 AI 的设置后，《纽约时报》恢复允许自由撰稿摄影师使用新版 Photoshop", "Creative Bloq 文章署名日期为 21 December 2026。作者回顾，上个月曾建议 Adobe 像 Canva 和 Maxon 一样加入关闭生成式 AI 的开关；在《纽约时报》禁止自由撰稿摄影师使用 Photoshop 2027 之后，Adobe 在两周多后为 Photoshop 桌面版和网页版，以及 Lightroom 桌面版、Classic 版和网页版加入了关闭生成式 AI 功能的选项。《纽约时报》随后在周五更新了对摄影师的指引，允许自由撰稿人为时报任务使用最新版 Photoshop 和 Lightroom，前提是通过新设置关闭生成式 AI。", ["Creative Bloq", "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch"]],
   ["12-20", "lovable", "tool", "off", "Lovable 应用可以连接 Holded，查询和更新联系人、创建发票", "更新日志的日期标题是 Dec 20, 2026。Lovable 应用现在可以连接发票、会计和 ERP 软件 Holded。连接后，应用可以查询、创建和更新联系人，列出和创建发票，并读取估价单和产品。官方称它适合发票看板、客户信息收集表单，以及销售和财务团队的内部工具。可以从 Connectors 添加，也可以在项目里让 Lovable 连接它。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
 
   ["12-19", "lovable", "tool", "off", "Lovable 企业版可要求公司邮箱域名下的新账号只能通过 SSO 注册", "更新日志的日期标题是 Dec 19, 2026。在 Enterprise 套餐中，工作区管理员和所有者可以在「Workspace settings → Admin → Identity」里，为工作区已验证的域名开启 Require SSO。开启后，这些域名下的新用户只能通过公司的 SSO 提供方注册，已有账号不受影响。在组织中，由组织管理员在「Organization settings → Access → Identity」里为组织的域名开启。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
@@ -211,5 +221,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-21', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-22', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
