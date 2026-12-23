@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-22。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-23。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
@@ -10,6 +10,7 @@
    2026-12-20 新增 2 条，均读过原文或报道正文。
    2026-12-21 新增 1 条（12-20 发布），读过原文。
    2026-12-22 新增 9 条（12-21 发布 8 条、12-22 发布 1 条），均读过原文或报道正文。
+   2026-12-23 新增 5 条（均为 12-22 发布），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -26,7 +27,12 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-22） ---------- */
+  /* ---------- 12 月（截至 12-23） ---------- */
+  ["12-22", "smashing", "ix", "media", "Smashing Magazine 长文拆解「用户能掌控的 AI 推荐设计」：提出五问诊断框架", "UX 研究员 Victor Yocco 于 2026-12-22 在 Smashing Magazine 发表深度文章，提出 AI 推荐界面的「五问诊断法」——围绕证据（evidence）、假设（assumptions）、影响（impacts）、控制权（controls）与理由（rationales）设计决策支持，并分析数据新鲜度与操作风险如何决定界面应提供的解释深度，让用户真正对下一步决策负责。", ["Smashing Magazine", "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"]],
+  ["12-22", "lovable", "tool", "off", "Lovable 应用 AI 功能新增支持 Claude Fable 5.2，并重构工作区设置页结构", "Lovable 更新日志显示（2026-12-22），新版 TanStack Start 应用的 AI 功能现已可选用 Anthropic 的 Claude Fable 5.2（anthropic/claude-fable-5-2），面向高推理与长程多步任务，成本低于 Fable 5.1 并支持付费快速模式；同时重构了工作区设置页，精简命名并将关联设置合并（如 Privacy & security 改为 Access、App permissions 改为 Apps）。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
+  ["12-22", "uisdc", "ix", "media", "优设「细节猎人」拆解 UI Library 语言切换微交互：把系统设置做成两秒钟的城市风光彩蛋", "优设细节猎人 2026-12-22 发布案例分析：针对语言切换这一低频但涉及语境转换的系统设置，UI Library 摒弃常规地球图标或小旗子，在展开语言选项时让文字逐字翻页更新，并沿分割线长出对应城市风光插画。既不撑大菜单、不拖慢主流程，又把枯燥设置转化为高情绪价值的产品彩蛋。", ["优设网 · 细节猎人", "https://www.uisdc.com/hunter/0221692847.html"]],
+  ["12-22", "woshipm", "study", "media", "人人都是产品经理拆解小红书设计师手搓 AI 互动硬件「Oii盘盘」：把慢反馈盘玩体验与数字化结合", "人人都是产品经理 2026-12-22 刊文分析小红书设计师借助内部 Buildathon/EXTRA MILE 机制自发打造的 AI 互动硬件「Oii盘盘」。文章指出，与多数强行堆功能的 AI 硬件不同，该产品立足解压、EDC、文玩等慢反馈兴趣场景，以实体把玩手感为核心、App 数字化记录作辅助，并探讨了其定价与非刚需留存挑战。", ["人人都是产品经理", "https://www.woshipm.com/ai/6514666.html"]],
+  ["12-22", "woshipm", "field", "media", "人人都是产品经理结合 OpenAI 与 Anthropic 三份实证报告，分析多 Agent 落地与 AI Native 团队运作范式", "人人都是产品经理 2026-12-22 刊文，结合 OpenAI 与 Anthropic 2026 年 12 月发布的三份实证与治理报告，梳理多 Agent 在真实团队中的协作分工、权限治理与产品设计范式变化，探讨未来 AI Native 团队如何重塑工作流。", ["人人都是产品经理", "https://www.woshipm.com/ai/6513616.html"]],
   ["12-22", "uisdc", "ix", "media", "优设「细节猎人」讨论 Claude 手机桌面小组件：AI 生成的界面可以变成长期使用的工具", "优设细节猎人页面显示「时间: 8小时前」，页面元数据 article:published_time 为 2026-12-22 00:42:22。作者写，AI 在对话里生成的带界面小工具用完容易被遗忘，之后再看要翻聊天记录或重写提示词；Claude 这次可以直接在手机桌面生成个性化小组件，把临时生成的界面变成可以长期使用的工具。作者认为，用提示词沟通虽然方便，但每次都要组织语言，GUI 直观、稳定，适合高频操作，未来 AI 和 GUI 可能长期共存：用自然语言创造和修改工具，用图形界面快速使用工具。", ["优设网 · 细节猎人", "https://www.uisdc.com/hunter/0221692789.html"]],
   ["12-21", "lovable", "tool", "off", "Lovable 应用和对话可以连接 Freshdesk、Twenty CRM 和 Axiom，应用的 AI 功能可用 Gemini Helium", "更新日志的日期标题是 Dec 21, 2026。Lovable 新增三个应用和对话连接器：Freshdesk 可以让应用列出、创建和更新支持工单，发送公开回复和内部备注，查询联系人和公司，并阅读帮助文章；Twenty CRM 可以让应用在 Twenty Cloud 中读取、创建、更新和删除联系人、公司、商机、任务和备注；Axiom 可以让应用向 Axiom 数据集发送事件和日志，并用 APL 查询。应用的 AI 功能可以用 Google 的 Gemini Helium，价格与 Gemini 4 Hydrogen 相同。开发者设置集中到「Workspace settings → Build」下的 Developer 页面；工作区安全地图改为安全中心的 Map 标签页。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
   ["12-21", "uisdc", "study", "media", "优设作者公开用 GPT-6.3 Astra 配合 Blender 复原圆明园的 3D 工作流", "优设文章页面元数据 article:published_time 为 2026-12-21 02:25:30，页面显示「1天前」。作者分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整流程：在 Codex 中选择 GPT-6.3 Astra，让它通过 Python 代码操控 Blender 建模、调灯光和设计镜头运动。作者写，场景规模放大后，模型会犯很多基础的工程和性能错误，因此整理了让 Agent 自主审视和迭代作品、优化大型场景性能和并行渲染的做法。", ["优设网", "https://www.uisdc.com/astra-yuanmingyuan-workflow"]],
@@ -221,5 +227,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-22', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-23', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

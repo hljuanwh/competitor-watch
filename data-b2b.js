@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-22。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-23。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
@@ -13,6 +13,7 @@
    2026-12-20 没有检索到可核验的新条目。
    2026-12-21 没有检索到可核验的新条目。
    2026-12-22 新增 4 条（均为 12-21 发布），均读过官方原文。
+   2026-12-23 新增 4 条（均为 12-22 发布），均读过官方原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -30,7 +31,11 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-22） ---------- */
+  /* ---------- 12 月（截至 12-23） ---------- */
+  ["12-22", "claude", "agent", "off", "Claude Projects 支持跨项目互发消息（Beta）：需经用户单次或长期授权", "Claude 更新日志显示（2026-12-22），用户在运行多个 Projects 时，现可允许一个项目向另一个项目发送消息。首次跨项目通信时会弹出授权确认，支持「仅允许本次」和「始终允许」，也可在项目设置中关闭。该功能目前面向 Pro、Max 和 Ultra 套餐的 Claude 应用开启测试。", ["Claude 更新日志", "https://claude.com/changelog/projects-can-message-each-other"]],
+  ["12-22", "chatgpt", "connect", "off", "ChatGPT 金融服务版升级至 GPT-6.3 Astra，新增公司筛选器、LSEG/Grata 数据并打通 Office 插件记忆", "OpenAI 于 2026-12-22 更新 ChatGPT for Financial Services，接入 GPT-6.3 Astra 强化金融推理与检索能力，上线公司筛选器（Company Screeners）、财报电话会原文跳转录音功能，并新增 LSEG 一致预期与 Grata Intelligence 私营企业数据；同时 Excel、Word、PowerPoint 插件支持与 ChatGPT 共享对话历史、技能、插件与账号记忆。", ["OpenAI", "https://openai.com/index/chatgpt-financial-services-updates"]],
+  ["12-22", "feishu", "price", "media", "豆包工作宣布接入 Kimi K3.2 Flash，统一扣减豆包订阅额度并享限时 0.08x 优惠倍率", "澎湃新闻 2026-12-22 报道，豆包工作宣布接入月之暗面同日发布的 Kimi K3.2 Flash 模型，支持 100 万 tokens 上下文及图片、视频原生输入，可用于文档处理、信息提取、实时助手与浏览器自动化。用户在豆包工作中调用时统一从豆包订阅扣减额度，限时优惠期间消耗倍率为 0.08x。", ["澎湃新闻", "https://www.thepaper.cn/newsDetail_forward_34762213"]],
+  ["12-22", "wecom", "entry", "media", "易观分析报告：2026 年 11 月腾讯 WorkBuddy 多端访问量达 1.94 亿次，与千问办公、豆包工作居 AI 原生办公智能体前三", "新浪财经 2026-12-22 报道，易观分析发布的《中国智能体产业应用发展年度报告 2026》显示，2026 年 11 月 20 款主流 AI 原生办公智能体多端访问量合计达 7.73 亿次。腾讯 WorkBuddy（1.94 亿次）、千问办公、豆包工作位列前三，后两者分别借助钉钉与飞书端内插件嵌入获得较大比例月访问量。", ["新浪财经", "https://finance.sina.com.cn/jjxw/2026-12-22/doc-inkezefm7180655.shtml"]],
   ["12-21", "claude", "govern", "off", "Claude Opus 5.6 和 Sonnet 5.6 上线，Enterprise 默认关闭，由所有者在组织设置里开启", "更新日志日期为 Dec 21, 2026。Claude Opus 5.6 和 Claude Sonnet 5.6 上线，在编程和专业工作上比 Opus 5.5、Sonnet 5.5 有提升。Opus 5.6 可以在较少引导下连续工作数小时，例如审查大型代码库或追查故障根因，也更擅长理解图表、示意图和 3D 设计；Sonnet 5.6 面向日常编程和专业工作，适合修 bug、起草报告、填表等高频任务。付费套餐可在 Claude 应用和 Claude Code 里使用两者，Free 套餐可在 Claude 应用里使用 Sonnet 5.6。Enterprise 默认关闭，所有者可以在「Organization settings > Models」里开启；1 月 5 日 Enterprise 的访问范围和默认设置会按当前设置更新，除非所有者事先选择退出。两者也可在 AWS、Google Cloud 和 Microsoft Foundry 上使用。Anthropic 官方文章写，12 月 21 日至 1 月 3 日，符合条件的付费套餐用量上限最高提高到 2 倍。", ["Claude 更新日志", "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6"]],
   ["12-21", "claude", "agent", "off", "Claude Duet 可以选模型和投入程度，Team 套餐在组织允许时也能选", "更新日志日期为 Dec 21, 2026。Pro、Max 和 Ultra 套餐的 Claude Duet 可以选模型和投入程度，Team 套餐在组织允许时也可以选。可以在设置里为 Claude Duet 选择模型和投入程度，选择会用于之后开始的对话和任务。能看到哪些模型取决于套餐和组织设置。", ["Claude 更新日志", "https://claude.com/changelog/choose-claude-duet-model-on-more-plans"]],
   ["12-21", "claude", "govern", "off", "Claude Enterprise 的 Admin API 可以读取成员的 Claude Academy 报名记录", "更新日志日期为 Dec 21, 2026。符合条件的 Claude Enterprise 组织可以通过 Admin API 读取当前成员在计入组织的 Claude Academy 课程中的报名、状态和完成日期。新增只读接口 GET /v1/organizations/academy/enrollments，组织自己的软件可以读取与有分析权限的人在 Claude Academy 组织报告页看到并下载的几乎相同的报名记录。组织的 primary owner 先创建一个带新权限 read:academy 的 Admin API 密钥。Enterprise 套餐正式可用。密钥不会过期，也不绑定某个人，系统无需有人登录就能读取这些记录。每条记录还显示最后变更时间，可以看出某人何时开始或退出课程。", ["Claude 更新日志", "https://claude.com/changelog/academy-enrollments-in-the-admin-api"]],
@@ -222,5 +227,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-22', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-23', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
