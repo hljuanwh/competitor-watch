@@ -183,20 +183,20 @@ const empty = m => ({
 
 const REPORT = {
   12: {
-    h1: '改一句字幕，<mark>可以只重渲染那一层</mark>',
-    lead: '截至 12 月 21 日：Lovable 应用可以连接 Holded，查询和更新联系人、创建发票。此前 Lovable 企业版可要求公司邮箱域名下的新账号只能通过 SSO 注册；人人都是产品经理作者记录用 Seedance 2.5 Flash 做 9 条 AI 动态海报的流程。此前 Lovable 工作区可要求发布前完成高级安全检查；Framer 插件进入 ChatGPT 和 Codex，Linear 在 Orbit 发布会上推出 Workbench、Linear Code 等。Figma 整理 Jeetu Patel 谈打造 AI 产品的 10 条原则，Creative Bloq 解释 Agent 式 AI 对创意工作者意味着什么。此前 优设讨论 AI 产品的「摩擦设计」，何时该让用户停一下；也介绍淘宝设计团队把 AI 接入设计审核流程，并实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏。Lovable 可以做原生 iPhone 和 Android 应用；Figma Specs 可以加下划线、高亮、@提及、视频和代码图层，Figma 在 ChatGPT 里支持托管授权。此前优设拆解 Skydive 背后的前苹果设计团队。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Lovable 在生成图片、视频或音频前会先确认预计额度，并接入 Databricks。',
+    h1: '设计和代码靠近，<mark>人仍要能停下来改</mark>',
+    lead: '截至 12 月 24 日：Figma Agent 进入 Slack，可在讨论里改设计；Framer 插件进入 ChatGPT 和 Codex。Lovable 可做原生手机应用，发布前可要求安全检查。优设记录用 GPT-6.3 Astra 做 3D 场景，人人都是产品经理复盘年内退场的 AI 产品。',
     sections: [
-      ['经常要改字的动画，可以先试代码', '优设这篇教程用 Remotion 做知识讲解动画。文字、图表和动效按时间轴组织，改数据或字幕时可以只动对应的部分。真人出镜和难靠代码做出质感的镜头，作者直接插入了实拍。试做时可以先拿一段已有的视频，把最常改的标题和数据做成可替换的组件。', ['https://www.uisdc.com/vibe-motion-workflow']],
-      ['原型里可以让人亲手试一次', '《The Last Boring Slide》在浏览器里运行，镜头、三维对象和转场都能被程序控制。如果方案要验证的是用户能否理解某次状态变化，可以先做一小段能操作的演示。比如让同事亲手切一次筛选条件，再问他们看没看出来结果为什么改变。', ['https://www.woshipm.com/ai/6503477.html']],
-      ['换配音时，给口型留一次复核', '优设拿真实素材测试了 Seed Audio 的翻译和分轨。要做外语版本，可以先挑一段有清晰口型的对白，分开检查译文、配音和画面是否对得上，再决定这种流程能替你省掉哪一段剪辑。', ['https://www.uisdc.com/seed-audio-review']],
+      ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
+      ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
+      ['3D 场景先做成能点的一版', '优设实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏，也记录了配合 Blender 复原圆明园的流程。前期方案可以先用简模和模拟数据出一版能点的演示，再决定哪些交互要在开发还原前补上。', ['https://www.uisdc.com/smart-campus-dashboard', 'https://www.uisdc.com/astra-yuanmingyuan-workflow']],
     ],
     sum: {
-      ix: 'Lovable 可以登录你的账号浏览网页，付款和发送前会先问，也不读取密码。Framer Agent 可以直接按评论修改页面。Figma 可以在 ChatGPT 里打开实时画布，一起改文字、形状和布局。',
-      system: 'Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
-      visual: 'Lovable 应用可用 Seedream 5.5，用文字和最多 10 张参考图生成或修改产品图、广告和海报，也能出透明背景。Remotion 动画与浏览器演示都用代码保留了可编辑的画面结构。',
-      study: 'Lovable 公开 LovaBench：两个 Agent 分别模拟构建对话和在浏览器里试用成品，按每个应用自己的量表打分。',
-      tool: 'Framer 可通过 MCP 翻译站点。Figma Agent 可以在画布上搭原型连线，外部 Agent 能通过 MCP 读写原型，对话也可以附上 MP4 当参考。优设用 Seed Audio 测试视频翻译和分轨。Framer 上线轮播效果，Lovable 重做安全视图，Linear 推出文档。',
-      field: 'Sidebar 收了设计师参与 AI 评测的讨论，也收过 OpenRouter 年度报告：11 月智能体密钥占平台 token 的 79%。Figma 对谈认为持续的 AI 采用靠习惯和编制。优设从 App Store 年度大奖里看到「AI 退居幕后」。',
+      ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。',
+      system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
+      visual: 'Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。优设拆解 Gemini 首页的 Nano Banana 3 沉浸式画廊；人人都是产品经理记录用 Seedance 2.5 Flash 做动态海报。',
+      study: 'Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。人人都是产品经理复盘 2026 年退场的 10 款 AI 产品。Smashing 指出 vibe coding 会积累无障碍欠账。',
+      tool: 'Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
+      field: 'Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。Adobe 加入关闭生成式 AI 的设置。',
     },
   },
   11: {
@@ -244,11 +244,11 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 12 日已收录 64 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月的新增内容集中在代码动画、交互演示、Agent 协作，以及用真实应用给生成结果打分。',
+  lead: '截至 12 月 24 日已收录 118 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对同质化和退场产品的复盘。',
   takeaways: [
-    ['从能生成，到能接进设计工作', 'Figma 用代码图层和 Specs 串起原型、计划与协作；Framer 把 Agent 接进画布、CMS 和发布流程。'],
-    ['设计系统开始直接服务 Agent', 'Help Scout 用 design.md 和对齐的 Figma、React 组件反复验证生成效果；Astryx 进入 v0，Figma 支持在工作区发布模板和技能。'],
-    ['验证成本决定 AI 功能是否值得做', 'NN/g 的实验里，先综合的研究资料比原始评论带来的设计更符合评分标准；Smashing 把复核成本和无障碍测试列为检查重点。'],
+    ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
+    ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
+    ['验证成本决定 AI 功能是否值得做', 'Lovable 用真实应用做 LovaBench；优设讨论何时该让用户停一下；Smashing 把无障碍欠账列为 vibe coding 的检查重点。'],
   ],
 };
 

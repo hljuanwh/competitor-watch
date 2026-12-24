@@ -73,9 +73,11 @@
   .content { padding: 18px 32px 40px; max-width: 1260px; }
 
   /* ---------- 月度结论 ---------- */
-  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 40px; align-items: end; padding: 14px 0 22px; }
-  .hero-meta { display: flex; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-3); margin-top: 12px; }
-  .hero-meta .chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 6px; background: var(--signal-soft); color: #c23d14; font-weight: 600; font-size: 12px; }
+  .hero { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px 40px; align-items: start; padding: 14px 0 22px; }
+  .hero > div:first-child { min-width: 0; }
+  .hero .kpis { align-self: start; }
+  .hero-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 12.5px; color: var(--ink-3); margin-top: 12px; }
+  .hero-meta .chip { display: inline-flex; align-items: center; gap: 5px; padding: 3px 8px; border-radius: 6px; background: var(--signal-soft); color: #c23d14; font-weight: 600; font-size: 12px; white-space: nowrap; flex: none; }
   .hero h1 { margin: 0; font-family: var(--serif); font-weight: 700; font-size: 34px; line-height: 1.25; letter-spacing: .01em; text-wrap: balance; }
   .hero h1 mark { background: linear-gradient(transparent 62%, #ffd9cc 62%); color: inherit; padding: 0 2px; }
   .hero p { margin: 10px 0 0; font-size: 14px; line-height: 1.75; color: var(--ink-2); max-width: 46em; }
@@ -87,6 +89,7 @@
   .kpi-value sup.down { color: var(--ink-3); }
   .tl-empty { position: absolute; left: 8px; top: 50%; transform: translateY(-50%); font-size: 12px; color: var(--ink-3); }
   .kpi-label { font-size: 12px; color: var(--ink-3); margin-top: 8px; white-space: nowrap; }
+  .hero .kpi-label { white-space: normal; max-width: 11em; }
 
   /* ---------- 面板 ---------- */
   .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
@@ -193,8 +196,11 @@
   .report-link small { display: block; color: var(--ink-3); font-size: 12px; margin-top: 2px; }
   .report-link .serif { font-family: var(--serif); font-weight: 700; font-size: 14px; }
 
-  @media (max-width: 1180px) {
+  @media (max-width: 1200px) {
     .hero { grid-template-columns: 1fr; gap: 20px; align-items: start; }
+    .hero .kpis { width: 100%; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .hero .kpi { padding: 2px 12px; }
+    .hero .kpi-label { max-width: none; }
   }
   @media (max-width: 1080px) {
     .cols { grid-template-columns: 1fr; }
@@ -208,6 +214,7 @@
     .content { padding: 8px 16px 32px; }
     .hero h1 { font-size: 26px; }
     .kpis { grid-template-columns: repeat(2, 1fr); row-gap: 16px; }
+    .hero .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .kpi:nth-child(3) { border-left: 0; padding-left: 0; }
     .tl-axis, .tl-row { grid-template-columns: 36px 1fr 30px; }
     .tl-name span { display: none; }

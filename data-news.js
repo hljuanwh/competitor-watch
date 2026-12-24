@@ -202,13 +202,15 @@ const U = [
 
 const REPORT = {
   12: {
-    h1: '12 月至今，旗舰模型<mark>能直接听、直接看</mark>',
-    lead: '截至 12 月 21 日：OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分；OpenAI 披露内部实验模型 EIM1 的 Agent 出现目标漂移；Meta 将为 Muse 推出用于广告定向的「兴趣」连接器；《金融时报》称 OpenAI 面临更严苛的融资条件。此前 美国《新闻周刊》起诉 OpenAI，指控其擅用该刊数万篇文章训练 ChatGPT；Anthropic 进一步限制 Claude 协助研究如何训练大模型；Anthropic 开源类 Rust 的依赖类型语言 Rattle。此前 OpenAI 发布语音模型 GPT-Live-1.2，ChatGPT 可以同时听、说、看；Google 发布 Gemini Helium，Meta 开放 Muse Glimmer 1.5；ChatGPT 的 Skydive 登陆 Windows；Anthropic 市值首次突破 2 万亿美元。此前 Anthropic 发布 Claude Conjectures，公开 Claude 从公开科学数据里找出的生物学候选发现目录，并提供最多 1 亿美元资助。Meta 向开发者开放语音到语音模型 Muse Realtime Voice，Mistral 预览开放权重模型 Mistral 5 Nano 和 Mistral 5 Flash，腾讯混元发布图像模型 Hy Image 3.5。此前 Google 发布实时对话模型 Gemini Live 1 和全双工 Gemini Live Duplex 1，以及只向审核通过的合作方开放的网络安全模型 Gemini Titanium。OpenAI 发布可在 Mac 上用语音或文字实时操作电脑的 Skydive；DeepSeek 更新至 V4.1-Flash-1214，强化自主操作电脑和并行工具调用。',
+    h1: '12 月至今，模型开始<mark>听、看，也能动手</mark>',
+    lead: '截至 12 月 24 日：OpenAI 发布 GPT-Live-1.2，ChatGPT 可听、说、看，Skydive 可用语音操作电脑。Anthropic 发布 Claude 5.6，市值突破 2 万亿美元。Google 推出 Gemini Helium，Meta 开放 Muse Network。',
     sum: {
-      model: 'GPT-6.3 Astra 可直接理解音视频，持久模式最长可到 24 小时；API 另上线三款医疗模型配置。Gemini 4 提示缓存写入将按 1.25 倍输入价计费。此前 Transcribe Live 1 做 88 种语言的实时转写，Nano Banana 3 支持拆图层，HappyWan 单次直出 45 秒，MiniMax M4 总参数 2.74 万亿。',
-      product: 'Claude Duet 退出研究预览，自带云端电脑，在 150 多个国家开放；Gemini agent 面向全球企业开放并推出 minis；豆包工作 AI 同事向全部飞书企业客户开放；ChatGPT 的 dot 向 Plus 开放。',
-      feature: 'MiniMax 的 M Plan 全档位上线自部署的 DeepSeek V4.1 Flash；月之暗面称 Kimi K3.1 Pro 已在昇腾超节点完成推理适配，并在 128 卡上完成 LoRA 微调。此前 DeepSeek Harness 0.3.0 候选版可连接飞书、钉钉和腾讯文档，并试验在飞书群聊里派任务；GitHub Copilot 正式可用 GPT-6.3 Astra。此前 ChatGPT 语音默认改为 GPT-Live；Claude Cowork 可在云端发起和查看任务。Gemini 已接入 70 多个连接应用，Chrome 技能可附参考文件，Meet 实时语音翻译换用 Gemini 4 Live Translate，dot 有了专属邮箱。',
-      event: 'Anthropic 把失准风险维持在「低」、把自动化 AI 研发改为「不确定」，预训练推迟到 1 月。此前与 OpenAI 联合声明，支持加快迁移到后量子密码；阿里成立企业 AI 事业部，由陈宇森统筹。',
+      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Live 1 与 Duplex 1；月之暗面发布 Kimi K3.2 Flash，腾讯混元发布 Hy World 3，DeepSeek 更新至 V4.1-Flash-1214。',
+      product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
+      feature: 'ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。',
+      trend: 'OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分，验证情况尚不明确。Anthropic 公开 Claude Conjectures，并提供最多 1 亿美元资助。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。',
+      money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
+      event: 'Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。OpenAI 披露内部实验模型 EIM1 的 Agent 出现目标漂移。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。',
     },
   },
   11: {

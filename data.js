@@ -151,15 +151,15 @@ const U = [
 /* 月报：标题、导语、各主题小结（由 AI 根据当月动态写成，只用上面出现过的事实） */
 const REPORT = {
   12: {
-    h1: '12 月至今，会议记录<mark>开始讲更多语言</mark>',
-    lead: '截至 12 月 21 日：WPS 灵犀独立客户端 2.0 上线，可直接交付可编辑的文档、表格和 PPT；Gemini Helium 进入 Google Workspace，Google Vids 配音新增 186 种地区预设声音。此前 Claude Sheets、Claude Whiteboards 和 Claude Motion 正式可用；Claude Sheets 正式可用，在对话里一句话生成可协作编辑的表格；Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.3 Astra。Google Docs 和云端硬盘手机应用可以直接查看、编辑和协作 Markdown 文件，Google Vids 把文档和 PDF 转成视频时可以选类型、时长和风格。此前 Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具；Claude for PowerPoint 可以同时生成多页，Claude for Word 把对对方修订的改动集中列出。Gemini for business 进入 Workspace Business 套餐，可在 Docs 等应用里用 Gemini agent；微软插件库在 Word 和 Excel 正式可用，PowerPoint 本月内推出。此前 Google 云端硬盘可以预览 HTML，也能把 HTML 放进 Google Sites 草稿再发布；Meet 实时语音翻译换用 Gemini 4 Live Translate。',
+    h1: '12 月至今，AI 开始<mark>交出可改的文档</mark>',
+    lead: '截至 12 月 24 日：Copilot 在 Word、Excel、PowerPoint 接入 Claude 5.6。WPS 灵犀 2.0 可交付可编辑文档、表格和 PPT。Claude Sheets 正式可用，Gemini Helium 进入 Workspace，Meet 笔记扩到 25 种语言。',
     sum: {
-      agent: 'Gemini agent 和团队 minis 进入 Workspace，mini 有独立账号，可在 Chat 和 Docs 评论里被 @。',
-      deck: 'Gemini in Slides 一句话改整份演示，保留改动摘要、撤销和版本历史。',
-      inline: 'Google Pics 换用 Nano Banana 3，Slides 和 Docs 的集成里可以分层编辑、一键去背景和替换物体。',
-      ship: '云端硬盘可以预览自包含的 HTML，并把这类文件放进 Google Sites 草稿后发布；Google 幻灯片开放直接编辑客户端加密 .pptx 文件的测试。',
-      meet: 'Meet 实时语音翻译换用 Gemini 4 Live Translate；笔记和转写扩到 25 种语言并支持中文，会后可自动生成带 AI 旁白的视频回顾；Notion 推出内置 Notetaker。',
-      scope: 'Sheets 画布从只支持英文扩到 28 种语言，含简体中文。',
+      agent: 'WPS 灵犀 2.0 独立客户端上线，可交付可编辑文档。Gemini agent 和 minis 进入 Workspace；Gemini for business 进入 Business 套餐。微软表示继续给 Office 加 AI，并把 Office 接入 Copilot。',
+      deck: 'Claude Sheets、Whiteboards 和 Motion 正式可用。Google Vids 配音新增 186 种地区声音；Gemini in Slides 可一句话改整份演示。Notion 自定义块进入测试。',
+      inline: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。ChatGPT 的 Excel、Word、PowerPoint 插件可共享对话历史和记忆。Google Pics 换用 Nano Banana 3；Claude for Word 把修订改动集中列出。',
+      ship: 'Google Docs 和云端硬盘手机应用可直接编辑 Markdown。云端硬盘可预览 HTML，并放进 Google Sites 草稿后发布。Google Vids 把文档和 PDF 转成视频时可选择类型、时长和风格。',
+      meet: 'ChatGPT Dots 在 macOS 上线实时会议纪要，无需机器人入会。Meet 笔记和转写扩到 25 种语言并支持中文；实时翻译换用 Gemini 4 Live Translate。Notion 推出 Notetaker。',
+      scope: 'Gemini Helium 进入 Workspace，用于 Gemini 应用和 Docs、Sheets、Slides、Apps Script。Copilot 在 Word、Excel、PowerPoint 可用 GPT-6.3 Astra。Sheets 画布扩到 28 种语言。',
     },
   },
   11: {

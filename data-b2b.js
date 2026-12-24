@@ -174,14 +174,15 @@ const U = [
 /* 月报：标题、导语、各主题小结（只用上面出现过的事实） */
 const REPORT = {
   12: {
-    h1: '12 月至今，AI 同事<mark>上岗要走审批</mark>',
-    lead: '截至 12 月 21 日：Google Chat 新增 Agents 分区，Workspace MCP 和 CLI 新增 Tasks、Chat 工具，Gemini Notebook 新增漫画生成；Claude Enterprise 的项目标签正式可用，Claude 浏览器任务可以保存登录。此前 Microsoft Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出；Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览。Claude Data 的认证查询和实时共享正式可用，Smart Reports MCP 进入测试，Claude Enterprise 管理员可以在对话里询问组织的 Claude 用量。此前 Gemini for business 进入 Workspace Business 套餐，已有账号须管理员启用；Claude Enterprise 的 MCP tunnels 正式可用，安全中心覆盖 Microsoft 365 里的 Claude。Copilot 连接器接入 Slack、Zoom 和 Workday，豆包工作开放 AI 同事实时参会技术预览。',
+    h1: '12 月至今，新模型进企业<mark>要管理员点头</mark>',
+    lead: '截至 12 月 24 日：Copilot 接入 Claude 5.6，管理员控制是否展示；Claude Enterprise 默认关闭。豆包工作 AI 同事进飞书须走审批。ChatGPT Dots 上线会议纪要，Google Chat 新增 Agents 分区。',
     sum: {
-      agent: 'Claude Cowork 可在云端发起和查看任务，Dispatch 退役；Claude Duet 退出研究预览，付款和删除仍要批准；Gemini agent 向全球企业开放；豆包工作 AI 同事进飞书通讯录、走审批；dot 可以收发邮件。',
-      connect: '企业可以用 Add to Slack 批量把自有 Agent 装进 Slack；Gemini 应用推出三款插件；Copilot 联合连接器支持新建、修改、删除第三方内容；ChatGPT Business 上线房产经纪插件。',
-      price: 'ChatGPT 的 Business 和 Enterprise 开始分阶段可用 GPT-6.3 Astra，Work 和 Codex 可分析上传的音视频。',
-      govern: 'ChatGPT Work 和 dot 可用 1Password 登录网站，密码不展示给模型；Workspace 管理后台可查看 Gemini Notebook 用量。',
-      know: 'Notion 推出 Notetaker；Meet 会后自动生成视频回顾。',
+      agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。',
+      entry: 'Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一对话。微软表示传统 Office 不会被取代。',
+      connect: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。Workspace MCP 和 CLI 新增 Tasks、Chat 工具。Claude Enterprise 的 MCP tunnels 正式可用。ChatGPT 金融服务版接入 GPT-6.3 Astra。',
+      govern: 'Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。Gemini for business 进入 Business 套餐，已有账号须管理员启用。Claude 项目标签正式可用；浏览器任务可保存登录。',
+      price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。',
+      know: 'ChatGPT Dots 在 macOS 上线实时会议纪要。Gemini Notebook 新增漫画生成。Claude Data 认证查询和实时共享正式可用。Work IQ 内容理解在 Copilot Studio 开放预览。Notion 推出 Notetaker。',
     },
   },
   11: {
