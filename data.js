@@ -1,5 +1,5 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-23。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-24。全部是公开信息，每条附来源链接。
    2026-12-17 补收 12-15、12-16 的 5 条，均读过官方原文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-11 补收 12-03、12-10 的 3 条，均读过官方原文。
    2026-12-10 补收 12-02、12-09 的 2 条，均读过官方原文。
@@ -14,6 +14,7 @@
    2026-12-18 新增 4 条，均读过原文或报道正文。
    2026-12-22 没有检索到可核验的新条目。
    2026-12-23 新增 1 条（12-22 发布），读过官方原文。
+   2026-12-24 新增 3 条（12-23 发布 1 条、12-22 发布 2 条），均读过报道正文。
 */
 window.CW_DATA = (function () {
 const GWU7 = ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/2026/07'];
@@ -27,7 +28,19 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-23） ---------- */
+  /* ---------- 12 月（截至 12-24） ---------- */
+  ['12-23', 'ms', 'inline', 'media',
+ 'Microsoft Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，覆盖 Word、Excel、PowerPoint 与 Copilot Chat',
+ '微软宣布在 Copilot 中上线 Anthropic 的 Claude Opus 5.6 与 Sonnet 5.6，覆盖 Word、Excel、PowerPoint、Copilot Chat、Copilot Cowork 和 Copilot Studio；IT 管理员可控制模型下拉菜单是否展示 Anthropic 模型，数据按微软 DPA 托管且 Anthropic 不留存。',
+ ['Neowin', 'https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/']],
+  ['12-22', 'gpt', 'meet', 'media',
+ 'ChatGPT Dots 在 macOS 桌面端上线实时会议纪要：支持会中私密提问与待办整理，无需机器人入会',
+ 'OpenAI 于 12 月 22 日开始向符合条件的 Business 与 Enterprise 用户推送 macOS 版 ChatGPT Dots 会议功能，通过系统音频本地转写，无需向参会列表加入机器人即可实时生成纪要、会中私密问答并起草待办事项。',
+ ['Crypto Briefing', 'https://cryptobriefing.com/openai-dots-meeting-notes-mac/']],
+  ['12-22', 'ms', 'agent', 'media',
+ '微软 Office 产品组高管回应原生 AI 办公冲击：坚持「给 Office 加 AI + 把 Office 接入 Copilot」双轨战略',
+ '面对 Claude Sheets、ChatGPT Pages 等原生 AI 文档工具竞争，微软 Office 产品组执行副总裁 Sumit Chauhan 表示传统 Office 应用不会消失，微软将继续同时推进在套件内嵌 AI 与将 Office 能力整合进 Copilot 平台两条路线。',
+ ['GeekWire', 'https://www.geekwire.com/2026/in-an-ai-centric-work-world-whats-next-for-microsoft-office/']],
   ['12-22', 'gpt', 'inline', 'off',
  'ChatGPT 更新 Excel、Word 和 PowerPoint 插件：共享对话历史、技能、插件与账号记忆',
  'OpenAI 在 2026-12-22 发布的金融服务更新中同步升级了 ChatGPT 的 Excel、Word 和 PowerPoint 插件，新增与 ChatGPT 共享的对话历史、Skills、插件、账号记忆及智能推荐提示词。用户可在 ChatGPT 中完成调研后，直接在 Excel 里接续对话测算营收与估值，或在 PowerPoint 中套用机构模板继续制作演示文稿。',
@@ -208,7 +221,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-23', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-24', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

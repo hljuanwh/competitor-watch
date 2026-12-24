@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-23。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-24。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
@@ -11,6 +11,7 @@
    2026-12-21 新增 1 条（12-20 发布），读过原文。
    2026-12-22 新增 9 条（12-21 发布 8 条、12-22 发布 1 条），均读过原文或报道正文。
    2026-12-23 新增 5 条（均为 12-22 发布），均读过原文或报道正文。
+   2026-12-24 新增 6 条（12-23 发布 5 条、12-22 发布 1 条），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -27,7 +28,31 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-23） ---------- */
+  /* ---------- 12 月（截至 12-24） ---------- */
+  ['12-23', 'figma', 'field', 'media',
+ 'Figma CEO Dylan Field 发表假日长文，呼吁将前沿 AI 视为「超级武器」并警惕 2027 年系统性风险',
+ 'Figma CEO Dylan Field 在 X 发表千字长文称奇点已近，提醒行业以「超级武器」的审慎态度看待前沿 AI，并警告 2027 年发生金融系统、电网或互联网短时中断等社会级灾难性事件的风险很高。',
+ ['Business Insider', 'https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12']],
+  ['12-23', 'cbloq', 'field', 'media',
+ 'Creative Bloq 邀请一线创意人复盘 2026：反思趋同设计与 AI 炒作，也盘点带来希望的创作瞬间',
+ 'Creative Bloq 年终专题采访多位资深创意与设计从业者，回顾 2026 年设计界在 AI 热潮下面临的同质化与泡沫问题，同时梳理那些仍具人性温度与原创表达的亮点作品。',
+ ['Creative Bloq', 'https://www.creativebloq.com/features/what-2026-got-wrong-and-what-it-got-right-according-to-creatives']],
+  ['12-23', 'cbloq', 'visual', 'media',
+ 'Creative Bloq 前瞻 2027 创意科技趋势：不止于纯软件 AI，具身形态与跨媒介交互受关注',
+ 'Creative Bloq 汇总行业专家对 2027 年创意技术走向的判断，指出新一年的变化将不再局限于生成式 AI 软件本身，AI 获得实体载体及软硬件融合的创意体验正成为新焦点。',
+ ['Creative Bloq', 'https://www.creativebloq.com/news/thankfully-2027s-creative-tech-trends-wont-just-be-about-ai']],
+  ['12-23', 'woshipm', 'study', 'media',
+ '人人都是产品经理复盘 2026 年悄然退场的 10 款热门 AI 产品：从 Sora 到扣子，拆解四大出局原因',
+ '文章梳理 Sora、扣子、字节 AIME、妙时、MiniMax 万物追踪等 2026 年关停或停更的代表性 AI 应用，归纳出算不清商业账、被并入主产品、触碰合规红线与市场过小四类共性原因。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6515254.html']],
+  ['12-23', 'woshipm', 'study', 'media',
+ '人人都是产品经理分析 Meta 上线 Muse Network：收购 Moltbook 九个月后，借既有社交关系链做智能体互联',
+ '文章拆解 Meta 为个人 AI 助理 Muse 推出的 Muse Network 功能，指出其要求双方先为 Facebook 好友或 Instagram 互关才能让 AI 互加好友、共享日程，体现大厂依托既有关系链布局智能体社交的产品思路。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6515244.html']],
+  ['12-22', 'woshipm', 'ix', 'media',
+ '人人都是产品经理译介《用 AI 做设计，思考与设计彼此驱动》：以 9 段对话复盘 Gatherings 应用从构想到上线',
+ '作者以一周内用 AI 做出活动组织应用 Gatherings（9 段对话、230 条提示词，并经 6 场聚会实测）为例，拆解设计师如何通过高频对话让产品构思与界面迭代实时咬合、快速转向。',
+ ['人人都是产品经理', 'https://www.woshipm.com/pd/6514428.html']],
   ["12-22", "smashing", "ix", "media", "Smashing Magazine 长文拆解「用户能掌控的 AI 推荐设计」：提出五问诊断框架", "UX 研究员 Victor Yocco 于 2026-12-22 在 Smashing Magazine 发表深度文章，提出 AI 推荐界面的「五问诊断法」——围绕证据（evidence）、假设（assumptions）、影响（impacts）、控制权（controls）与理由（rationales）设计决策支持，并分析数据新鲜度与操作风险如何决定界面应提供的解释深度，让用户真正对下一步决策负责。", ["Smashing Magazine", "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"]],
   ["12-22", "lovable", "tool", "off", "Lovable 应用 AI 功能新增支持 Claude Fable 5.2，并重构工作区设置页结构", "Lovable 更新日志显示（2026-12-22），新版 TanStack Start 应用的 AI 功能现已可选用 Anthropic 的 Claude Fable 5.2（anthropic/claude-fable-5-2），面向高推理与长程多步任务，成本低于 Fable 5.1 并支持付费快速模式；同时重构了工作区设置页，精简命名并将关联设置合并（如 Privacy & security 改为 Access、App permissions 改为 Apps）。", ["Lovable 更新日志", "https://docs.lovable.dev/changelog"]],
   ["12-22", "uisdc", "ix", "media", "优设「细节猎人」拆解 UI Library 语言切换微交互：把系统设置做成两秒钟的城市风光彩蛋", "优设细节猎人 2026-12-22 发布案例分析：针对语言切换这一低频但涉及语境转换的系统设置，UI Library 摒弃常规地球图标或小旗子，在展开语言选项时让文字逐字翻页更新，并沿分割线长出对应城市风光插画。既不撑大菜单、不拖慢主流程，又把枯燥设置转化为高情绪价值的产品彩蛋。", ["优设网 · 细节猎人", "https://www.uisdc.com/hunter/0221692847.html"]],
@@ -227,5 +252,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-23', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-24', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

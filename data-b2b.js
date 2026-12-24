@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-23。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-24。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
@@ -14,6 +14,7 @@
    2026-12-21 没有检索到可核验的新条目。
    2026-12-22 新增 4 条（均为 12-21 发布），均读过官方原文。
    2026-12-23 新增 4 条（均为 12-22 发布），均读过官方原文或报道正文。
+   2026-12-24 新增 3 条（12-23 发布 1 条、12-22 发布 2 条），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -31,7 +32,19 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-23） ---------- */
+  /* ---------- 12 月（截至 12-24） ---------- */
+  ['12-23', 'm365', 'connect', 'media',
+ 'Microsoft Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，覆盖 Copilot Cowork、Copilot Studio 与 Office 应用',
+ '微软宣布在 Copilot Cowork、Copilot Studio、Copilot Chat 及 Word、Excel、PowerPoint 中开放 Anthropic 的 Claude Opus 5.6 与 Sonnet 5.6；IT 管理员可在后台控制是否在模型列表中展示，数据按微软 DPA 协议处理且 Anthropic 不留存。',
+ ['Neowin', 'https://www.neowin.net/news/claude-opus-56-and-sonnet-56-are-now-available-in-microsoft-copilot/']],
+  ['12-22', 'chatgpt', 'know', 'media',
+ 'ChatGPT Dots 在 macOS 桌面端上线实时会议纪要与会中私密问答，面向 Business 与 Enterprise 开放',
+ 'OpenAI 于 12 月 22 日开始通过 ChatGPT macOS 桌面端为 Business 与 Enterprise 用户推送 Dots 会议能力，直接采集 Mac 系统音频完成实时转写、生成纪要与待办，并支持会中私密提问，不以机器人身份出现在参会人列表中。',
+ ['Crypto Briefing', 'https://cryptobriefing.com/openai-dots-meeting-notes-mac/']],
+  ['12-22', 'm365', 'entry', 'media',
+ '微软 Office 产品组高管回应 AI 办公竞争：不淘汰传统套件，双轨推进 Office 内嵌 AI 与 Copilot 平台整合',
+ '微软 Office 产品组执行副总裁 Sumit Chauhan 在回应 Claude Sheets、ChatGPT Pages 等挑战时表示，传统 Office 应用不会被取代，微软将坚持让用户不必在传统应用与 AI 智能体之间二选一的双轨路线。',
+ ['GeekWire', 'https://www.geekwire.com/2026/in-an-ai-centric-work-world-whats-next-for-microsoft-office/']],
   ["12-22", "claude", "agent", "off", "Claude Projects 支持跨项目互发消息（Beta）：需经用户单次或长期授权", "Claude 更新日志显示（2026-12-22），用户在运行多个 Projects 时，现可允许一个项目向另一个项目发送消息。首次跨项目通信时会弹出授权确认，支持「仅允许本次」和「始终允许」，也可在项目设置中关闭。该功能目前面向 Pro、Max 和 Ultra 套餐的 Claude 应用开启测试。", ["Claude 更新日志", "https://claude.com/changelog/projects-can-message-each-other"]],
   ["12-22", "chatgpt", "connect", "off", "ChatGPT 金融服务版升级至 GPT-6.3 Astra，新增公司筛选器、LSEG/Grata 数据并打通 Office 插件记忆", "OpenAI 于 2026-12-22 更新 ChatGPT for Financial Services，接入 GPT-6.3 Astra 强化金融推理与检索能力，上线公司筛选器（Company Screeners）、财报电话会原文跳转录音功能，并新增 LSEG 一致预期与 Grata Intelligence 私营企业数据；同时 Excel、Word、PowerPoint 插件支持与 ChatGPT 共享对话历史、技能、插件与账号记忆。", ["OpenAI", "https://openai.com/index/chatgpt-financial-services-updates"]],
   ["12-22", "feishu", "price", "media", "豆包工作宣布接入 Kimi K3.2 Flash，统一扣减豆包订阅额度并享限时 0.08x 优惠倍率", "澎湃新闻 2026-12-22 报道，豆包工作宣布接入月之暗面同日发布的 Kimi K3.2 Flash 模型，支持 100 万 tokens 上下文及图片、视频原生输入，可用于文档处理、信息提取、实时助手与浏览器自动化。用户在豆包工作中调用时统一从豆包订阅扣减额度，限时优惠期间消耗倍率为 0.08x。", ["澎湃新闻", "https://www.thepaper.cn/newsDetail_forward_34762213"]],
@@ -227,5 +240,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-23', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-24', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
