@@ -12,6 +12,7 @@
    2026-12-22 新增 9 条（12-21 发布 8 条、12-22 发布 1 条），均读过原文或报道正文。
    2026-12-23 新增 5 条（均为 12-22 发布），均读过原文或报道正文。
    2026-12-24 新增 6 条（12-23 发布 5 条、12-22 发布 1 条），均读过原文或报道正文。
+   2026-12-24 再新增 7 条（12-24 发布 6 条、12-23 发布 1 条），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -29,6 +30,34 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 const U = [
 
   /* ---------- 12 月（截至 12-24） ---------- */
+  ['12-24', 'uisdc', 'ix', 'media',
+ '优设「细节猎人」：让 ChatGPT 根据过去一年的聊天记录写一封信，把 AI 长期记忆反过来呈现给用户做年度心理复盘',
+ '优设细节猎人页面元数据显示发布时间 2026-12-24 22:33:29。作者让 ChatGPT 根据过去一年的聊天记录给自己写一封信，认为传统 App 的年度报告记录做过什么，而 AI 还记录了人们为什么纠结、如何思考、怎样做决定。作者从产品设计角度提出，AI 的长期记忆通常用来优化下一次交互，如果反过来呈现给用户，或许能帮助发现隐藏在日常对话中的思维习惯和行为模式。',
+ ['优设网 · 细节猎人', 'https://www.uisdc.com/hunter/0221693059.html']],
+  ['12-24', 'woshipm', 'ix', 'media',
+ '人人都是产品经理谈 AI 语音交互：从 Skydive 到千问输入法、腾讯 Chatterfly，输入法成为大厂争夺的跨 App 入口',
+ '人人都是产品经理文章元数据显示发布时间 2026-12-24T19:12:06。文章从 CNBC 关于键盘鼠标受到 AI 语音交互挑战的报道说起，回顾 12 月 14 日 ChatGPT 推出的 Skydive、Claude 语音制作 PPT 和修改 Excel、Meta 的 Muse Realtime Voice，以及豆包输入法、千问输入法、腾讯 AI 语音助手 Chatterfly。作者认为输入法能跨越其他 App，并可能在 Agent 成熟后参与用户任务分发。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6516651.html']],
+  ['12-24', 'woshipm', 'visual', 'media',
+ '人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向：定调、时空、人物、掌镜人、产品细节、背景、拍摄和现场声音',
+ '人人都是产品经理文章元数据显示发布时间 2026-12-24T17:12:35。作者认为描述过于笼统时，模型会按「出厂默认」补全画面，导致 AI 味重；文章把视频拆成定调、时空地点、人物锚定、掌镜人、产品细节锚定、背景、拍摄、现场声音 8 个方向，逐项给出对照，并附一份可直接复制的「去 AI 味提示词生成器」和用 Flow 生成的示例提示词。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6516510.html']],
+  ['12-24', 'cbloq', 'visual', 'media',
+ 'Creative Bloq 盘点 2026 年最糟的 AI slop 营销：从 Colgate 到 Samsung，列出 11 个引发质疑的品牌案例',
+ 'Creative Bloq 页面发布时间为 2026-12-24T14:00:00Z。文章回顾 2026 年 AI slop 走向主流，牛津大学出版社把 slopaganda 选为年度词汇；作者指出不只是小商家，预算充足的大品牌也使用了 AI 图像并遭遇反弹，列出 11 个案例。文章说明 AI 检测并非万无一失，所列案例是因画面存在生成式 AI 的典型特征、缺乏连贯性且相关公司未否认而被怀疑使用了 AI 图像。',
+ ['Creative Bloq', 'https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung']],
+  ['12-24', 'uisdc', 'visual', 'media',
+ '优设「细节猎人」：Fotor 先用视频模型生成画面，再用代码生成 MG 动画叠加，兼顾画面表现力和文字图形的精准',
+ '优设细节猎人页面元数据显示发布时间 2026-12-24 09:25:51。作者观察到，用 AI 视频模型做广告画面惊艳但文字和图形动效容易出错，用 AI 写代码做动画则文字图形精准但画面表现力不足。Fotor 的做法是先用视频模型生成干净画面，再上传后用提示词让 AI 以代码生成一层 MG 动画叠加到原视频上。作者由此提出，如何分配 AI 的创作自由度可能是未来产品设计的一门学问。',
+ ['优设网 · 细节猎人', 'https://www.uisdc.com/hunter/0221693055.html']],
+  ['12-24', 'uisdc', 'tool', 'media',
+ '优设介绍配色 Skill color-expert：把色彩空间、配色算法和无障碍资料整理成 AI 可查询的知识库',
+ '优设网文章元数据显示发布时间 2026-12-24 00:21:28。文章介绍开发者 meodai 整理的 color-expert，涵盖色彩空间、配色算法、无障碍设计、印刷色彩等，可安装到 Codex、Claude Code、Cursor 等 AI 编程助手。文章举例说明它建议用 OKLCH 构建色阶，把颜色按基础色值、语义变量、组件变量三层管理，并用 WCAG、APCA 检查文字与背景的对比度。',
+ ['优设网', 'https://www.uisdc.com/color-expert-skill']],
+  ['12-23', 'uisdc', 'ix', 'media',
+ '优设「细节猎人」：补充资料后 ChatGPT 用新的分析结果替换之前的长篇回答，AI 也应帮用户管理信息的有效性',
+ '优设细节猎人页面元数据显示发布时间 2026-12-23 22:12:37。作者提到，每次补充资料 AI 都会重新生成一大篇回答，旧回答里的结论可能已经失效。作者发现补发正确资料后，ChatGPT 直接用新的分析结果替换了之前的长篇回答；并认为 AI 时代信息生成成本降低，筛选和消化信息的成本仍由用户承担，AI 既然能生成信息，也应帮用户管理信息的有效性。',
+ ['优设网 · 细节猎人', 'https://www.uisdc.com/hunter/0221692952.html']],
   ['12-23', 'figma', 'field', 'media',
  'Figma CEO Dylan Field 发表假日长文，呼吁将前沿 AI 视为「超级武器」并警惕 2027 年系统性风险',
  'Figma CEO Dylan Field 在 X 发表千字长文称奇点已近，提醒行业以「超级武器」的审慎态度看待前沿 AI，并警告 2027 年发生金融系统、电网或互联网短时中断等社会级灾难性事件的风险很高。',
@@ -184,18 +213,18 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '设计和代码靠近，<mark>人仍要能停下来改</mark>',
-    lead: '截至 12 月 24 日：Figma Agent 进入 Slack，可在讨论里改设计；Framer 插件进入 ChatGPT 和 Codex。Lovable 可做原生手机应用，发布前可要求安全检查。优设记录用 GPT-6.3 Astra 做 3D 场景，人人都是产品经理复盘年内退场的 AI 产品。',
+    lead: '截至 12 月 24 日：Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 和 Codex。优设介绍配色 Skill color-expert。人人都是产品经理拆解 AI 视频去「AI 味」做法。Creative Bloq 盘点 2026 最糟 AI slop 营销。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
       ['3D 场景先做成能点的一版', '优设实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏，也记录了配合 Blender 复原圆明园的流程。前期方案可以先用简模和模拟数据出一版能点的演示，再决定哪些交互要在开发还原前补上。', ['https://www.uisdc.com/smart-campus-dashboard', 'https://www.uisdc.com/astra-yuanmingyuan-workflow']],
     ],
     sum: {
-      ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。',
+      ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答；人人都是产品经理认为输入法成为跨 App 入口。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。',
       system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
-      visual: 'Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。优设拆解 Gemini 首页的 Nano Banana 3 沉浸式画廊；人人都是产品经理记录用 Seedance 2.5 Flash 做动态海报。',
+      visual: '人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。Creative Bloq 盘点 2026 年最糟的 AI slop 营销。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。',
       study: 'Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。人人都是产品经理复盘 2026 年退场的 10 款 AI 产品。Smashing 指出 vibe coding 会积累无障碍欠账。',
-      tool: 'Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
+      tool: '优设介绍配色 Skill color-expert，把色彩空间、配色算法和无障碍资料整理成 AI 可查询的知识库。Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
       field: 'Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。Adobe 加入关闭生成式 AI 的设置。',
     },
   },
@@ -244,7 +273,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 24 日已收录 118 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对同质化和退场产品的复盘。',
+  lead: '截至 12 月 24 日已收录 125 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对同质化、退场产品和 AI slop 营销的复盘。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
     ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],

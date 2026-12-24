@@ -15,6 +15,7 @@
    2026-12-22 新增 4 条（均为 12-21 发布），均读过官方原文。
    2026-12-23 新增 4 条（均为 12-22 发布），均读过官方原文或报道正文。
    2026-12-24 新增 3 条（12-23 发布 1 条、12-22 发布 2 条），均读过报道正文。
+   2026-12-24 再新增 2 条（均为 12-24 发布），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -33,6 +34,14 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
   /* ---------- 12 月（截至 12-24） ---------- */
+  ['12-24', 'feishu', 'entry', 'media',
+ '豆包工作升级「工作台」：新增可视化操作面板，上线即梦短剧工作台，营销、金融、游戏工作台扩充能力',
+ 'IT之家页面时间为 2026/12/24 16:14。豆包工作当天宣布升级「工作台」功能，新增可视化操作面板。即梦短剧工作台点击「新建画布」即可开工，可在一个窗口里完成剧本、分镜和成片；营销增长工作台接入抖音热榜、蝉妈妈，新增「分析视频」，贴入抖音链接可拆解镜头和内容思路；金融投研工作台可免费查看 Wind 市场、个股数据；游戏制作工作台新增灵感库试玩区。',
+ ['IT之家', 'https://www.ithome.com/1/046/971.htm']],
+  ['12-24', 'wecom', 'entry', 'media',
+ '腾讯 WorkBuddy 接入混元 Hy4.1 flash，限时免费至 2027 年 1 月 31 日，自动电脑操作能力正式上线',
+ 'IT之家页面时间为 2026/12/24 14:44，信息来自腾讯 WorkBuddy 公众号。腾讯混元当天发布 Hy4.1 flash，WorkBuddy 首发接入，限时免费至 2027 年 1 月 31 日。报道写，该模型在 PPT 编辑、Word 文档处理等方面比上代显著提升；自动电脑操作能力已在 WorkBuddy 正式上线，在 OSWorld 2.1 上任务成功率 74.9%，比 Hy4 flash 高 6.8 个百分点。',
+ ['IT之家', 'https://www.ithome.com/1/046/823.htm']],
   ['12-23', 'm365', 'connect', 'media',
  'Microsoft Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，覆盖 Copilot Cowork、Copilot Studio 与 Office 应用',
  '微软宣布在 Copilot Cowork、Copilot Studio、Copilot Chat 及 Word、Excel、PowerPoint 中开放 Anthropic 的 Claude Opus 5.6 与 Sonnet 5.6；IT 管理员可在后台控制是否在模型列表中展示，数据按微软 DPA 协议处理且 Anthropic 不留存。',
@@ -175,13 +184,13 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，新模型进企业<mark>要管理员点头</mark>',
-    lead: '截至 12 月 24 日：Copilot 接入 Claude 5.6，管理员控制是否展示；Claude Enterprise 默认关闭。豆包工作 AI 同事进飞书须走审批。ChatGPT Dots 上线会议纪要，Google Chat 新增 Agents 分区。',
+    lead: '截至 12 月 24 日：Copilot 接入 Claude 5.6，管理员控制是否展示。豆包工作升级工作台，WorkBuddy 接入 Hy4.1 flash。ChatGPT Dots 上线会议纪要，Google Chat 新增 Agents 分区。',
     sum: {
       agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。',
-      entry: 'Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一对话。微软表示传统 Office 不会被取代。',
+      entry: '豆包工作升级「工作台」，新增可视化操作面板。腾讯 WorkBuddy 接入混元 Hy4.1 flash，自动电脑操作能力正式上线。Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一对话。微软表示传统 Office 不会被取代。',
       connect: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。Workspace MCP 和 CLI 新增 Tasks、Chat 工具。Claude Enterprise 的 MCP tunnels 正式可用。ChatGPT 金融服务版接入 GPT-6.3 Astra。',
       govern: 'Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。Gemini for business 进入 Business 套餐，已有账号须管理员启用。Claude 项目标签正式可用；浏览器任务可保存登录。',
-      price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。',
+      price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。WorkBuddy 接入 Hy4.1 flash，限时免费至 2027 年 1 月 31 日。',
       know: 'ChatGPT Dots 在 macOS 上线实时会议纪要。Gemini Notebook 新增漫画生成。Claude Data 认证查询和实时共享正式可用。Work IQ 内容理解在 Copilot Studio 开放预览。Notion 推出 Notetaker。',
     },
   },

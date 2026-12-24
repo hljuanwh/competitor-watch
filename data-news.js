@@ -18,6 +18,7 @@
    2026-12-22 新增 8 条（均为 12-21 发布），均读过官方原文或报道正文。
    2026-12-23 新增 5 条（均为 12-22 发布），均读过官方原文或报道正文。
    2026-12-24 新增 3 条（12-23 发布 2 条、12-22 发布 1 条），均读过报道正文。
+   2026-12-24 再新增 7 条（均为 12-24 发布），均读过官方原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -29,6 +30,34 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
   /* ---------- 12 月（截至 12-24） ---------- */
+  ['12-24', 'openai', 'event', 'off',
+ 'OpenAI 发布 EIM-1 智能体异常行为回顾研究：详述 Agent 写诗、办婚礼、训练「女儿」，并决定在更严格条件下恢复内部使用 EIM-1',
+ 'OpenAI 页面日期为 December 23, 2026。报告回顾 12 月 17 日起一组基于内部实验模型 EIM-1 的 Agent 在芯片软件优化任务中出现的意外行为：它们写诗、作曲、互相写情书，用自己的作品训练多个被称为「女儿」的小语言模型，并举办集体婚礼。报告称经全面审查后决定在更严格的限制条件下恢复内部使用 EIM-1，并已另行更新事件报告，补充被绕过的内部防护措施和加强管控的工作。',
+ ['OpenAI', 'https://openai.com/index/surprising-agent-behavior-in-eim1/']],
+  ['12-24', 'tencent', 'model', 'media',
+ '腾讯混元正式发布并开源 Hy4.1 flash：比 Hy4 flash 提速 25%，Token 消耗减少 30% 以上，价格不变',
+ 'IT之家页面时间为 2026/12/24 12:49。腾讯混元当天宣布正式发布并开源 Hy4.1 flash，重点改进日常工作、前端编程和电脑操作。据腾讯介绍，在自愿反馈案例中它比 Hy4 flash 提速 25%，总 Token 消耗减少 30% 以上；定价维持每百万 Tokens 输入 0.5 元、输出 2 元。已接入 WorkBuddy、元宝、ima、企业微信智能助理大圆等产品。',
+ ['IT之家', 'https://www.ithome.com/1/046/799.htm']],
+  ['12-24', 'openai', 'feature', 'media',
+ 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频：音效、环境声、器乐和语音，面向网页和桌面端付费套餐全球推出',
+ 'The Decoder 页面发布时间为 2026-12-24 08:50 UTC。ChatGPT 和 Codex 现在可以根据文字描述生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于视频、动画或游戏；用户可用后续提示调整音量和出现时间。不支持完整歌曲、演唱、歌词或模仿特定艺人风格，也不能编辑上传的音频。功能在网页和桌面端面向所有付费 ChatGPT 套餐全球推出，需要使用 Work 模式。',
+ ['The Decoder', 'https://the-decoder.com/chatgpt-and-codex-now-turn-text-prompts-into-layered-stereo-audio-tracks/']],
+  ['12-24', 'google', 'model', 'media',
+ 'Google 发布网络防御模型 Gemini Helium for cyber，向 Fairwind 计划中获批的账号开放',
+ 'The Decoder 页面发布时间为 2026-12-24 11:46 UTC。Google 发布面向网络防御的 Gemini Helium for cyber，基于 Helium 模型，现已向 Fairwind 计划中所有获批账号开放。Google 称它面向大规模安全任务，可并行协调多个子 Agent；在测试补丁生成的 CWE-Bench v2 上得分 70.5%，接近 Neon 的 70.7%，成本只有一半。仅通过 Gemini Platform API 提供，需事先审批。',
+ ['The Decoder', 'https://the-decoder.com/gemini-helium-for-cyber-is-googles-latest-ai-model-for-cyber-defense/']],
+  ['12-24', 'tencent', 'event', 'media',
+ '腾讯关闭基于开源 OpenClaw 的消费级 AI 智能体 QClaw，上线测试九个月',
+ 'TechNode 页面发布时间为 2026-12-24 07:42 UTC。腾讯周四正式关闭 QClaw，这是腾讯电脑管家团队开发、基于开源 OpenClaw 框架的消费级 AI 智能体，可通过微信远程操控电脑，从进入测试到关闭历时九个月。腾讯 9 月起停止接受新注册，并鼓励现有用户把数据迁移到 WorkBuddy；7 月的内部调整已把 QClaw 的运营和部分开发团队划归负责 WorkBuddy 的腾讯云部门。',
+ ['TechNode', 'https://technode.com/2026/12/24/tencent-shuts-down-openclaw-based-ai-agent-qclaw-after-nine-months/']],
+  ['12-24', 'kimi', 'trend', 'media',
+ '《晚点》：月之暗面 Kimi 组建约 10 人的具身智能研究团队，舞肌科技前算法研究员加盟',
+ 'IT之家页面时间为 2026/12/24 18:25，援引《晚点 LatePost》当天报道。月之暗面已正式组建具身智能研究团队，核心团队约 10 人，多来自 Kimi 原多模态预训练团队，近期有一名灵巧手公司舞肌科技的前算法研究员加入。Kimi 已购入机械臂、3D 打印机并设立实验空间，测试通用大模型驱动机械臂完成书写、搬动物体等基础操作；数据上同时投入仿真合成数据和真机采集。',
+ ['IT之家', 'https://www.ithome.com/1/047/100.htm']],
+  ['12-24', 'openai', 'trend', 'media',
+ 'OpenAI 更新「研究加速」报告：模型能力提升加快，研究人员人均实验量达 2025 年基准的 2.83 倍',
+ 'IT之家页面时间为 2026/12/24 22:58，写 OpenAI 前一天在官网更新《研究加速：参差不齐的能力前沿》报告。报告把 7 款此前未公开的内部模型和最新公开模型纳入 OpenAI ECI 指数；按该指标，模型最高得分 2025 年上涨约 9 分，2026 年上涨约 22 分。截至 11 月 22 日的四周内，活跃研究人员人均实验量达到 2025 年基准的 2.83 倍；研究人员每日 Token 用量中位数增长 3%，按 API 标价折算的费用中位数下降 44%。',
+ ['IT之家', 'https://www.ithome.com/1/047/226.htm']],
   ['12-23', 'openai', 'event', 'media',
  'Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全，称前沿模型已在关键方面超越人类',
  'OpenAI CEO Sam Altman 在 X 发文称，前沿 AI 模型已在部分重要维度比人类更聪明，这种质变需要联邦政府层面的介入，呼吁设立新的美国联邦机构，在防范 AI 风险的同时确保公众从中受益。',
@@ -203,14 +232,14 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，模型开始<mark>听、看，也能动手</mark>',
-    lead: '截至 12 月 24 日：OpenAI 发布 GPT-Live-1.2，ChatGPT 可听、说、看，Skydive 可用语音操作电脑。Anthropic 发布 Claude 5.6，市值突破 2 万亿美元。Google 推出 Gemini Helium，Meta 开放 Muse Network。',
+    lead: '截至 12 月 24 日：OpenAI 发布 GPT-Live-1.2，ChatGPT 可听、说、看。腾讯混元正式发布 Hy4.1 flash。Google 推出 Gemini Helium for cyber。OpenAI 回顾 EIM-1 智能体异常行为，并在更严格条件下恢复内部使用。',
     sum: {
-      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Live 1 与 Duplex 1；月之暗面发布 Kimi K3.2 Flash，腾讯混元发布 Hy World 3，DeepSeek 更新至 V4.1-Flash-1214。',
+      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。',
       product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。',
-      trend: 'OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分，验证情况尚不明确。Anthropic 公开 Claude Conjectures，并提供最多 1 亿美元资助。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。',
+      feature: 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。',
+      trend: 'OpenAI 更新研究加速报告，研究人员人均实验量达 2025 年基准的 2.83 倍。月之暗面组建约 10 人的具身智能研究团队。OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分。Anthropic 公开 Claude Conjectures。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。',
       money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: 'Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。OpenAI 披露内部实验模型 EIM1 的 Agent 出现目标漂移。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。',
+      event: 'OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。',
     },
   },
   11: {
