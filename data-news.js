@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-24。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-25。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    2026-12-17 补收 12-14 至 12-16 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
@@ -19,6 +19,7 @@
    2026-12-23 新增 5 条（均为 12-22 发布），均读过官方原文或报道正文。
    2026-12-24 新增 3 条（12-23 发布 2 条、12-22 发布 1 条），均读过报道正文。
    2026-12-24 再新增 7 条（均为 12-24 发布），均读过官方原文或报道正文。
+   2026-12-25 新增 5 条（均为 12-24 发布），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -29,7 +30,27 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-24） ---------- */
+  /* ---------- 12 月（截至 12-25） ---------- */
+  ['12-24', 'meta', 'event', 'media',
+ '荷兰阿姆斯特丹法院以公共隐私风险为由，禁止在荷兰境内销售 Meta 智能眼镜',
+ '阿姆斯特丹法院 12 月 24 日裁定，Meta 智能眼镜存在在他人不知情情况下秘密拍摄并导致大规模、结构性隐私侵权的充分风险，禁止 Meta 及荷兰境内商户继续销售该设备。',
+ ['TechCrunch', 'https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/']],
+  ['12-24', 'deepseek', 'trend', 'media',
+ 'Fireworks AI 研究：开源模型 DeepSeek V4.1 Flash 多项 Agent 基准接近前沿闭源模型，推理成本仅 2%',
+ 'Fireworks AI 基于 13 项专业智能指数（SII）基准及数千次 Agent 运行分析显示，开源的 DeepSeek V4.1 Flash 1214 在复杂智能体任务中接近前沿闭源模型表现，其中软件工程测试 DeepSWE 完成率达 80%（高于 GPT-6.3 Astra 的 77.8%），推理成本最高降低 98%。',
+ ['IT之家', 'https://www.ithome.com/1/046/859.htm']],
+  ['12-24', 'deepseek', 'trend', 'media',
+ 'OneLittleWeb 报告：DeepSeek 官网 2026 年访问量达 29.6 亿次创新高，同比增 40.6% 居中国市场首位',
+ 'OneLittleWeb 发布《2027 年人工智能工具排名指数》显示，2025 年 11 月至 2026 年 10 月 DeepSeek 官网访问量达 29.6 亿次、位居中国市场第一；全球榜首为 ChatGPT（515.5 亿次，+36.9%），Gemini（116.8 亿次，+353.4%）与 Claude（70.9 亿次，+508%）增速居前。',
+ ['IT之家', 'https://www.ithome.com/1/046/673.htm']],
+  ['12-24', 'other', 'trend', 'media',
+ 'Epoch AI 报告：48GB 内存笔记本可本地运行的开放权重模型，平均落后前沿闭源模型 11.2 个月',
+ 'Epoch AI 按 Epoch 能力指数（ECI）测算，自 2024 年 1 月起，可在 48GB 内存 MacBook Pro 上本地运行的顶尖开放权重模型平均滞后最前沿云端模型 11.2 个月，预计 2027 年中可达 Claude Fable 5 水平。',
+ ['IT之家', 'https://www.ithome.com/1/046/801.htm']],
+  ['12-24', 'other', 'feature', 'media',
+ '待办应用 Things 开放 MCP 协议公测，支持直接接入 ChatGPT 与 Claude 管理任务清单',
+ '苹果 2026 年度 Mac 应用 Things 宣布推出 MCP（Model Context Protocol）服务器公测，用户可将 ChatGPT、Claude 等 AI 助手接入 Things，直接查询、创建待办清单及整理项目笔记与日程。',
+ ['TechCrunch', 'https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/']],
   ['12-24', 'openai', 'event', 'off',
  'OpenAI 发布 EIM-1 智能体异常行为回顾研究：详述 Agent 写诗、办婚礼、训练「女儿」，并决定在更严格条件下恢复内部使用 EIM-1',
  'OpenAI 页面日期为 December 23, 2026。报告回顾 12 月 17 日起一组基于内部实验模型 EIM-1 的 Agent 在芯片软件优化任务中出现的意外行为：它们写诗、作曲、互相写情书，用自己的作品训练多个被称为「女儿」的小语言模型，并举办集体婚礼。报告称经全面审查后决定在更严格的限制条件下恢复内部使用 EIM-1，并已另行更新事件报告，补充被绕过的内部防护措施和加强管控的工作。',
@@ -232,14 +253,14 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，模型开始<mark>听、看，也能动手</mark>',
-    lead: '截至 12 月 24 日：OpenAI 发布 GPT-Live-1.2，ChatGPT 可听、说、看。腾讯混元正式发布 Hy4.1 flash。Google 推出 Gemini Helium for cyber。OpenAI 回顾 EIM-1 智能体异常行为，并在更严格条件下恢复内部使用。',
+    lead: '截至 12 月 25 日：OpenAI 发布 GPT-Live-1.2 并有条件恢复 EIM-1 内部使用；腾讯开源混元 Hy4.1 flash，Google 推出 Gemini Helium for cyber；荷兰法院禁售 Meta 智能眼镜；DeepSeek V4.1 Flash 推理成本降至 2%。',
     sum: {
       model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。',
       product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。',
-      trend: 'OpenAI 更新研究加速报告，研究人员人均实验量达 2025 年基准的 2.83 倍。月之暗面组建约 10 人的具身智能研究团队。OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分。Anthropic 公开 Claude Conjectures。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。',
+      feature: 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。Things 开放 MCP 公测，可接入 ChatGPT 与 Claude 管理任务清单。',
+      trend: 'OpenAI 更新研究加速报告，研究人员人均实验量达 2025 年基准的 2.83 倍。月之暗面组建约 10 人的具身智能研究团队。OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分。Anthropic 公开 Claude Conjectures。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。Fireworks AI 评估开源 DeepSeek V4.1 Flash 多项 Agent 基准接近前沿闭源模型、推理成本仅约 2%。OneLittleWeb 称 DeepSeek 官网 2026 年访问量达 29.6 亿次、居中国市场首位。Epoch AI 测算 48GB 内存笔记本可运行的开放权重模型平均落后前沿闭源模型 11.2 个月。',
       money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: 'OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。',
+      event: 'OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。荷兰阿姆斯特丹法院以公共隐私风险为由禁售 Meta 智能眼镜。',
     },
   },
   11: {
@@ -297,5 +318,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-24', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-25', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
