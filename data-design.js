@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-25。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-26。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
@@ -14,6 +14,7 @@
    2026-12-24 新增 6 条（12-23 发布 5 条、12-22 发布 1 条），均读过原文或报道正文。
    2026-12-24 再新增 7 条（12-24 发布 6 条、12-23 发布 1 条），均读过原文或报道正文。
    2026-12-25 新增 1 条（12-25 发布），读过原文。
+   2026-12-26 新增 3 条（12-26 发布 1 条、12-25 发布 2 条），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -30,7 +31,19 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-25） ---------- */
+  /* ---------- 12 月（截至 12-26） ---------- */
+  ['12-26', 'uisdc', 'ix', 'media',
+ '优设「细节猎人」拆解阿里云 AI 双 11 活动页导航：反向放大选中控件，让切换角色本身承载产品价值',
+ '优设「细节猎人」分析阿里云 AI 双 11 活动页的角色切换导航：不按常规思路把控件做小，而是在切换角色时将选中项自动居中放大，配合人物形象与一句话价值提炼联动下方案例和数据；同时指出上下内容联动仍不够直观，启发设计师思考如何让导航占用的空间本身承载内容价值。',
+ ['优设网 · 细节猎人', 'https://www.uisdc.com/hunter/0221693189.html']],
+  ['12-25', 'woshipm', 'study', 'media',
+ '人人都是产品经理分析「你的产品正在变成 Claude 的一个功能」：从 Figma、Salesforce 承压到 PostHog 6300 万次 MCP 调用的破局',
+ '人人都是产品经理长文复盘 2026 年 OpenAI Frontier、Claude Code 漏洞扫描与 Claude Design 对 Salesforce、安全厂商及 Figma 股价的冲击，并结合 PostHog 通过 6300 万次 MCP 调用维持产品独立性的案例，探讨垂直软件在大模型向下吞噬功能时如何守住工作流与数据护城河。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6516501.html']],
+  ['12-25', 'nng', 'field', 'media',
+ 'NN/g 公布 2026 年最受欢迎 10 支 UX 视频：榜首聚焦 AI 时代的「结果导向设计」，从单一界面转向自适应框架',
+ 'NN/g 盘点 2026 年发布时最受读者欢迎的 10 支 3–7 分钟 UX 短视频，排名第一的是《Outcome-Oriented Design: The Era of AI Design》，指出 AI 时代 UX 设计师正从设计单一静态界面，转向定义能响应个体用户目标的自适应框架。',
+ ['NN/g', 'https://www.nngroup.com/articles/top-videos-2026/']],
   ['12-25', 'uisdc', 'ix', 'media',
  '优设「细节猎人」：象物赋形 AI 用特征拆解与连线组合重构灵感收藏，将参考最小单位从整图细化为可调用的设计组件',
  '优设「细节猎人」拆解工业设计工具「象物赋形」的 AI 灵感采集交互：不再只是整张收藏参考图，而是由 AI 自动拆解参考图中的风格、配色与材质等设计特征，并通过连线自由组合，让收藏夹里的特征像设计组件一样直接参与下一次创作。',
@@ -218,19 +231,19 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '设计和代码靠近，<mark>人仍要能停下来改</mark>',
-    lead: '截至 12 月 25 日：Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 和 Codex。优设拆解象物赋形 AI 组件化灵感收藏与配色 Skill color-expert。人人都是产品经理与 Creative Bloq 复盘 AI 视频去味及年度 AI slop 营销。',
+    lead: '截至 12 月 26 日：Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 与 Codex。NN/g 年度最热 UX 视频聚焦 AI 时代「结果导向设计」；优设拆解阿里云角色导航与象物赋形组件化收藏；人人都是产品经理探讨垂直软件应对 Claude 吞噬功能的破局。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
       ['3D 场景先做成能点的一版', '优设实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏，也记录了配合 Blender 复原圆明园的流程。前期方案可以先用简模和模拟数据出一版能点的演示，再决定哪些交互要在开发还原前补上。', ['https://www.uisdc.com/smart-campus-dashboard', 'https://www.uisdc.com/astra-yuanmingyuan-workflow']],
     ],
     sum: {
-      ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答；人人都是产品经理认为输入法成为跨 App 入口。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。优设拆解象物赋形 AI 将参考图拆成风格、配色、材质组件并连线组合。',
+      ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答；人人都是产品经理认为输入法成为跨 App 入口。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。优设拆解象物赋形 AI 将参考图拆成风格、配色、材质组件并连线组合。优设拆解阿里云 AI 活动页通过反向放大选中导航承载角色价值。',
       system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
       visual: '人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。Creative Bloq 盘点 2026 年最糟的 AI slop 营销。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。',
-      study: 'Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。人人都是产品经理复盘 2026 年退场的 10 款 AI 产品。Smashing 指出 vibe coding 会积累无障碍欠账。',
+      study: 'Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。人人都是产品经理复盘 2026 年退场的 10 款 AI 产品。Smashing 指出 vibe coding 会积累无障碍欠账。人人都是产品经理借 PostHog 6300 万次 MCP 调用案例，探讨软件产品如何应对 Claude 吞噬功能。',
       tool: '优设介绍配色 Skill color-expert，把色彩空间、配色算法和无障碍资料整理成 AI 可查询的知识库。Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
-      field: 'Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。Adobe 加入关闭生成式 AI 的设置。',
+      field: 'Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。Adobe 加入关闭生成式 AI 的设置。NN/g 年度最受欢迎 UX 视频榜首聚焦 AI 时代从单一界面转向自适应框架的「结果导向设计」。',
     },
   },
   11: {
@@ -278,7 +291,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 25 日已收录 126 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对同质化、退场产品和 AI slop 营销的复盘。',
+  lead: '截至 12 月 26 日已收录 129 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对同质化、退场产品和 AI slop 营销的复盘。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
     ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
@@ -286,5 +299,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-25', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-26', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

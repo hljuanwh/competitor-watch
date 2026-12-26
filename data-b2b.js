@@ -1,5 +1,5 @@
 /* ===== 观测空间 · B 端 AI 办公 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-24。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
+   口径：2026-07-01 起收录，截至 2026-12-25。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文。
    2026-12-17 补收 12-14 至 12-16 的 12 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-12 补收 12-11 的 3 条，均读过官方原文。
    2026-12-11 补收 12-10 的 2 条，均读过官方原文。
@@ -16,6 +16,7 @@
    2026-12-23 新增 4 条（均为 12-22 发布），均读过官方原文或报道正文。
    2026-12-24 新增 3 条（12-23 发布 1 条、12-22 发布 2 条），均读过报道正文。
    2026-12-24 再新增 2 条（均为 12-24 发布），均读过报道正文。
+   2026-12-26 新增 1 条（12-25 发布），读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -33,7 +34,11 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-24） ---------- */
+  /* ---------- 12 月（截至 12-25） ---------- */
+  ['12-25', 'wecom', 'agent', 'media',
+ 'IDC 评估中国智能办公 AI Agent：腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付能力',
+ '21财经报道 IDC《中国智能办公软件 AI Agent 能力评估，2026》：报告从文档、表格、幻灯片、跨格式协同、任务执行与企业级特性六大维度 43 项指标实测国内主流产品，腾讯 WorkBuddy、字节跳动豆包与 WPS 居前三位。调研显示超 75% 组织已将 AI Agent 推向试点之外，95% 企业至少有一个企业出资的 Agent 工作流投入生产，竞争重点正从「能不能做」转向成果可直接交付与持续维护。',
+ ['21财经', 'https://m.21jingji.com/article/20261225/herald/0678e8155facc08cb05f0ad032bb29e7.html']],
   ['12-24', 'feishu', 'entry', 'media',
  '豆包工作升级「工作台」：新增可视化操作面板，上线即梦短剧工作台，营销、金融、游戏工作台扩充能力',
  'IT之家页面时间为 2026/12/24 16:14。豆包工作当天宣布升级「工作台」功能，新增可视化操作面板。即梦短剧工作台点击「新建画布」即可开工，可在一个窗口里完成剧本、分镜和成片；营销增长工作台接入抖音热榜、蝉妈妈，新增「分析视频」，贴入抖音链接可拆解镜头和内容思路；金融投研工作台可免费查看 Wind 市场、个股数据；游戏制作工作台新增灵感库试玩区。',
@@ -184,9 +189,9 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，新模型进企业<mark>要管理员点头</mark>',
-    lead: '截至 12 月 24 日：Copilot 接入 Claude 5.6，管理员控制是否展示。豆包工作升级工作台，WorkBuddy 接入 Hy4.1 flash。ChatGPT Dots 上线会议纪要，Google Chat 新增 Agents 分区。',
+    lead: '截至 12 月 25 日：Copilot 接入 Claude 5.6，管理员控制是否展示。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三。豆包工作升级工作台，WorkBuddy 接入 Hy4.1 flash，ChatGPT Dots 上线会议纪要。',
     sum: {
-      agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。',
+      agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付。',
       entry: '豆包工作升级「工作台」，新增可视化操作面板。腾讯 WorkBuddy 接入混元 Hy4.1 flash，自动电脑操作能力正式上线。Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一对话。微软表示传统 Office 不会被取代。',
       connect: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。Workspace MCP 和 CLI 新增 Tasks、Chat 工具。Claude Enterprise 的 MCP tunnels 正式可用。ChatGPT 金融服务版接入 GPT-6.3 Astra。',
       govern: 'Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。Gemini for business 进入 Business 套餐，已有账号须管理员启用。Claude 项目标签正式可用；浏览器任务可保存登录。',
@@ -250,5 +255,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-24', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-25', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

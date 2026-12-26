@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-25。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-26。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    2026-12-17 补收 12-14 至 12-16 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
@@ -20,6 +20,7 @@
    2026-12-24 新增 3 条（12-23 发布 2 条、12-22 发布 1 条），均读过报道正文。
    2026-12-24 再新增 7 条（均为 12-24 发布），均读过官方原文或报道正文。
    2026-12-25 新增 5 条（均为 12-24 发布），均读过报道正文。
+   2026-12-26 新增 5 条（12-26 发布 1 条、12-25 发布 4 条），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -30,7 +31,27 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-25） ---------- */
+  /* ---------- 12 月（截至 12-26） ---------- */
+  ['12-26', 'openai', 'feature', 'media',
+ 'OpenAI 核心产品负责人宣布连续两次重置 ChatGPT 与 Codex 额度，最迟北京时间 12 月 27 日 8 时落地',
+ 'OpenAI 核心产品与平台负责人 Thibault Sottiaux 在 X 宣布，已于北京时间 12 月 26 日凌晨 5 时完成一次 ChatGPT 与 Codex 额度重置，并将在北京时间 12 月 27 日早上 8 时前完成第二次重置。此次重置与旗舰模型 GPT-6.3 Astra 有关，无需用户手动操作，也不改变套餐原有 5 小时与每周限额。',
+ ['IT之家', 'https://www.ithome.com/1/047/771.htm']],
+  ['12-25', 'ali', 'model', 'media',
+ '阿里发布音乐生成大模型 HappyShrimp（快乐虾米）2.0：支持人声精准模仿、双音色对唱与 10 分钟长曲生成',
+ '阿里巴巴发布旗下音乐生成大模型 HappyShrimp（快乐虾米）2.0，带来人声精准模仿、全能参考、精细化编辑与 10 分钟长曲生成四项核心升级。模型可捕捉唱法、咬字习惯乃至地域口音，支持自然语言控制双音色对唱分工，并可上传最多三段参考音频分别指定保留旋律、人声或曲风。',
+ ['IT之家', 'https://www.ithome.com/1/047/576.htm']],
+  ['12-25', 'google', 'trend', 'media',
+ 'Google DeepMind 发布 MultiVerse 智能体基准：在 Gmail、Slack 等仿真办公环境中，最强模型仍近三分之一任务失败',
+ 'Google DeepMind 推出 MultiVerse 智能体基准，在 Gmail、Slack 等多服务仿真环境中测试 12 个主流 AI 模型处理日常跨应用办公任务的可靠性（例如缺少关键日程信息时需向用户确认而非擅自沿用旧日程）。评测显示，即便表现最好的模型仍在近三分之一任务中失败。',
+ ['The Decoder', 'https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/']],
+  ['12-25', 'other', 'model', 'media',
+ '北京智源研究院发布并全面开源跨物种多模态神经数据统一编码器 BrainToken，构建脑科学「通用词表」',
+ '北京智源人工智能研究院发布并全面开源神经科学数据统一编码器 BrainToken，作为「悟界·Brainμ」脑科学基础模型的核心基石。该编码器首次将人类、猕猴与小鼠三大模式生物的 8 类神经活动与行为生理记录映射到同一套离散词表，通过自监督学习实现异构脑信号的标准化表征。',
+ ['投资界', 'https://news.pedaily.cn/202612/573686.shtml']],
+  ['12-25', 'other', 'trend', 'media',
+ 'TechCrunch 盘点 2026 年 AI「pace-quitting」潮：至少 16 名一线研究者与工程师因担忧前沿模型失控离职',
+ 'TechCrunch 梳理 2026 年 AI 实验室离职潮称，自 2 月以来已有至少 16 名研究者和工程师从头部 AI 机构辞职或被排挤离开，公开警示前沿 AI 演进速度超出人类可控范围，文章将这种因担忧研发节奏过快而出走的现象称为「pace-quitting」。',
+ ['TechCrunch', 'https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/']],
   ['12-24', 'meta', 'event', 'media',
  '荷兰阿姆斯特丹法院以公共隐私风险为由，禁止在荷兰境内销售 Meta 智能眼镜',
  '阿姆斯特丹法院 12 月 24 日裁定，Meta 智能眼镜存在在他人不知情情况下秘密拍摄并导致大规模、结构性隐私侵权的充分风险，禁止 Meta 及荷兰境内商户继续销售该设备。',
@@ -253,12 +274,12 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，模型开始<mark>听、看，也能动手</mark>',
-    lead: '截至 12 月 25 日：OpenAI 发布 GPT-Live-1.2 并有条件恢复 EIM-1 内部使用；腾讯开源混元 Hy4.1 flash，Google 推出 Gemini Helium for cyber；荷兰法院禁售 Meta 智能眼镜；DeepSeek V4.1 Flash 推理成本降至 2%。',
+    lead: '截至 12 月 26 日：OpenAI 连续两次重置 ChatGPT 与 Codex 额度并恢复 EIM-1 内部使用；阿里发布音乐模型 HappyShrimp 2.0，智源开源脑科学编码器 BrainToken，腾讯开源 Hy4.1 flash；DeepMind 评测显示最强 Agent 仍有近三分之一日常任务失败。',
     sum: {
-      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。',
+      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。阿里发布音乐模型 HappyShrimp 2.0，智源开源脑科学统一编码器 BrainToken。',
       product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。Things 开放 MCP 公测，可接入 ChatGPT 与 Claude 管理任务清单。',
-      trend: 'OpenAI 更新研究加速报告，研究人员人均实验量达 2025 年基准的 2.83 倍。月之暗面组建约 10 人的具身智能研究团队。OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分。Anthropic 公开 Claude Conjectures。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。Fireworks AI 评估开源 DeepSeek V4.1 Flash 多项 Agent 基准接近前沿闭源模型、推理成本仅约 2%。OneLittleWeb 称 DeepSeek 官网 2026 年访问量达 29.6 亿次、居中国市场首位。Epoch AI 测算 48GB 内存笔记本可运行的开放权重模型平均落后前沿闭源模型 11.2 个月。',
+      feature: 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。Things 开放 MCP 公测，可接入 ChatGPT 与 Claude 管理任务清单。OpenAI 连续两次重置 ChatGPT 与 Codex 额度。',
+      trend: 'OpenAI 更新研究加速报告，研究人员人均实验量达 2025 年基准的 2.83 倍。月之暗面组建约 10 人的具身智能研究团队。OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分。Anthropic 公开 Claude Conjectures。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。Fireworks AI 评估开源 DeepSeek V4.1 Flash 多项 Agent 基准接近前沿闭源模型、推理成本仅约 2%。OneLittleWeb 称 DeepSeek 官网 2026 年访问量达 29.6 亿次、居中国市场首位。Epoch AI 测算 48GB 内存笔记本可运行的开放权重模型平均落后前沿闭源模型 11.2 个月。DeepMind MultiVerse 基准显示最强 Agent 仍有近三分之一日常任务失败；TechCrunch 盘点年内至少 16 名 AI 研究者因担忧失控「pace-quitting」。',
       money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
       event: 'OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。荷兰阿姆斯特丹法院以公共隐私风险为由禁售 Meta 智能眼镜。',
     },
@@ -318,5 +339,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-25', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-26', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
