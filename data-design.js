@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 设计 · 收录数据 =====
-   截至 2026-12-26。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
+   截至 2026-12-27。此次补录范围：2026-09-02 至 2026-12-02；2026-12-09 补收 12-02 至 12-08 的 10 条；2026-12-10 补收 12-08、12-09 的 2 条；2026-12-11 补收 12-03、12-04、12-10 的 4 条；2026-12-12 补收 12-11 的 2 条、12-09 的 1 条，并补上 12-02 遗漏的 1 条。
    2026-12-17 补收 12-14 至 12-17 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-13 补收 12-11 的 2 条，均读过官方原文。
    录入有可核实日期的原文，站点目录与无日期的参考库只作为入口。
@@ -15,6 +15,7 @@
    2026-12-24 再新增 7 条（12-24 发布 6 条、12-23 发布 1 条），均读过原文或报道正文。
    2026-12-25 新增 1 条（12-25 发布），读过原文。
    2026-12-26 新增 3 条（12-26 发布 1 条、12-25 发布 2 条），均读过原文或报道正文。
+   2026-12-27 新增 3 条（均为 12-26 发布），均读过原文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -32,6 +33,18 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 const U = [
 
   /* ---------- 12 月（截至 12-26） ---------- */
+  ['12-26', 'cbloq', 'visual', 'media',
+ 'Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例：从 Prada 手绘圣诞广告到 GTA 6，手工痕迹成为品牌区分',
+ 'Creative Bloq 页面发布时间为 2026-12-26T16:26:23Z。文章回顾生成式图像进入主流的一年，列出 Prada 手绘动画圣诞广告、Parker 钢笔反 AI 文案登上时代广场、Polaroid 强调胶片不完美、Apple 定格动画广告、Anthropologie 手工定格短片、商家手写道歉帖，以及 Rockstar 称 GTA 6 未使用生成式 AI 等案例。作者认为，当精致画面可以快速生成时，手工投入本身会成为奢侈品牌和游戏作品的区分标记。',
+ ['Creative Bloq', 'https://www.creativebloq.com/news/7-times-human-creativity-beat-ai-in-2026']],
+  ['12-26', 'cbloq', 'field', 'media',
+ 'Creative Bloq 回顾 Adobe 这一年：把生成式 AI 塞进各处之后，终于加上可关闭的开关',
+ 'Creative Bloq 页面发布时间为 2026-12-26T15:30:01Z。作者回顾 Adobe 全年把 AI 放进工具栏、更新说明和发布会，专业创作者则更希望软件更快、更稳、更少干扰。12 月 16 日 Photoshop 和 Lightroom 在偏好设置中加入「Enable generative AI features」，取消勾选后 Generative Fill 等工具停用，Select Subject 等非生成功能仍可用。《纽约时报》随后允许自由撰稿摄影师在关闭生成式 AI 的前提下使用新版。作者同时指出，开关默认仍开启，Illustrator 和 InDesign 要到 1 月才跟上。',
+ ['Creative Bloq', 'https://www.creativebloq.com/features/adobe-spent-the-year-upsetting-creatives-but-finally-i-think-theyve-got-it-right']],
+  ['12-26', 'uisdc', 'field', 'media',
+ '优设刊出数字生命卡兹克谈「大睡理论」：技术可以等下一代模型，但发现问题仍要靠动手',
+ '优设网文章元数据 article:published_time 为 2026-12-26 00:54:29。作者讨论近来流行的「大睡理论」：AI 进步很快，今天解决不了的问题，等下一个模型出来可能就消失了。文章用科幻小说和等待计算说明，目标明确且只受技术瓶颈限制时，等待可以合理；但很多问题只有动手做原型、给用户试用才会被发现。作者认为技术可以通缩，一件作品曾经创造的价值不会因为后来过时而消失。',
+ ['优设网', 'https://www.uisdc.com/big-sleep-theory']],
   ['12-26', 'uisdc', 'ix', 'media',
  '优设「细节猎人」拆解阿里云 AI 双 11 活动页导航：反向放大选中控件，让切换角色本身承载产品价值',
  '优设「细节猎人」分析阿里云 AI 双 11 活动页的角色切换导航：不按常规思路把控件做小，而是在切换角色时将选中项自动居中放大，配合人物形象与一句话价值提炼联动下方案例和数据；同时指出上下内容联动仍不够直观，启发设计师思考如何让导航占用的空间本身承载内容价值。',
@@ -231,7 +244,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: '设计和代码靠近，<mark>人仍要能停下来改</mark>',
-    lead: '截至 12 月 26 日：Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 与 Codex。NN/g 年度最热 UX 视频聚焦 AI 时代「结果导向设计」；优设拆解阿里云角色导航与象物赋形组件化收藏；人人都是产品经理探讨垂直软件应对 Claude 吞噬功能的破局。',
+    lead: '截至 12 月 27 日：Creative Bloq 盘点人手创作胜过 AI 的案例，并回顾 Adobe 的生成式 AI 关闭开关。优设刊出卡兹克谈大睡理论。Figma Agent 已进入 Slack，Framer 插件可在 ChatGPT 里改网站。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
@@ -240,10 +253,10 @@ const REPORT = {
     sum: {
       ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答；人人都是产品经理认为输入法成为跨 App 入口。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。优设拆解象物赋形 AI 将参考图拆成风格、配色、材质组件并连线组合。优设拆解阿里云 AI 活动页通过反向放大选中导航承载角色价值。',
       system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
-      visual: '人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。Creative Bloq 盘点 2026 年最糟的 AI slop 营销。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。',
+      visual: 'Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例，手工痕迹成为品牌区分。人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。Creative Bloq 盘点 2026 年最糟的 AI slop 营销。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。',
       study: 'Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。人人都是产品经理复盘 2026 年退场的 10 款 AI 产品。Smashing 指出 vibe coding 会积累无障碍欠账。人人都是产品经理借 PostHog 6300 万次 MCP 调用案例，探讨软件产品如何应对 Claude 吞噬功能。',
       tool: '优设介绍配色 Skill color-expert，把色彩空间、配色算法和无障碍资料整理成 AI 可查询的知识库。Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
-      field: 'Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。Adobe 加入关闭生成式 AI 的设置。NN/g 年度最受欢迎 UX 视频榜首聚焦 AI 时代从单一界面转向自适应框架的「结果导向设计」。',
+      field: 'Creative Bloq 回顾 Adobe 在把生成式 AI 铺进各处之后加上可关闭开关。优设刊出卡兹克谈大睡理论：技术可以等下一代模型，发现问题仍要靠动手。Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。NN/g 年度最受欢迎 UX 视频榜首聚焦「结果导向设计」。',
     },
   },
   11: {
@@ -291,7 +304,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 26 日已收录 129 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对同质化、退场产品和 AI slop 营销的复盘。',
+  lead: '截至 12 月 27 日已收录 132 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对人手创作、Adobe 关闭开关和 AI slop 营销的复盘。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
     ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
@@ -299,5 +312,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-26', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-27', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

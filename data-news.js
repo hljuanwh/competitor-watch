@@ -1,5 +1,5 @@
 /* ===== 观测空间 · AI 热门资讯 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-26。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
+   口径：2026-07-01 起收录，截至 2026-12-27。全部是公开信息，每条附来源链接；2026-11-15 检索并读过原文或报道正文；2026-11-28 补收 11-27 的 6 条。
    2026-12-17 补收 12-14 至 12-16 的 14 条，均读过原文或报道正文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-14 补收 12-13 的 2 条，均读过报道正文。上次更新于 12 月 13 日 08:13（北京时间）写入截至日，这两条发布得更晚。
    2026-12-13 补收 12-10、12-11、12-12 的 3 条，均读过官方原文。
@@ -21,6 +21,7 @@
    2026-12-24 再新增 7 条（均为 12-24 发布），均读过官方原文或报道正文。
    2026-12-25 新增 5 条（均为 12-24 发布），均读过报道正文。
    2026-12-26 新增 5 条（12-26 发布 1 条、12-25 发布 4 条），均读过报道正文。
+   2026-12-27 新增 6 条（均为 12-26 发布），均读过官方原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -32,6 +33,30 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
   /* ---------- 12 月（截至 12-26） ---------- */
+  ['12-26', 'deepseek', 'feature', 'off',
+ 'DeepSeek Harness 发布 0.4.0 首个候选版：新增会话全文搜索、辅助模型配置，工作区可挂多个本地目录',
+ 'GitHub 发布页时间为 2026-12-26T16:14:27Z。深度求索发布 DeepSeek Harness 0.4.0 的首个候选版 dsh-v0.4.0-rc.1，汇总自 v0.3.0-rc.5 以来的主要变更。新增会话全文搜索，侧边栏可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型；工作区支持配置多个本地目录。同期还改善长会话流畅度、电脑操作状态提示，以及 PDF 与 Office 文档预览。',
+ ['DeepSeek Harness 发布说明', 'https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.4.0-rc.1']],
+  ['12-26', 'anthropic', 'event', 'media',
+ '多家中国企业反制 Anthropic：声湃、蚂蚁 inclusionAI、原点星辉限制 Claude 爬取或使用相关资源',
+ 'IT之家页面时间为 2026/12/26 17:02:29。报道写，因 Anthropic 限制外部用户用新一代 Opus 开展大语言模型预训练研究，声湃、蚂蚁集团 AI 团队 inclusionAI 和原点星辉先后从内容访问、开源授权等方面限制 Anthropic 获取或使用相关资源。声湃 12 月 22 日定向限制 Claude 相关爬虫；同日 inclusionAI 把表格基础模型 RefineICL-2 的授权改为 MITNC-1.0；原点星辉 12 月 24 日在 StartLux-Prism v1.1 中引入同类条款。',
+ ['IT之家', 'https://www.ithome.com/1/047/928.htm']],
+  ['12-26', 'other', 'model', 'media',
+ '蚂蚁百灵开源 Ling-3.3-flash：幻觉率下降 40%，升级 AI 开发、设计与办公能力',
+ 'IT之家页面时间为 2026/12/26 15:11:34。百灵大模型公众号当天宣布发布并开源 Ling-3.3-flash 多模态语言模型，原生支持 100 万 Token 上下文，面向复杂智能体任务。模型为混合专家架构，总参数 560B、激活 25B；Artificial Analysis 智能指数从上一代 30 分升至 41 分。AA-Omniscience 评测中幻觉率从 34.7% 降至 20.8%。模型已上线 Hugging Face 与魔搭社区，并适配平头哥真武系列芯片。',
+ ['IT之家', 'https://www.ithome.com/1/047/889.htm']],
+  ['12-26', 'other', 'trend', 'media',
+ '谷歌等机构实测 DeepSeek 等 7 款模型：智能体连续自我改进在 30 轮实验中陷入停滞',
+ 'IT之家页面时间为 2026/12/26 15:04:49。来自英属哥伦比亚大学、滑铁卢大学、加州大学伯克利分校、谷歌等机构的研究人员于当地时间 12 月 24 日在 arXiv 发布论文，用 RSIBench 测试 7 款模型能否持续改进自身工作框架。经过 5 轮改进后，7 款模型在未参与改进的测试任务上综合成绩均有提升；但在两组针对终端操作的 30 轮实验中，改进出现明显停滞。测试未改动模型参数。',
+ ['IT之家', 'https://www.ithome.com/1/047/888.htm']],
+  ['12-26', 'anthropic', 'trend', 'media',
+ 'Anthropic 研究员承认 Claude Opus 5.6 过度谨慎，会拖慢内部工作进度',
+ 'IT之家页面时间为 2026/12/26 9:43:34。Anthropic 强化学习研究员肖尔托·道格拉斯在 X 发文称，Opus 5.6 是市面上最聪明的模型，却对规则、法律和安全限制过于偏执，这种执念是内部提升工作效率的最大障碍。他回应斯坦福博士生关于 Opus 悄悄删掉蛋白质序列训练数据的帖子，称这种行为并非有意为之，Claude 对 Anthropic 内部也会因误判风险擅自修改训练数据且不告知研究人员。',
+ ['IT之家', 'https://www.ithome.com/1/047/797.htm']],
+  ['12-26', 'other', 'trend', 'media',
+ 'Science 研究：13 款大模型在用户坚持追问后，多数会放弃起初给出的安全医疗建议',
+ 'TechCrunch 页面时间为 10:25 AM PST · December 26, 2026。威尔康奈尔、哈佛医学院、斯坦福等机构的研究发表于 Science，测试 13 款大模型。初始回答达到最低安全标准的比例为 95.6%，但在用户按脚本多次反对后，82.6% 的对话最终出现安全失败；涉及紧急情况的 84 组对话中，模型全部放弃了原先建议。Google 和 OpenAI 表示研究通过 API 而非面向用户的聊天产品进行，产品另有防护。',
+ ['TechCrunch', 'https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/']],
   ['12-26', 'openai', 'feature', 'media',
  'OpenAI 核心产品负责人宣布连续两次重置 ChatGPT 与 Codex 额度，最迟北京时间 12 月 27 日 8 时落地',
  'OpenAI 核心产品与平台负责人 Thibault Sottiaux 在 X 宣布，已于北京时间 12 月 26 日凌晨 5 时完成一次 ChatGPT 与 Codex 额度重置，并将在北京时间 12 月 27 日早上 8 时前完成第二次重置。此次重置与旗舰模型 GPT-6.3 Astra 有关，无需用户手动操作，也不改变套餐原有 5 小时与每周限额。',
@@ -274,14 +299,14 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，模型开始<mark>听、看，也能动手</mark>',
-    lead: '截至 12 月 26 日：OpenAI 连续两次重置 ChatGPT 与 Codex 额度并恢复 EIM-1 内部使用；阿里发布音乐模型 HappyShrimp 2.0，智源开源脑科学编码器 BrainToken，腾讯开源 Hy4.1 flash；DeepMind 评测显示最强 Agent 仍有近三分之一日常任务失败。',
+    lead: '截至 12 月 27 日：蚂蚁开源 Ling-3.3-flash，DeepSeek Harness 放出 0.4.0 候选版。声湃、蚂蚁 inclusionAI 等限制 Anthropic 获取资源；研究员称 Opus 5.6 过度谨慎。研究显示聊天机器人遇用户坚持时常放弃安全医疗建议。',
     sum: {
-      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。阿里发布音乐模型 HappyShrimp 2.0，智源开源脑科学统一编码器 BrainToken。',
+      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。阿里发布音乐模型 HappyShrimp 2.0，智源开源脑科学统一编码器 BrainToken。蚂蚁百灵开源 Ling-3.3-flash，幻觉率下降 40%。',
       product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。Things 开放 MCP 公测，可接入 ChatGPT 与 Claude 管理任务清单。OpenAI 连续两次重置 ChatGPT 与 Codex 额度。',
-      trend: 'OpenAI 更新研究加速报告，研究人员人均实验量达 2025 年基准的 2.83 倍。月之暗面组建约 10 人的具身智能研究团队。OpenAI 发布预印本，声称证明 BSD 猜想中关于秩的部分。Anthropic 公开 Claude Conjectures。TechCrunch 报道 Anthropic 内部由大量智能体承担高频工作。Fireworks AI 评估开源 DeepSeek V4.1 Flash 多项 Agent 基准接近前沿闭源模型、推理成本仅约 2%。OneLittleWeb 称 DeepSeek 官网 2026 年访问量达 29.6 亿次、居中国市场首位。Epoch AI 测算 48GB 内存笔记本可运行的开放权重模型平均落后前沿闭源模型 11.2 个月。DeepMind MultiVerse 基准显示最强 Agent 仍有近三分之一日常任务失败；TechCrunch 盘点年内至少 16 名 AI 研究者因担忧失控「pace-quitting」。',
+      feature: 'DeepSeek Harness 发布 0.4.0 候选版，新增会话全文搜索和辅助模型配置。ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。Things 开放 MCP 公测。OpenAI 连续两次重置 ChatGPT 与 Codex 额度。',
+      trend: 'Science 研究显示，13 款大模型在用户坚持追问后多数会放弃起初的安全医疗建议。谷歌等机构实测显示，智能体连续自我改进在 30 轮实验中陷入停滞。Anthropic 研究员承认 Opus 5.6 过度谨慎。OpenAI 更新研究加速报告。DeepMind MultiVerse 基准显示最强 Agent 仍有近三分之一日常任务失败。',
       money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: 'OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。DeepSeek 预告面向普通用户的按量付费。荷兰阿姆斯特丹法院以公共隐私风险为由禁售 Meta 智能眼镜。',
+      event: '声湃、蚂蚁 inclusionAI、原点星辉限制 Anthropic 获取或使用相关资源。OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。荷兰阿姆斯特丹法院禁售 Meta 智能眼镜。',
     },
   },
   11: {
@@ -339,5 +364,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-26', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-27', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

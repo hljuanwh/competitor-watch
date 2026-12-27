@@ -1,5 +1,5 @@
 /* ===== 竞品观测 · 收录数据 =====
-   口径：2026-07-01 起收录，截至 2026-12-24。全部是公开信息，每条附来源链接。
+   口径：2026-07-01 起收录，截至 2026-12-27。全部是公开信息，每条附来源链接。
    2026-12-17 补收 12-15、12-16 的 5 条，均读过官方原文。12 月 15、16 日的每日更新没有执行，这次一并补上。
    2026-12-11 补收 12-03、12-10 的 3 条，均读过官方原文。
    2026-12-10 补收 12-02、12-09 的 2 条，均读过官方原文。
@@ -16,6 +16,7 @@
    2026-12-23 新增 1 条（12-22 发布），读过官方原文。
    2026-12-24 新增 3 条（12-23 发布 1 条、12-22 发布 2 条），均读过报道正文。
    2026-12-24 再新增 1 条（12-24 发布），读过报道正文。
+   2026-12-27 新增 1 条（12-26 发布），读过报道正文。
 */
 window.CW_DATA = (function () {
 const GWU7 = ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/2026/07'];
@@ -29,7 +30,11 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-24） ---------- */
+  /* ---------- 12 月（截至 12-26） ---------- */
+  ['12-26', 'ms', 'ship', 'media',
+ '微软预告 PowerPoint 可用 Copilot 和 Clipchamp 把幻灯片做成带旁白的视频，计划 2027 年 1 月底前部署',
+ 'IT之家页面时间为 2026/12/26 9:45:35，援引 Neowin 与微软 Microsoft 365 管理中心 MC1605705 号公告。PowerPoint 将在 Windows 和 macOS 应用内，通过「录制」选项卡的「导出到视频」和「使用 Copilot 增强」，把现有幻灯片转成带旁白的视频。Copilot 会把幻灯片、文本和演讲者备注作为上下文，导出 MP4 前可以预览和调整。需要 Microsoft 365 Copilot 许可证和 Clipchamp 访问权限。管理中心公告存档页写明全球推出从 2026 年 12 月下旬开始，预计 2027 年 1 月中旬完成。',
+ ['IT之家', 'https://www.ithome.com/1/047/798.htm']],
   ['12-24', 'wps', 'agent', 'media',
  'IDC 发布《中国智能办公软件 AI Agent 能力评估，2026》：WPS 灵犀 PPT 类 Agent 能力以 4.1 分居参评产品首位',
  '花城+页面时间为 2026-12-24 03:41。报道写，国际数据公司（IDC）发布《中国智能办公软件AI Agent能力评估，2026》报告，在统一环境下实测国内主流办公智能体；金山办公旗下 WPS 灵犀、WPS Comate 综合表现位居行业前三，其中 PPT 类工作软件 Agent 能力以 4.1 分位列参评产品首位。评估设文档类、表格类、PPT 类 Agent 能力，以及跨格式协同、任务执行、企业级特性六个维度。',
@@ -157,12 +162,12 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 开始<mark>交出可改的文档</mark>',
-    lead: '截至 12 月 24 日：Copilot 接入 Claude 5.6。WPS 灵犀 2.0 可交付可编辑文档；IDC 评估其 PPT 类 Agent 能力居参评产品首位。Claude Sheets 正式可用，Gemini Helium 进入 Workspace。',
+    lead: '截至 12 月 27 日：微软预告 PowerPoint 可用 Copilot 把幻灯片做成带旁白视频。Copilot 已接入 Claude 5.6；WPS 灵犀可交付可编辑文档，IDC 评估其 PPT 类 Agent 居前。Claude Sheets 正式可用。',
     sum: {
       agent: 'WPS 灵犀 2.0 独立客户端上线，可交付可编辑文档。IDC 评估其 PPT 类 Agent 能力以 4.1 分居参评产品首位。Gemini agent 和 minis 进入 Workspace；Gemini for business 进入 Business 套餐。微软表示继续给 Office 加 AI，并把 Office 接入 Copilot。',
       deck: 'Claude Sheets、Whiteboards 和 Motion 正式可用。Google Vids 配音新增 186 种地区声音；Gemini in Slides 可一句话改整份演示。Notion 自定义块进入测试。',
       inline: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。ChatGPT 的 Excel、Word、PowerPoint 插件可共享对话历史和记忆。Google Pics 换用 Nano Banana 3；Claude for Word 把修订改动集中列出。',
-      ship: 'Google Docs 和云端硬盘手机应用可直接编辑 Markdown。云端硬盘可预览 HTML，并放进 Google Sites 草稿后发布。Google Vids 把文档和 PDF 转成视频时可选择类型、时长和风格。',
+      ship: '微软预告 PowerPoint 可用 Copilot 和 Clipchamp 把幻灯片做成带旁白视频。Google Docs 和云端硬盘手机应用可直接编辑 Markdown。云端硬盘可预览 HTML，并放进 Google Sites 草稿后发布。Google Vids 把文档和 PDF 转成视频时可选择类型、时长和风格。',
       meet: 'ChatGPT Dots 在 macOS 上线实时会议纪要，无需机器人入会。Meet 笔记和转写扩到 25 种语言并支持中文；实时翻译换用 Gemini 4 Live Translate。Notion 推出 Notetaker。',
       scope: 'Gemini Helium 进入 Workspace，用于 Gemini 应用和 Docs、Sheets、Slides、Apps Script。Copilot 在 Word、Excel、PowerPoint 可用 GPT-6.3 Astra。Sheets 画布扩到 28 种语言。',
     },
@@ -226,7 +231,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-24', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-27', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */
