@@ -17,6 +17,7 @@
    2026-12-24 新增 3 条（12-23 发布 1 条、12-22 发布 2 条），均读过报道正文。
    2026-12-24 再新增 2 条（均为 12-24 发布），均读过报道正文。
    2026-12-26 新增 1 条（12-25 发布），读过报道正文。
+   2026-12-28 新增 4 条（均为 12-27 发布），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -34,7 +35,23 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-25） ---------- */
+  /* ---------- 12 月（截至 12-27） ---------- */
+  ['12-27', 'm365', 'govern', 'media',
+ 'Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络',
+ 'IT之家页面时间为 2026/12/27 18:21:40，援引 Windows Latest 当日报道。微软 Windows 负责人帕万·达武卢里表示，现有安全措施面向用户打开应用的模式，而 AI 智能体可持续运行数小时并自行写代码，原有架构并非为其设计。微软已于 10 月 7 日在 Windows 11 推出开源的微软执行容器（MXC），由开发者或 IT 管理员预先设定智能体可访问的文件和网络地址，系统强制执行，防止智能体自行扩大权限。报道称 OpenAI 已在 Codex 中默认启用 MXC，Meta 已在数万台 Windows 设备上运行，Anthropic 也在基于 MXC 开发。',
+ ['IT之家', 'https://www.ithome.com/1/048/214.htm']],
+  ['12-27', 'dingtalk', 'connect', 'media',
+ '易方达基金入驻千问办公桌面端，成为基金行业首批官方应用之一',
+ '中国证券报·中证网页面时间为 2026-12-27 19:18。易方达基金正式入驻千问办公桌面端，成为基金行业首批上线的官方应用之一。用户在千问办公应用市场搜索「易方达基金」即可进入。应用集中呈现市场走势、公开投研观点和实时资讯，可按日、周、月梳理动态；阅读内容旁可直接提问，背景信息带入对话框。应用还提供指数画像，以及可比较多只指数的「指数投资陪伴官」，并支持把关注方向、基金指数和收藏文章沉淀为个人清单。',
+ ['中国证券报·中证网', 'https://www.cs.com.cn/tzjj/01/2026/12/27/detail_2026122710062293.html']],
+  ['12-27', 'wecom', 'connect', 'media',
+ '基金公司密集入驻 WorkBuddy、豆包工作和千问办公，把投研能力封装成可调用的技能或智能体',
+ '中国基金报页面时间为 2026-12-27 17:15。报道写，多家基金公司近期入驻腾讯 WorkBuddy、豆包工作、千问和 Wind Alice 等平台，把投研能力封装为可调用的 Skill 或智能体。WorkBuddy 是此轮入驻最密集的平台，不完全统计已有易方达、南方、华泰柏瑞、长信、兴证全球等十余家机构上线相关服务。华夏基金成为豆包工作首家上线指数服务类 MCP Apps 的公募，广发基金上线基金问答、观点策略和投研解读技能；易方达、南方基金等也已上线千问办公。',
+ ['中国基金报', 'https://www.chnfund.com/article/AR3cf38a5f-ec17-0e95-3108-3a25c88d4931']],
+  ['12-27', 'wecom', 'connect', 'media',
+ '腾讯网盘开始发放内测名额：免费用户 5GB，定位为 WorkBuddy 套件的 Agent 存储基座',
+ 'IT之家页面时间为 2026/12/27 16:13:58。据网友反馈，腾讯网盘内测名额当日开始发放，免费用户提供 5GB 空间，升级 Buddy One 会员后容量提升至 1024GB。官方介绍称，腾讯网盘面向 Agent 使用，作为 WorkBuddy 套件统一的存储基座，把散落在不同设备和应用里的上下文归集、整理后供 WorkBuddy 使用。产品页提供 WorkBuddy 资料库、腾讯文档等官方连接，也支持 WorkBuddy 桌面版、DeepSeek Harness、OpenClaw 等 Agent，并可通过 MCP 添加自定义连接器。腾讯网盘于 10 月 29 日开启内测申请。',
+ ['IT之家', 'https://www.ithome.com/1/048/181.htm']],
   ['12-25', 'wecom', 'agent', 'media',
  'IDC 评估中国智能办公 AI Agent：腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付能力',
  '21财经报道 IDC《中国智能办公软件 AI Agent 能力评估，2026》：报告从文档、表格、幻灯片、跨格式协同、任务执行与企业级特性六大维度 43 项指标实测国内主流产品，腾讯 WorkBuddy、字节跳动豆包与 WPS 居前三位。调研显示超 75% 组织已将 AI Agent 推向试点之外，95% 企业至少有一个企业出资的 Agent 工作流投入生产，竞争重点正从「能不能做」转向成果可直接交付与持续维护。',
@@ -188,13 +205,13 @@ const U = [
 /* 月报：标题、导语、各主题小结（只用上面出现过的事实） */
 const REPORT = {
   12: {
-    h1: '12 月至今，新模型进企业<mark>要管理员点头</mark>',
-    lead: '截至 12 月 25 日：Copilot 接入 Claude 5.6，管理员控制是否展示。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三。豆包工作升级工作台，WorkBuddy 接入 Hy4.1 flash，ChatGPT Dots 上线会议纪要。',
+    h1: '12 月至今，办公 Agent 开始<mark>接上行业应用和统一存储</mark>',
+    lead: '截至 12 月 28 日：腾讯网盘开始发放内测名额，作为 WorkBuddy 的 Agent 存储。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公。Windows 负责人称智能体成为新用户，微软用执行容器限制其权限。',
     sum: {
       agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付。',
       entry: '豆包工作升级「工作台」，新增可视化操作面板。腾讯 WorkBuddy 接入混元 Hy4.1 flash，自动电脑操作能力正式上线。Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一对话。微软表示传统 Office 不会被取代。',
-      connect: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。Workspace MCP 和 CLI 新增 Tasks、Chat 工具。Claude Enterprise 的 MCP tunnels 正式可用。ChatGPT 金融服务版接入 GPT-6.3 Astra。',
-      govern: 'Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。Gemini for business 进入 Business 套餐，已有账号须管理员启用。Claude 项目标签正式可用；浏览器任务可保存登录。',
+      connect: '腾讯网盘开始发放内测名额，作为 WorkBuddy 的 Agent 存储，并连接腾讯文档等。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，易方达基金入驻千问办公。Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。',
+      govern: 'Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。Gemini for business 进入 Business 套餐，已有账号须管理员启用。',
       price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。WorkBuddy 接入 Hy4.1 flash，限时免费至 2027 年 1 月 31 日。',
       know: 'ChatGPT Dots 在 macOS 上线实时会议纪要。Gemini Notebook 新增漫画生成。Claude Data 认证查询和实时共享正式可用。Work IQ 内容理解在 Copilot Studio 开放预览。Notion 推出 Notetaker。',
     },
@@ -255,5 +272,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-25', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-28', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

@@ -22,6 +22,7 @@
    2026-12-25 新增 5 条（均为 12-24 发布），均读过报道正文。
    2026-12-26 新增 5 条（12-26 发布 1 条、12-25 发布 4 条），均读过报道正文。
    2026-12-27 新增 6 条（均为 12-26 发布），均读过官方原文或报道正文。
+   2026-12-28 新增 9 条（12-28 发布 2 条、12-27 发布 7 条），均读过官方原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -32,7 +33,43 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-26） ---------- */
+  /* ---------- 12 月（截至 12-28） ---------- */
+  ['12-28', 'other', 'trend', 'media',
+ '微软 CEO 纳德拉把当前 AI 热潮比作文艺复兴，并表示不确定这项技术能否让人们过上更好的生活',
+ 'IT之家页面时间为 2026/12/28 7:25:07。微软首席执行官萨提亚·纳德拉前一日在 X 发表长文，援引作家艾达·帕尔默 2025 年著作《创造文艺复兴：黄金时代的迷思》，称文艺复兴对当时的人未必是黄金时代。他写道，尽管规模定律看起来让人们有了超能力，但他有时会想，这项技术究竟能否真正让人们过上更好的生活；并表示人类的雄心不能只是创造出令人惊叹的事物，更应改善当下人们的生活。',
+ ['IT之家', 'https://www.ithome.com/1/048/274.htm']],
+  ['12-28', 'other', 'event', 'media',
+ 'Mistral AI 通知客户：部分 Vibe 沙盒在 11 月初遭未授权访问，源码、文档和凭据可能泄露',
+ 'IT之家页面时间为 2026/12/28 7:04:19，援引外媒 Cyberattaque 前一日报道。Mistral AI 于 12 月 24 日邮件通知客户，调查证实身份不明的第三方未经授权访问了数量有限、创建于 2026 年 11 月 3 日和 4 日的 Vibe 沙盒。事件涉及 Vibe Code 和 Vibe Work 的部分功能。可能泄露的数据包括 GitHub 项目源码、上传文档、与 AI 的聊天记录，以及沙盒内的登录凭据、API 密钥和身份验证令牌。Mistral 建议受影响用户撤销并更换相关凭据，并检查账号异常活动。',
+ ['IT之家', 'https://www.ithome.com/1/048/271.htm']],
+  ['12-27', 'google', 'event', 'off',
+ 'Google DeepMind 为 Gemini 推出密码分析防护，并更新政策禁止用模型削弱广泛使用的加密体系',
+ 'Google DeepMind 博客日期为 December 27, 2026。经过与防御方和美国政府沟通后，Google 将更新生成式 AI 禁止使用政策，明确禁止用其模型降低广泛使用的加密体系的安全性。配套措施已开始在最新 Gemini 模型（当前为 Carbon 与 Neon）上推出，目标是阻止模型被用于破解主流加密方案、削弱密码学困难性假设，或以影响密码学安全的方式缩小计算复杂度类之间的差距。官方称防护预计只影响数量有限的特定请求；防御人员仍可用 Gemini 把代码迁移到后量子加密、做安全评审，学术场景仍支持密码学教学和数学证明。官方也承认这类双重用途防护偶尔会出现不必要的拒绝。',
+ ['Google DeepMind', 'https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/']],
+  ['12-27', 'openai', 'trend', 'media',
+ 'OpenAI 宣称证明强 BSD 猜想，距发布弱形式证明仅隔 6 天，结果尚未经同行评审',
+ 'IT之家页面时间为 2026/12/27 22:42:08。报道写，OpenAI 于当地时间 12 月 25 日在官方 GitHub 数学仓库推送新预印本，宣称证明了包含首项非零系数公式的强 BSD 猜想，以及更广泛的数域上阿贝尔簇的 BSD 猜想，并附带 Lean 形式化证明文件。同期还上传了配套系列论文。报道指出，新增证明尚未经过学术期刊同行评审，克雷数学研究所仍将 BSD 猜想列为未解决。6 天前，OpenAI 曾发布弱形式 BSD 证明。',
+ ['IT之家', 'https://www.ithome.com/1/048/260.htm']],
+  ['12-27', 'other', 'trend', 'media',
+ '韩国「全民 AI」上线 12 天频出常识错误，SKT、KT 和 Kakao 追加训练数据整改',
+ 'IT之家页面时间为 2026/12/27 19:33:15，援引韩联社当日报道。韩国科学技术信息通信部表示，面向公众的「全民 AI」自上线以来接连出现推理错误，例如把 9.11 判为大于 9.9，以及在洗车场离家 50 米时建议步行前往。SK 电讯、KT 和 Kakao 已追加同类问答训练数据，并要求模型作答前核对提问前提；还补充了韩国历史文化常识数据，扩大实时网页搜索容量。该服务于当地时间 12 月 15 日上线。',
+ ['IT之家', 'https://www.ithome.com/1/048/223.htm']],
+  ['12-27', 'other', 'event', 'media',
+ '欧盟推动自主开源前沿模型：意大利 Domyn 牵头 Europa 联盟，已用欧洲超算启动训练',
+ 'IT之家页面时间为 2026/12/27 19:08:55，援引《金融时报》当日报道。欧盟委员会执行副主席亨娜·维尔库宁此前表示，欧洲必须加快自主模型研发，避免完全依赖欧盟以外的国家。意大利 AI 公司 Domyn 正牵头组建 Europa 联盟，负责欧盟委员会支持的开源前沿 AI 模型研发，计划支持欧盟全部 24 种官方语言，并已利用包括德国「木星」在内的欧洲超级计算机启动训练，预计数月内推出初版。质疑者认为欧洲仍缺资金和算力，入局也偏晚。',
+ ['IT之家', 'https://www.ithome.com/1/048/220.htm']],
+  ['12-27', 'xai', 'trend', 'media',
+ '马斯克称 Grok 4.8 多项基准已超过 Gemini Neon，匹配 Neon 2 或需 3.6T 模型',
+ 'IT之家页面时间为 2026/12/27 14:47:24。马斯克于北京时间 12 月 27 日在 X 回复称，Grok 4.8 在多项基准测试中已经超过 Neon，但如果 Neon 2 的数据属实，可能需要 3.6 万亿参数模型才能匹敌。他公布的图表显示，当前 1.8T 版本在 Artificial Analysis 智能指数上得 56.8 分。报道梳理称，Grok 4.8 改用 1.8T 循环模型并已进入强化学习阶段，计划在圣诞节后不久至少推出测试版；3.6T 循环模型训练已启动。截至报道时，官方尚未公布完整基准、API 型号、定价或确切上线日期。',
+ ['IT之家', 'https://www.ithome.com/1/048/139.htm']],
+  ['12-27', 'google', 'feature', 'media',
+ '谷歌 Antigravity 开放云端部署，远程 Agent 可把应用发布到 Google Cloud 并生成可分享链接',
+ 'IT之家页面时间为 2026/12/27 11:32:56。Antigravity 负责人瓦伦·莫汉当日在 X 发文称，所有 Antigravity 用户现可直接从 Google Cloud 远程代理部署应用，无需本地配置云工具。IT之家查阅官方文档称，符合条件的 Google AI Pro 或 Ultra 个人账号可免绑信用卡，最多免费部署 10 个线上应用。用户描述应用后，系统会配置 Cloud Run、Firestore 和 Google 登录，并生成可分享的 HTTPS 链接；超出免费额度时可原地升级，无需重新部署。',
+ ['IT之家', 'https://www.ithome.com/1/048/042.htm']],
+  ['12-27', 'meta', 'event', 'media',
+ 'Meta 版权诉讼案法庭文件解封：内部员工曾警告 Meta AI 截留出版商流量且未分享收益',
+ 'IT之家页面时间为 2026/12/27 10:58:58，援引 The Verge。当地时间 12 月 23 日，Entrepreneur Media 诉 Meta 侵犯版权一案中，一份未经删节的法律文件公开，此前被涂黑的约 4600 个单词得以披露。文件显示，Meta 内部员工曾警告公司，Meta AI 正在把用户流量从出版商网站引走，却没有与内容提供方分享收益；一项内部测试显示，Meta AI 回答中引用外部链接的比例仅为 0.24%。Meta 承认训练 Llama 4 时使用了该出版商网站约 71.5 万条网页记录。法官尚未裁决。',
+ ['IT之家', 'https://www.ithome.com/1/048/036.htm']],
   ['12-26', 'deepseek', 'feature', 'off',
  'DeepSeek Harness 发布 0.4.0 首个候选版：新增会话全文搜索、辅助模型配置，工作区可挂多个本地目录',
  'GitHub 发布页时间为 2026-12-26T16:14:27Z。深度求索发布 DeepSeek Harness 0.4.0 的首个候选版 dsh-v0.4.0-rc.1，汇总自 v0.3.0-rc.5 以来的主要变更。新增会话全文搜索，侧边栏可搜索会话标题、正文、思考和工具调用内容；新增辅助模型配置，可在标题、翻译、时间线和自动审查功能中按任务选择模型；工作区支持配置多个本地目录。同期还改善长会话流畅度、电脑操作状态提示，以及 PDF 与 Office 文档预览。',
@@ -298,15 +335,15 @@ const U = [
 
 const REPORT = {
   12: {
-    h1: '12 月至今，模型开始<mark>听、看，也能动手</mark>',
-    lead: '截至 12 月 27 日：蚂蚁开源 Ling-3.3-flash，DeepSeek Harness 放出 0.4.0 候选版。声湃、蚂蚁 inclusionAI 等限制 Anthropic 获取资源；研究员称 Opus 5.6 过度谨慎。研究显示聊天机器人遇用户坚持时常放弃安全医疗建议。',
+    h1: '12 月至今，模型能力之外，<mark>安全和验证也被摆上台面</mark>',
+    lead: '截至 12 月 28 日：Google 为 Gemini 加上密码分析防护。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。Antigravity 可把应用部署到 Cloud Run。Mistral 通知客户部分 Vibe 沙盒遭入侵。',
     sum: {
-      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。阿里发布音乐模型 HappyShrimp 2.0，智源开源脑科学统一编码器 BrainToken。蚂蚁百灵开源 Ling-3.3-flash，幻觉率下降 40%。',
+      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。蚂蚁百灵开源 Ling-3.3-flash。',
       product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'DeepSeek Harness 发布 0.4.0 候选版，新增会话全文搜索和辅助模型配置。ChatGPT 和 Codex 可用文字生成并叠加立体声音频。ChatGPT 的 Skydive 登陆 Windows，dot 登陆 Apple Watch。Claude 推出 3D Builds 测试版；Muse Network 让亲友的 Muse 协作安排计划。豆包工作接入 Kimi K3.2 Flash。Things 开放 MCP 公测。OpenAI 连续两次重置 ChatGPT 与 Codex 额度。',
-      trend: 'Science 研究显示，13 款大模型在用户坚持追问后多数会放弃起初的安全医疗建议。谷歌等机构实测显示，智能体连续自我改进在 30 轮实验中陷入停滞。Anthropic 研究员承认 Opus 5.6 过度谨慎。OpenAI 更新研究加速报告。DeepMind MultiVerse 基准显示最强 Agent 仍有近三分之一日常任务失败。',
+      feature: 'Antigravity 开放云端部署，远程 Agent 可把应用发布到 Google Cloud。DeepSeek Harness 发布 0.4.0 候选版。ChatGPT 和 Codex 可用文字生成立体声音频。Claude 推出 3D Builds 测试版。',
+      trend: 'OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。马斯克称 Grok 4.8 多项基准已超过 Gemini Neon。韩国「全民 AI」上线后频出常识错误并整改。纳德拉表示不确定 AI 能否让人们过上更好的生活。Science 研究显示，聊天机器人遇用户坚持时常放弃安全医疗建议。',
       money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: '声湃、蚂蚁 inclusionAI、原点星辉限制 Anthropic 获取或使用相关资源。OpenAI 回顾 EIM-1 智能体异常行为，并决定在更严格条件下恢复内部使用。腾讯关闭消费级智能体 QClaw。Sam Altman 呼吁美国成立新的联邦机构监管 AI 安全。《新闻周刊》起诉 OpenAI。荷兰阿姆斯特丹法院禁售 Meta 智能眼镜。',
+      event: 'Google DeepMind 为 Gemini 推出密码分析防护。Mistral 通知客户部分 Vibe 沙盒遭未授权访问。Meta 版权诉讼案法庭文件解封。欧盟推动由 Domyn 牵头的开源前沿模型。声湃、蚂蚁 inclusionAI 等限制 Anthropic 获取资源。',
     },
   },
   11: {
@@ -364,5 +401,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-27', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-28', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

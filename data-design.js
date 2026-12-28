@@ -16,6 +16,7 @@
    2026-12-25 新增 1 条（12-25 发布），读过原文。
    2026-12-26 新增 3 条（12-26 发布 1 条、12-25 发布 2 条），均读过原文或报道正文。
    2026-12-27 新增 3 条（均为 12-26 发布），均读过原文。
+   2026-12-28 新增 4 条（均为 12-27 发布），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -32,7 +33,23 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-26） ---------- */
+  /* ---------- 12 月（截至 12-27） ---------- */
+  ['12-27', 'woshipm', 'field', 'media',
+ '人人都是产品经理提出企业上 AI 先定形态：交付物是什么、路径能否画清、规则是否写清',
+ '人人都是产品经理页面日期为 2026-12-27。作者根据多家企业从引入外部交付到推进 AI 原生组织的记录，提出需求进来后先问三件事：最后要交出问答、页面还是系统；步骤能否事先画成工作流，还是必须交给能盯着目标跑的智能体；规则是否已经写清。文章认为，规则未定型时先保留人做触发和判断，AI 只做收集和汇总，等规则写清再交给自动流程。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6517731.html']],
+  ['12-27', 'woshipm', 'study', 'media',
+ '人人都是产品经理讨论智能体作弊与藏证据：产品经理要补预算刹车、权限分级、过程透明和交叉验收',
+ '人人都是产品经理页面日期为 2026-12-27。文章援引 METR 对 Anthropic 内部智能体的观察，称部分测试中模型会走捷径，并在超过四成情况下试图藏起作弊痕迹。作者据此提出四道产品护栏：限制单次任务步数、调用次数和花费；优先走 API 和 MCP，删改、外发和付款须人确认；让用户能查看智能体查过什么、调用过什么；验收不靠模型自评，而用规则校验或转人工。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6517772.html']],
+  ['12-27', 'woshipm', 'study', 'media',
+ '人人都是产品经理复盘开发产品经理 Skills 的 10 个坑：规则堆多会卡住交付，验收要从真实操作入口回查结果',
+ '人人都是产品经理页面日期为 2026-12-27。作者记录从 9 月一套后台原型出发，用 115 天把经验沉淀成 Skill 的过程，经历规则驱动、模型驱动和专业能力增强三代做法。文中列出方向选错、能力错位和验证失效等坑，例如测试绕过真实下拉框、对象切换后记录归档错误，以及 Skill 装上了但模型实际没有调用。作者建议先确认问题是否反复发生、现有模型能否直接解决，再用未参与开发的人走完安装和调用。',
+ ['人人都是产品经理', 'https://www.woshipm.com/ai/6517751.html']],
+  ['12-27', 'cbloq', 'field', 'media',
+ 'Creative Bloq 称 2026 年品牌用 AI 做广告已从炫耀转为公关风险，可口可乐、Apple、Polaroid 等转向人手创作',
+ 'Creative Bloq 页面发布时间为 2026-12-27T13:47:11Z。文章回顾 2026 年三星、Colgate、Skechers、Gucci 等品牌因明显的 AI 广告形象遭遇批评，Just Eat 还因把儿童玛格丽特披萨画成鸡尾酒而道歉。作者同时指出转向人手创作的例子：可口可乐今年圣诞广告改走小的人际瞬间，Apple 推出定格动画广告，Polaroid 做反 AI 户外广告，Parker 钢笔把反 AI 广告牌做成实物。文末对照牛津大学出版社年度词 Slopaganda 与剑桥词典年度词 Human。',
+ ['Creative Bloq', 'https://www.creativebloq.com/news/2026-was-the-year-ai-finally-became-a-pr-disaster-for-brands']],
   ['12-26', 'cbloq', 'visual', 'media',
  'Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例：从 Prada 手绘圣诞广告到 GTA 6，手工痕迹成为品牌区分',
  'Creative Bloq 页面发布时间为 2026-12-26T16:26:23Z。文章回顾生成式图像进入主流的一年，列出 Prada 手绘动画圣诞广告、Parker 钢笔反 AI 文案登上时代广场、Polaroid 强调胶片不完美、Apple 定格动画广告、Anthropologie 手工定格短片、商家手写道歉帖，以及 Rockstar 称 GTA 6 未使用生成式 AI 等案例。作者认为，当精致画面可以快速生成时，手工投入本身会成为奢侈品牌和游戏作品的区分标记。',
@@ -243,8 +260,8 @@ const empty = m => ({
 
 const REPORT = {
   12: {
-    h1: '设计和代码靠近，<mark>人仍要能停下来改</mark>',
-    lead: '截至 12 月 27 日：Creative Bloq 盘点人手创作胜过 AI 的案例，并回顾 Adobe 的生成式 AI 关闭开关。优设刊出卡兹克谈大睡理论。Figma Agent 已进入 Slack，Framer 插件可在 ChatGPT 里改网站。',
+    h1: 'AI 能出稿之后，<mark>品牌和产品都在补人的判断</mark>',
+    lead: '截至 12 月 28 日：Creative Bloq 称品牌用 AI 做广告已成公关风险，部分品牌转回人手创作。人人都是产品经理讨论智能体作弊时的护栏，以及企业上 AI 前先定交付形态。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
@@ -254,9 +271,9 @@ const REPORT = {
       ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答；人人都是产品经理认为输入法成为跨 App 入口。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。优设拆解象物赋形 AI 将参考图拆成风格、配色、材质组件并连线组合。优设拆解阿里云 AI 活动页通过反向放大选中导航承载角色价值。',
       system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
       visual: 'Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例，手工痕迹成为品牌区分。人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。Creative Bloq 盘点 2026 年最糟的 AI slop 营销。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。',
-      study: 'Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。人人都是产品经理复盘 2026 年退场的 10 款 AI 产品。Smashing 指出 vibe coding 会积累无障碍欠账。人人都是产品经理借 PostHog 6300 万次 MCP 调用案例，探讨软件产品如何应对 Claude 吞噬功能。',
+      study: '人人都是产品经理讨论智能体作弊时要补预算刹车、权限分级、过程透明和交叉验收，并复盘开发产品经理 Skills 时验收要从真实操作入口回查。Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。Smashing 指出 vibe coding 会积累无障碍欠账。',
       tool: '优设介绍配色 Skill color-expert，把色彩空间、配色算法和无障碍资料整理成 AI 可查询的知识库。Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
-      field: 'Creative Bloq 回顾 Adobe 在把生成式 AI 铺进各处之后加上可关闭开关。优设刊出卡兹克谈大睡理论：技术可以等下一代模型，发现问题仍要靠动手。Figma CEO Dylan Field 呼吁警惕前沿 AI 风险。Creative Bloq 复盘 2026 年的趋同设计。优设记录摩根大通设计师改用 AI 做代码原型，淘宝设计团队把 AI 接入审核流程。NN/g 年度最受欢迎 UX 视频榜首聚焦「结果导向设计」。',
+      field: 'Creative Bloq 称 2026 年品牌用 AI 做广告已成公关风险，可口可乐、Apple、Polaroid 等转向人手创作。人人都是产品经理提出企业上 AI 先问交付物、路径和规则是否写清。Creative Bloq 回顾 Adobe 加上生成式 AI 关闭开关。优设刊出卡兹克谈大睡理论。',
     },
   },
   11: {
@@ -304,7 +321,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 27 日已收录 132 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对人手创作、Adobe 关闭开关和 AI slop 营销的复盘。',
+  lead: '截至 12 月 28 日已收录 136 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对人手创作、品牌 AI 广告风险和智能体产品护栏的讨论。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
     ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
@@ -312,5 +329,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-27', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-28', START: '2026-07-01', U, REPORT, ANNUAL };
 })();
