@@ -17,6 +17,7 @@
    2026-12-26 新增 3 条（12-26 发布 1 条、12-25 发布 2 条），均读过原文或报道正文。
    2026-12-27 新增 3 条（均为 12-26 发布），均读过原文。
    2026-12-28 新增 4 条（均为 12-27 发布），均读过原文或报道正文。
+   2026-12-29 新增 5 条（均为 12-28 发布），均读过原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -33,7 +34,27 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-27） ---------- */
+  /* ---------- 12 月（截至 12-28） ---------- */
+  ['12-28', 'uisdc', 'ix', 'media',
+ '优设「细节猎人」拆解小红书年度诗篇：生成式 AI 让年度报告的内容本身也可以按人定制',
+ '优设细节猎人页面元数据 article:published_time 为 2026-12-28 23:01:12。作者写，小红书「年度诗篇」由 AI 助手点点根据搜索、收藏和笔记记录写一首诗，还可以谱曲演唱，并换成说唱、摇滚、民谣等风格。作者认为，过去年度报告多是同一套模板填入用户数据；有了生成式 AI，内容本身也可以量身定制，几亿用户可以各自拥有一份年度作品。',
+ ['优设网 · 细节猎人', 'https://www.uisdc.com/hunter/0221693341.html']],
+  ['12-28', 'cbloq', 'visual', 'media',
+ 'Creative Bloq 转述 Autodesk 对 2027 年 CG、动画与 AI 制片的 7 项判断：编排多模型、信任和连续性成为重点',
+ 'Creative Bloq 页面发布时间为 2026-12-28T10:00:00Z。文章转述 Autodesk 媒体与娱乐首席架构师 Matt Sivertson 的判断：下一步不只是单个模型画出更好的画面，而是让多个模型、工具和工作流在同一制作流程里协作，并保留艺术家的控制。他还认为，信任会成为好莱坞采用 AI 的更大障碍；生成内容需要角色、光线和运动在镜头之间保持连续；独立工作室可能更容易获得观众认可。',
+ ['Creative Bloq', 'https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk']],
+  ['12-28', 'uisdc', 'ix', 'media',
+ '优设拆解 ChatGPT 智能 UI：从预制卡片和直接写 HTML，转向按问题现场拼装组件',
+ '优设网文章元数据 article:published_time 为 2026-12-28 01:46:45。作者回顾 AI 回答形式从 Markdown、预制卡片到直接写 HTML 的变化，并拆解 OpenAI 的智能 UI：模型按问题从组件库挑选零件现场拼装，文字仍用 Markdown，结构用类似 JSX 的写法，交互用 JavaScript。作者认为，设计工作前移到定义组件颗粒度、判断何时出图表或加交互，以及处理回答逐渐长出时的过程状态。',
+ ['优设网', 'https://www.uisdc.com/openai-intelligent-ui']],
+  ['12-28', 'uisdc', 'tool', 'media',
+ '优设介绍开源 Skill NB3 Pixel Character Craft：用动作模板和 Nano Banana 3 生成可导入游戏的像素角色动画',
+ '优设网文章元数据 article:published_time 为 2026-12-28 00:46:42。文章介绍开源 Skill NB3 Pixel Character Craft：自带走路、跑步、跳跃、待机等动作模板，调用 Nano Banana 3 逐帧生图，再自动切分、抠背景、对齐，拼成可导入游戏的透明序列图。作者建议先试跑一个方向确认画风和步态，再批量出其余动作；四方向行走只需生成三个方向，向左一排由工具水平翻转补齐。',
+ ['优设网', 'https://www.uisdc.com/nb3-pixel-character-craft']],
+  ['12-28', 'uisdc', 'field', 'media',
+ '优设刊出张彭彭谈 2027 年设计师出路：设计需求变多，岗位未必增加，差异化要靠沉淀判断',
+ '优设网文章元数据 article:published_time 为 2026-12-28 00:06:44。作者讨论一个反常识现象：AI 把设计成本打下来后，需求理应爆发，但设计岗位却在变少。文章认为，产品经理、交互和前端都在用 AI 接手部分设计执行，企业也可能接受 75 分的结果。作者建议把审美取舍沉淀成可调用的个人规则，并选择游戏、潮玩、时尚、美妆以及出海智能硬件等更愿意为高完成度设计买单的方向。',
+ ['优设网', 'https://www.uisdc.com/designer-business-value']],
   ['12-27', 'woshipm', 'field', 'media',
  '人人都是产品经理提出企业上 AI 先定形态：交付物是什么、路径能否画清、规则是否写清',
  '人人都是产品经理页面日期为 2026-12-27。作者根据多家企业从引入外部交付到推进 AI 原生组织的记录，提出需求进来后先问三件事：最后要交出问答、页面还是系统；步骤能否事先画成工作流，还是必须交给能盯着目标跑的智能体；规则是否已经写清。文章认为，规则未定型时先保留人做触发和判断，AI 只做收集和汇总，等规则写清再交给自动流程。',
@@ -261,19 +282,19 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: 'AI 能出稿之后，<mark>品牌和产品都在补人的判断</mark>',
-    lead: '截至 12 月 28 日：Creative Bloq 称品牌用 AI 做广告已成公关风险，部分品牌转回人手创作。人人都是产品经理讨论智能体作弊时的护栏，以及企业上 AI 前先定交付形态。',
+    lead: '截至 12 月 29 日：优设拆解 ChatGPT 智能 UI，回答界面从预制卡片转向实时生成。优设讨论 2027 年设计师出路。Creative Bloq 转述 Autodesk 对 AI 制片的判断。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
       ['3D 场景先做成能点的一版', '优设实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏，也记录了配合 Blender 复原圆明园的流程。前期方案可以先用简模和模拟数据出一版能点的演示，再决定哪些交互要在开发还原前补上。', ['https://www.uisdc.com/smart-campus-dashboard', 'https://www.uisdc.com/astra-yuanmingyuan-workflow']],
     ],
     sum: {
-      ix: 'Figma Agent 进入 Slack，可在讨论里改设计；十二月更新还可在评论里 @ 它、记住偏好并排队任务。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答；人人都是产品经理认为输入法成为跨 App 入口。优设讨论 AI 产品的摩擦设计，Smashing 提出用户能掌控的 AI 推荐五问。优设拆解象物赋形 AI 将参考图拆成风格、配色、材质组件并连线组合。优设拆解阿里云 AI 活动页通过反向放大选中导航承载角色价值。',
+      ix: '优设拆解 ChatGPT 智能 UI，回答按问题现场拼装组件。优设记录小红书年度诗篇用生成式 AI 按人定制年报内容。Figma Agent 进入 Slack，可在讨论里改设计。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答。',
       system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
-      visual: 'Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例，手工痕迹成为品牌区分。人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。Creative Bloq 盘点 2026 年最糟的 AI slop 营销。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。Lovable 应用可用 Seedream 5.5，视频功能默认改用 Gemini Omni 1.2 Flash。',
+      visual: 'Creative Bloq 转述 Autodesk 对 2027 年 AI 制片的判断，强调多模型编排、信任和镜头连续性。Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例。人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。',
       study: '人人都是产品经理讨论智能体作弊时要补预算刹车、权限分级、过程透明和交叉验收，并复盘开发产品经理 Skills 时验收要从真实操作入口回查。Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。Smashing 指出 vibe coding 会积累无障碍欠账。',
-      tool: '优设介绍配色 Skill color-expert，把色彩空间、配色算法和无障碍资料整理成 AI 可查询的知识库。Lovable 可做原生 iPhone 和 Android 应用，发布前可要求高级安全检查，并接入 Databricks、Holded 等连接器。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
-      field: 'Creative Bloq 称 2026 年品牌用 AI 做广告已成公关风险，可口可乐、Apple、Polaroid 等转向人手创作。人人都是产品经理提出企业上 AI 先问交付物、路径和规则是否写清。Creative Bloq 回顾 Adobe 加上生成式 AI 关闭开关。优设刊出卡兹克谈大睡理论。',
+      tool: '优设介绍开源 Skill NB3 Pixel Character Craft，用动作模板生成可导入游戏的像素角色动画。优设介绍配色 Skill color-expert。Lovable 可做原生 iPhone 和 Android 应用。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
+      field: '优设讨论 2027 年设计师出路：需求变多，岗位未必增加。Creative Bloq 称 2026 年品牌用 AI 做广告已成公关风险。人人都是产品经理提出企业上 AI 先问交付物、路径和规则是否写清。Creative Bloq 回顾 Adobe 加上生成式 AI 关闭开关。',
     },
   },
   11: {
@@ -321,7 +342,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 28 日已收录 136 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、用代码做 3D 与动画，以及年终对人手创作、品牌 AI 广告风险和智能体产品护栏的讨论。',
+  lead: '截至 12 月 29 日已收录 141 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、智能 UI 与年报定制，以及年终对人手创作、品牌 AI 广告风险和设计师分工的讨论。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
     ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
@@ -329,5 +350,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-28', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-29', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

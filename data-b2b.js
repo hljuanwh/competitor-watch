@@ -18,6 +18,7 @@
    2026-12-24 再新增 2 条（均为 12-24 发布），均读过报道正文。
    2026-12-26 新增 1 条（12-25 发布），读过报道正文。
    2026-12-28 新增 4 条（均为 12-27 发布），均读过报道正文。
+   2026-12-29 新增 2 条（均为 12-28 发布），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -35,7 +36,15 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-27） ---------- */
+  /* ---------- 12 月（截至 12-28） ---------- */
+  ['12-28', 'wecom', 'entry', 'media',
+ '腾讯 WorkBuddy Code 小程序上线：打开微信即可连上自己的电脑，在手机上派活、审批和看 Diff',
+ 'IT之家页面时间为 2026/12/28 15:32:41。腾讯 WorkBuddy Code（原 CodeBuddy）官方当天宣布小程序上线，扫码绑定一次后，打开微信就能连上自己的电脑。手机端负责发起任务、补充上下文与追加指令，桌面 IDE 负责执行；卡在权限确认、Plan 评审或 Agent 追问时，可在手机上当场决策。支持查看多台电脑状态与历史任务、审批放行、查看源码与 Diff，以及语音、图片和文件输入。',
+ ['IT之家', 'https://www.ithome.com/1/048/475.htm']],
+  ['12-28', 'claude', 'govern', 'media',
+ 'Anthropic 工程师确认 Claude Desktop 隐藏设备检测模块为反滥用测试，目前已关闭',
+ 'IT之家页面时间为 2026/12/28 14:39:58。针对社区曝光的 Claude Desktop 隐藏设备检测模块「Umber Finch」，Anthropic 旗下 Claude Code 团队工程师 Addy Osmani 在 X 回应称，这是对部分账号进行的反滥用测试，用于识别账号农场和违规转售访问权限，没有读取聊天记录，测试已经关闭。报道写，研究人员在 Windows 客户端中发现加密文件 umber-finch.bin，离线测试中模块会查询硬件标识、TPM、代理和调试工具等信息；Anthropic 尚未公开具体上报了哪些数据。',
+ ['IT之家', 'https://www.ithome.com/1/048/431.htm']],
   ['12-27', 'm365', 'govern', 'media',
  'Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络',
  'IT之家页面时间为 2026/12/27 18:21:40，援引 Windows Latest 当日报道。微软 Windows 负责人帕万·达武卢里表示，现有安全措施面向用户打开应用的模式，而 AI 智能体可持续运行数小时并自行写代码，原有架构并非为其设计。微软已于 10 月 7 日在 Windows 11 推出开源的微软执行容器（MXC），由开发者或 IT 管理员预先设定智能体可访问的文件和网络地址，系统强制执行，防止智能体自行扩大权限。报道称 OpenAI 已在 Codex 中默认启用 MXC，Meta 已在数万台 Windows 设备上运行，Anthropic 也在基于 MXC 开发。',
@@ -206,12 +215,12 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，办公 Agent 开始<mark>接上行业应用和统一存储</mark>',
-    lead: '截至 12 月 28 日：腾讯网盘开始发放内测名额，作为 WorkBuddy 的 Agent 存储。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公。Windows 负责人称智能体成为新用户，微软用执行容器限制其权限。',
+    lead: '截至 12 月 29 日：WorkBuddy Code 小程序上线，微信里可连电脑派活和审批。Anthropic 关闭 Claude Desktop 隐藏设备检测测试。腾讯网盘开始内测，作为 WorkBuddy 的 Agent 存储。',
     sum: {
       agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付。',
-      entry: '豆包工作升级「工作台」，新增可视化操作面板。腾讯 WorkBuddy 接入混元 Hy4.1 flash，自动电脑操作能力正式上线。Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一对话。微软表示传统 Office 不会被取代。',
+      entry: 'WorkBuddy Code 小程序上线，打开微信即可连上自己的电脑派活和审批。豆包工作升级「工作台」，新增可视化操作面板。腾讯 WorkBuddy 接入混元 Hy4.1 flash。Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。',
       connect: '腾讯网盘开始发放内测名额，作为 WorkBuddy 的 Agent 存储，并连接腾讯文档等。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，易方达基金入驻千问办公。Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。',
-      govern: 'Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。Gemini for business 进入 Business 套餐，已有账号须管理员启用。',
+      govern: 'Anthropic 确认 Claude Desktop 隐藏设备检测模块为反滥用测试，目前已关闭。Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。',
       price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。WorkBuddy 接入 Hy4.1 flash，限时免费至 2027 年 1 月 31 日。',
       know: 'ChatGPT Dots 在 macOS 上线实时会议纪要。Gemini Notebook 新增漫画生成。Claude Data 认证查询和实时共享正式可用。Work IQ 内容理解在 Copilot Studio 开放预览。Notion 推出 Notetaker。',
     },
@@ -272,5 +281,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-28', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-29', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();

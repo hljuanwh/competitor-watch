@@ -23,6 +23,7 @@
    2026-12-26 新增 5 条（12-26 发布 1 条、12-25 发布 4 条），均读过报道正文。
    2026-12-27 新增 6 条（均为 12-26 发布），均读过官方原文或报道正文。
    2026-12-28 新增 9 条（12-28 发布 2 条、12-27 发布 7 条），均读过官方原文或报道正文。
+   2026-12-29 新增 7 条（12-29 发布 1 条、12-28 发布 6 条），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -33,7 +34,35 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-28） ---------- */
+  /* ---------- 12 月（截至 12-29） ---------- */
+  ['12-29', 'openai', 'feature', 'media',
+ 'OpenAI 为 Codex Cloud 新增 iPhone 和 iPad 应用实时预览，付费用户可在手机上边聊边做 App',
+ 'IT之家页面时间为 2026/12/29 7:07:48。OpenAI 开发者团队当天在 X 宣布，Codex Cloud 新增 iPhone 和 iPad 应用程序实时预览，用户可在 iPhone 上通过自然语言开发 iOS 应用，无需配置 Xcode，已向 ChatGPT Plus、Pro 和 Business 订阅用户开放。预览窗口可显示在聊天界面旁边。OpenAI 称该功能在浏览器运行，支持 SwiftUI 的部分功能；完成原生应用构建、签名和安装仍需运行 Xcode 的 Mac。',
+ ['IT之家', 'https://www.ithome.com/1/048/818.htm']],
+  ['12-28', 'tencent', 'model', 'media',
+ '腾讯混元发布物理世界智能体 Hypa，并基于 Hy4 训练面向机器人操作的 Hy4-Hypa',
+ 'IT之家页面时间为 2026/12/28 22:47:01。腾讯混元当天公布物理世界智能体研究成果 Hypa，探索把通用 AI 智能体从数字世界拓展到物理世界，并基于 Hy4 基座训练 Hy4-Hypa。Hypa 复用 Claude Code、Codex 等编程智能体运行框架，通过 /spec、/status、/observe、/act、/finish 五个接口操控机器人。报道援引测试称，在 RoboDojo 和 RoboTwin 2.0 上，Hy4-Hypa 平均任务成功率从 Hy4 的 34.0% 升至 64.7%。',
+ ['IT之家', 'https://www.ithome.com/1/048/787.htm']],
+  ['12-28', 'openai', 'money', 'media',
+ '《金融时报》：OpenAI 投资者认为公司须大幅提高营收，才能支撑超万亿美元潜在估值',
+ 'IT之家页面时间为 2026/12/28 22:25:36，援引《金融时报》当地时间 12 月 28 日报道。多名 OpenAI 投资者表示，若公司希望明年以超过 1 万亿美元估值上市，就必须削减成本，并证明能把庞大用户群转化为收入。知情人士称，年化营收今夏达到 500 亿美元后增速放缓，第四季度未达内部目标；本轮融资寻求 1.25 万亿美元估值。报道还写，OpenAI 计划明年通过定制模型、广告和自研芯片增加收入，上季度消耗 135 亿美元现金。',
+ ['IT之家', 'https://www.ithome.com/1/048/782.htm']],
+  ['12-28', 'other', 'trend', 'media',
+ '英伟达研究员透露公司正研发约 2 万亿参数的旗舰级 Nemotron 模型，预计 2027 年发布',
+ 'IT之家页面时间为 2026/12/28 22:07:19。英伟达预训练研究员乔治·格里戈列夫在采访中透露，公司正在研发旗舰级 Nemotron 模型，预计明年晚些时候推出。该模型总参数约 2 万亿，每次激活约 1000 亿，采用稀疏混合专家架构，并针对 Vera Rubin 平台调优推理速度。截至报道时，官方尚未公布完整基准、型号或确切上线日期。',
+ ['IT之家', 'https://www.ithome.com/1/048/780.htm']],
+  ['12-28', 'kimi', 'feature', 'media',
+ 'Kimi K3.2 Flash 模型 API 上线开放平台，支持 5 档推理强度',
+ '财联社页面时间为 2026年12月28日 21:58:42。据 Kimi 开放平台消息，Kimi K3.2 Flash 模型 API 正式上线 platform.kimi.com。API 支持 low、medium、high、xhigh 和 max 五档推理强度。模型每百万 token 输入 2 元、输出 8 元，命中缓存的输入 0.04 元。',
+ ['财联社', 'https://www.cls.cn/detail/2574909']],
+  ['12-28', 'anthropic', 'event', 'media',
+ 'Anthropic 工程师确认 Claude Desktop 隐藏设备检测模块为反滥用测试，目前已关闭',
+ 'IT之家页面时间为 2026/12/28 14:39:58。针对社区曝光的 Claude Desktop 隐藏设备检测模块「Umber Finch」，Anthropic 工程师 Addy Osmani 回应称，这是对部分账号进行的反滥用测试，用于识别账号农场和违规转售访问权限，没有读取聊天记录，测试已经关闭。报道写，研究人员在 Windows 客户端中发现加密文件，离线测试中模块会查询硬件标识、TPM、代理和调试工具等信息。',
+ ['IT之家', 'https://www.ithome.com/1/048/431.htm']],
+  ['12-28', 'other', 'event', 'media',
+ '《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，共 6 章 81 条',
+ 'IT之家页面时间为 2026/12/28 10:34:46，援引央视新闻。报道写，《中华人民共和国人工智能法（草案）》12 月 28 日提请十四届全国人大常委会第二十六次会议初次审议。草案从人工智能发展、治理和国际合作等方面作出规定，共 6 章 81 条，包括建立分级分类治理机制、提出伦理准则和安全治理一般规定，并对关键人工智能的治理作出特别规定。',
+ ['IT之家', 'https://www.ithome.com/1/048/329.htm']],
   ['12-28', 'other', 'trend', 'media',
  '微软 CEO 纳德拉把当前 AI 热潮比作文艺复兴，并表示不确定这项技术能否让人们过上更好的生活',
  'IT之家页面时间为 2026/12/28 7:25:07。微软首席执行官萨提亚·纳德拉前一日在 X 发表长文，援引作家艾达·帕尔默 2025 年著作《创造文艺复兴：黄金时代的迷思》，称文艺复兴对当时的人未必是黄金时代。他写道，尽管规模定律看起来让人们有了超能力，但他有时会想，这项技术究竟能否真正让人们过上更好的生活；并表示人类的雄心不能只是创造出令人惊叹的事物，更应改善当下人们的生活。',
@@ -336,14 +365,14 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，模型能力之外，<mark>安全和验证也被摆上台面</mark>',
-    lead: '截至 12 月 28 日：Google 为 Gemini 加上密码分析防护。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。Antigravity 可把应用部署到 Cloud Run。Mistral 通知客户部分 Vibe 沙盒遭入侵。',
+    lead: '截至 12 月 29 日：人工智能法草案提请审议。OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览。Kimi K3.2 Flash API 上线。腾讯混元发布物理世界智能体 Hypa。',
     sum: {
-      model: 'OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和网络安全模型 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium、Helium for cyber、Live 1 与 Duplex 1；腾讯混元正式发布并开源 Hy4.1 flash，月之暗面发布 Kimi K3.2 Flash，DeepSeek 更新至 V4.1-Flash-1214。蚂蚁百灵开源 Ling-3.3-flash。',
+      model: '腾讯混元发布物理世界智能体 Hypa，并训练 Hy4-Hypa。OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium；月之暗面发布 Kimi K3.2 Flash。蚂蚁百灵开源 Ling-3.3-flash。',
       product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'Antigravity 开放云端部署，远程 Agent 可把应用发布到 Google Cloud。DeepSeek Harness 发布 0.4.0 候选版。ChatGPT 和 Codex 可用文字生成立体声音频。Claude 推出 3D Builds 测试版。',
-      trend: 'OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。马斯克称 Grok 4.8 多项基准已超过 Gemini Neon。韩国「全民 AI」上线后频出常识错误并整改。纳德拉表示不确定 AI 能否让人们过上更好的生活。Science 研究显示，聊天机器人遇用户坚持时常放弃安全医疗建议。',
-      money: 'Anthropic 市值首次突破 2 万亿美元。《金融时报》称 OpenAI 面临更严苛的融资条件。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: 'Google DeepMind 为 Gemini 推出密码分析防护。Mistral 通知客户部分 Vibe 沙盒遭未授权访问。Meta 版权诉讼案法庭文件解封。欧盟推动由 Domyn 牵头的开源前沿模型。声湃、蚂蚁 inclusionAI 等限制 Anthropic 获取资源。',
+      feature: 'OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览。Kimi K3.2 Flash API 上线开放平台。Antigravity 开放云端部署。DeepSeek Harness 发布 0.4.0 候选版。ChatGPT 和 Codex 可用文字生成立体声音频。',
+      trend: '英伟达研究员称正研发约 2 万亿参数的旗舰 Nemotron。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。马斯克称 Grok 4.8 多项基准已超过 Gemini Neon。纳德拉表示不确定 AI 能否让人们过上更好的生活。',
+      money: '《金融时报》称 OpenAI 投资者要求公司提高营收，以支撑超万亿美元潜在估值。Anthropic 市值首次突破 2 万亿美元。汤臣倍健以 7000 万元认购月之暗面股份。',
+      event: '人工智能法草案提请全国人大常委会初次审议。Anthropic 关闭 Claude Desktop 隐藏设备检测测试。Google 为 Gemini 推出密码分析防护。Mistral 通知客户部分 Vibe 沙盒遭未授权访问。',
     },
   },
   11: {
@@ -401,5 +430,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-28', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-29', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
