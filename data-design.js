@@ -18,6 +18,7 @@
    2026-12-27 新增 3 条（均为 12-26 发布），均读过原文。
    2026-12-28 新增 4 条（均为 12-27 发布），均读过原文或报道正文。
    2026-12-29 新增 5 条（均为 12-28 发布），均读过原文或报道正文。
+   2026-12-30 新增 5 条（12-30 发布 3 条、12-29 发布 2 条），均读过原文。
 */
 (window.CW_SPACES = window.CW_SPACES || {})['ai-design'] = (function () {
 const FIGJ = ['Figma 博客', 'https://www.figma.com/blog/introducing-figma-agent-in-figjam-and-slides/'];
@@ -34,7 +35,27 @@ const NNL  = ['NN/g', 'https://www.nngroup.com/articles/research-in-the-loop/'];
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
 
-  /* ---------- 12 月（截至 12-28） ---------- */
+  /* ---------- 12 月（截至 12-30） ---------- */
+  ['12-30', 'uisdc', 'system', 'media',
+ '优设介绍 RicoUI Blocks：用 GPT 做的开源 React 动效组件库，含 16 个组件和 Dither Pop 风格规范',
+ '优设网文章元数据 article:published_time 为 2026-12-30 01:35:24。作者 Ricoui 写，自己用 GPT 做并开源了风格化动态 React 组件库 RicoUI Blocks，v1.0 共 16 个组件，基于 React 和 Tailwind CSS，可复制源码或通过 shadcn CLI 引入。组件包括 Dither Pop 网点波普系列、ASCII 风格、放大镜拖拽、涟漪背景和加载动效。作者还开源了 Dither Pop 风格规范和视觉提示词，方便 Agent 按同一套描边、网点和光影规则继续做组件。',
+ ['优设网', 'https://www.uisdc.com/ricoui-motion-blocks']],
+  ['12-30', 'uisdc', 'tool', 'media',
+ '优设介绍 DesignPod：用三个 LoRA 按构图、光影和排版拆解海报，让 AI 跨行业找参考图',
+ '优设网文章元数据 article:published_time 为 2026-12-30 00:40:23。作者贝塞尔砍刀写，AI 生图现在更耗时的是找参考：拆开参考容易拼成四不像，整张参考又容易被看出同款。他在 DesignPod 里用三个 LoRA 做自动洗图：先按审美筛掉丑图，再去掉商品和旧文字，只留构图、光影、色板和排版，并给每张图做视觉指纹。找图时先定 Brief，再从候选里选出一张，按保留、微调和替换分层写提示词。作者称已把数万张处理后的海报放到开源项目 DesignPod。',
+ ['优设网', 'https://www.uisdc.com/poster-aesthetic-analysis']],
+  ['12-30', 'uisdc', 'tool', 'media',
+ '优设记录用 Vibe Coding 和嘉立创 EDA CLI 做硬件：说话描述需求，由 Agent 画电路板并先在网页里试玩',
+ '优设网文章元数据 article:published_time 为 2026-12-30 00:02:39。作者花叔写，自己不会画电路，但嘉立创 EDA 开放 CLI 后，可以把需求交给 Claude Code、Codex 等 Agent，由它选元件、画原理图、连线并导出制板文件。流程是先安装嘉立创 EDA 和两个 Skill，再说清硬件放在哪、怎么用、要看到什么，画完后先在网页里按一遍，再下单。作者用这套做法做了 Agent 状态灯板，也把名画做成电路板。',
+ ['优设网', 'https://www.uisdc.com/vibe-coding-hardware']],
+  ['12-29', 'uisdc', 'tool', 'media',
+ '优设介绍谷歌开源的 deep-research 和 research-visuals：先核验资料，再按内容类型配图，避免默认模板感',
+ '优设网文章元数据 article:published_time 为 2026-12-29 01:58:38。文章介绍 Google Gemini 团队在 GitHub 开源的 google-gemini/demolab。deep-research 负责检索和核验一手信源；research-visuals 按内容分流，生图模型只出无字画面，文字和引线交给 HTML/SVG，表格仍用表格。作者援引仓库说明称，在 40 个主题、80 场盲测中，这套图文报告对比 deep-research 加 Mermaid 图表取得 78 胜 2 负。用户只要纯文字时，可以不配图。',
+ ['优设网', 'https://www.uisdc.com/gemini-deep-research-skill']],
+  ['12-29', 'uisdc', 'visual', 'media',
+ '优设刊出数字生命卡兹克谈 2027 年 AI 影视：原生生成、实拍加三维再渲染、传统流程用 AI 加速三条路',
+ '优设网文章元数据 article:published_time 为 2026-12-29 01:02:49。作者把 2027 年 AI 影视分成三条路：直接用视频模型生成镜头的 AI 原生影视，门槛低但难保证同一场戏的空间一致；真人表演和三维场景负责可控性、再由视频模型做后期渲染的 AI 融合影视；以及重工业制作里仍用实拍和三维渲染、让 AI 加速概念和资产的 AI 辅助影视。作者以导演韦正的新剧流程为例，说明三维空间可以让机位和表演分开调整。',
+ ['优设网', 'https://www.uisdc.com/ai-filmmaking-futures']],
   ['12-28', 'uisdc', 'ix', 'media',
  '优设「细节猎人」拆解小红书年度诗篇：生成式 AI 让年度报告的内容本身也可以按人定制',
  '优设细节猎人页面元数据 article:published_time 为 2026-12-28 23:01:12。作者写，小红书「年度诗篇」由 AI 助手点点根据搜索、收藏和笔记记录写一首诗，还可以谱曲演唱，并换成说唱、摇滚、民谣等风格。作者认为，过去年度报告多是同一套模板填入用户数据；有了生成式 AI，内容本身也可以量身定制，几亿用户可以各自拥有一份年度作品。',
@@ -282,7 +303,7 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: 'AI 能出稿之后，<mark>品牌和产品都在补人的判断</mark>',
-    lead: '截至 12 月 29 日：优设拆解 ChatGPT 智能 UI，回答界面从预制卡片转向实时生成。优设讨论 2027 年设计师出路。Creative Bloq 转述 Autodesk 对 AI 制片的判断。',
+    lead: '截至 12 月 30 日：优设介绍开源动效组件库，以及按审美拆解海报、让 AI 找参考图。优设记录用对话做硬件，并介绍谷歌开源的减法配图 Skill。优设也讨论了 2027 年 AI 影视的三条路径。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
@@ -291,10 +312,11 @@ const REPORT = {
     sum: {
       ix: '优设拆解 ChatGPT 智能 UI，回答按问题现场拼装组件。优设记录小红书年度诗篇用生成式 AI 按人定制年报内容。Figma Agent 进入 Slack，可在讨论里改设计。Framer 插件进入 ChatGPT 和 Codex。优设讨论把 AI 长期记忆反过来呈现给用户，也记录 ChatGPT 在补充资料后替换旧回答。',
       system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
-      visual: 'Creative Bloq 转述 Autodesk 对 2027 年 AI 制片的判断，强调多模型编排、信任和镜头连续性。Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例。人人都是产品经理拆解 AI 视频去「AI 味」的 8 个真实感方向。优设记录 Fotor 先用视频模型生成画面，再用代码叠加 MG 动画。',
-      study: '人人都是产品经理讨论智能体作弊时要补预算刹车、权限分级、过程透明和交叉验收，并复盘开发产品经理 Skills 时验收要从真实操作入口回查。Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。Smashing 指出 vibe coding 会积累无障碍欠账。',
-      tool: '优设介绍开源 Skill NB3 Pixel Character Craft，用动作模板生成可导入游戏的像素角色动画。优设介绍配色 Skill color-expert。Lovable 可做原生 iPhone 和 Android 应用。Figma Specs 可加视频和代码图层。Linear 在 Orbit 推出 Workbench、Linear Code 等。',
-      field: '优设讨论 2027 年设计师出路：需求变多，岗位未必增加。Creative Bloq 称 2026 年品牌用 AI 做广告已成公关风险。人人都是产品经理提出企业上 AI 先问交付物、路径和规则是否写清。Creative Bloq 回顾 Adobe 加上生成式 AI 关闭开关。',
+      visual: '优设讨论 2027 年 AI 影视的三条路径，包括原生生成、实拍加三维再渲染，以及传统流程用 AI 加速。Creative Bloq 转述 Autodesk 对 2027 年 AI 制片的判断。Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例。',
+      study: '人人都是产品经理讨论智能体作弊时要补预算刹车、权限分级、过程透明和交叉验收，并复盘开发产品经理 Skills 时验收要从真实操作入口回查。Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。',
+      tool: '优设介绍按审美拆解海报、让 AI 跨行业找参考图，也记录用 Vibe Coding 做硬件。优设介绍谷歌开源的减法配图 Skill，以及像素角色动画 Skill。Lovable 可做原生手机应用。',
+      system: '优设介绍用 GPT 做的开源动效组件库 RicoUI Blocks，并附上 Dither Pop 风格规范。Figma 设计系统指南可让 Agent 或 MCP 批量维护。Framer 推出工作区技能。',
+      field: '优设讨论 2027 年设计师出路：需求变多，岗位未必增加。Creative Bloq 称 2026 年品牌用 AI 做广告已成公关风险。人人都是产品经理提出企业上 AI 先问交付物、路径和规则是否写清。',
     },
   },
   11: {
@@ -342,7 +364,7 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 29 日已收录 141 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、智能 UI 与年报定制，以及年终对人手创作、品牌 AI 广告风险和设计师分工的讨论。',
+  lead: '截至 12 月 30 日已收录 146 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、智能 UI 与年报定制，以及找参考图、配图 Skill 和 AI 影视路径的讨论。',
   takeaways: [
     ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
     ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
@@ -350,5 +372,5 @@ const ANNUAL = {
   ],
 };
 
-return { NOW: '2026-12-29', START: '2026-07-01', U, REPORT, ANNUAL };
+return { NOW: '2026-12-30', START: '2026-07-01', U, REPORT, ANNUAL };
 })();

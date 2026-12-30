@@ -18,6 +18,7 @@
    2026-12-24 再新增 1 条（12-24 发布），读过报道正文。
    2026-12-27 新增 1 条（12-26 发布），读过报道正文。
    2026-12-29 新增 1 条（12-28 发布），读过报道正文。
+   2026-12-30 没有检索到可核验的新条目。
 */
 window.CW_DATA = (function () {
 const GWU7 = ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/2026/07'];
@@ -167,7 +168,7 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，AI 开始<mark>交出可改的文档</mark>',
-    lead: '截至 12 月 29 日：WPS Comate 通过智能体国标符合性测试。微软预告 PowerPoint 可用 Copilot 把幻灯片做成带旁白视频。Copilot 已接入 Claude 5.6；WPS 灵犀可交付可编辑文档。Claude Sheets 正式可用。',
+    lead: '截至 12 月 30 日：WPS Comate 通过智能体国标符合性测试。微软预告 PowerPoint 可用 Copilot 把幻灯片做成带旁白视频。Copilot 已接入 Claude 5.6；WPS 灵犀可交付可编辑文档。Claude Sheets 正式可用。',
     sum: {
       agent: 'WPS Comate 通过 GB/Z 242-2026 智能体国标符合性测试。WPS 灵犀 2.0 独立客户端上线，可交付可编辑文档。IDC 评估其 PPT 类 Agent 能力以 4.1 分居参评产品首位。Gemini agent 和 minis 进入 Workspace；Gemini for business 进入 Business 套餐。',
       deck: 'Claude Sheets、Whiteboards 和 Motion 正式可用。Google Vids 配音新增 186 种地区声音；Gemini in Slides 可一句话改整份演示。Notion 自定义块进入测试。',
@@ -236,7 +237,7 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-29', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-30', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

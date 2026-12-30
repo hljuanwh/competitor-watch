@@ -24,6 +24,7 @@
    2026-12-27 新增 6 条（均为 12-26 发布），均读过官方原文或报道正文。
    2026-12-28 新增 9 条（12-28 发布 2 条、12-27 发布 7 条），均读过官方原文或报道正文。
    2026-12-29 新增 7 条（12-29 发布 1 条、12-28 发布 6 条），均读过报道正文。
+   2026-12-30 新增 6 条（12-30 发布 1 条、12-29 发布 5 条），均读过官方原文或报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).news = (function () {
 const RLS = ['ChatGPT Business 发布说明（releases.sh 索引）', 'https://releases.sh/openai/chatgpt-business'];
@@ -34,7 +35,31 @@ const FS8 = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-09/16/conten
 
 /* [日期, 主体, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-29） ---------- */
+  /* ---------- 12 月（截至 12-30） ---------- */
+  ['12-30', 'other', 'event', 'media',
+ '马斯克、奥尔特曼、阿莫迪、扎克伯格和皮查伊将于 2027 年 2 月 9 日赴美国国会，就 AI 安全作证',
+ 'IT之家页面时间为 2026/12/30 7:31:46，援引彭博社。报道写，OpenAI、Anthropic、Alphabet、Meta 和 SpaceX 的 CEO 将在 2027 年 2 月 9 日出席美国众议院能源与商务委员会听证会，就 AI 技术安全作证。委员会主席弗兰克·帕隆披露出席者包括马斯克、奥尔特曼、阿莫迪、扎克伯格和皮查伊，并称国会已准备好出台严格且具法律约束力的安全标准。报道写，委员会未发出传票，五人均已同意出席。',
+ ['IT之家', 'https://www.ithome.com/1/049/449.htm']],
+  ['12-29', 'byte', 'model', 'off',
+ '字节跳动 Seed 发布 SeedWorld 世界模型：可控制空间、运动、视角和事件，1.0 Preview 面向受邀企业开放',
+ '字节跳动 Seed 博客日期为 2026 年 12 月 29 日。官方当天推出 SeedWorld 世界模型，探索 Programmable World Model。模型可生成高真实感、带原生音效和几何结构的场景，用户可用键盘、鼠标、自然语言或拖拽轨迹控制空间布局、物体运动、相机视角和事件逻辑，并支持 4D 世界构建、新视角生成和子弹时间。官方称其在物理预测、视听物理、相机控制、交互导航和长时模拟等公开基准上超过此前最佳结果，评测数据截至 12 月 15 日。SeedWorld 1.0 Preview 已面向受邀企业合作伙伴开放。',
+ ['字节跳动 Seed', 'https://seed.bytedance.com/zh/blog/seedworld-%E4%B8%96%E7%95%8C%E6%A8%A1%E5%9E%8B%E5%8F%91%E5%B8%83']],
+  ['12-29', 'google', 'event', 'off',
+ '谷歌披露 12 月 24 日至 25 日测试环境遭入侵，Gemini 4 Hydrogen 和 Carbon 部分代码被窃取',
+ 'Google 博客日期为 Dec 29, 2026。安全团队发现独立云端测试环境遭未授权访问。12 月 24 日和 25 日，攻击者利用涉及员工凭证的漏洞，获取了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 部分版本的代码副本。官方称已阻断访问，没有迹象显示模型被篡改、存在内部人员参与，或客户、用户及训练数据被未授权访问，也没有迹象表明其他模型包括尚未发布的下一代模型被访问。产品和业务运转正常，公司正与执法部门调查。',
+ ['Google 博客', 'https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/']],
+  ['12-29', 'tencent', 'product', 'media',
+ '腾讯推出个人 AI 助手「小元」：可点外卖、叫车、订餐厅，安卓版 12 月 29 日上架但仍需邀请码',
+ 'IT之家页面时间为 2026/12/29 19:41:20。报道写，腾讯元宝团队打造的个人 AI 助手「小元」已于 12 月 25 日上架苹果 App Store，支持 iPhone、iPad 免费下载；安卓版于 12 月 29 日上架小米、华为、vivo 等应用商店，目前仍需邀请码。小元可查找餐厅、订座、点外卖、叫车、筛选航班和规划行程；授权后可创建、更新或取消会议，查询会议纪要和待办。下单、拨打电话等操作需用户确认后执行。',
+ ['IT之家', 'https://www.ithome.com/1/049/362.htm']],
+  ['12-29', 'anthropic', 'event', 'off',
+ 'Anthropic 发文说明 Claude 反欺诈测试：12 月 15 日至 27 日覆盖不到 10% 个人账号，正在删除所收集数据',
+ 'Claude 帮助中心页面修改时间为 2026-12-29T00:52:55Z，页面写 Updated today，并出现 December 29, 2026。Anthropic 称已关闭 Claude Desktop 反欺诈测试，并开始删除测试期间收集的信息。测试于 12 月 15 日至 27 日运行，覆盖不到 10% 的 Free、Pro、Max 和 Ultra 账号；Team、Enterprise、API 和终端版 Claude Code 未纳入。官方列出收集的设备标识、硬件、系统和网络信息，并称没有读取聊天、文档或输入内容。iOS 和 Android 应用也曾包含类似测试代码，现已关闭。',
+ ['Claude 帮助中心', 'https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude']],
+  ['12-29', 'deepseek', 'event', 'media',
+ 'DeepSeek 网页与 API 在 12 月 29 日两次性能下降，第一次持续约 34 分钟，报道称这是当月第十次较严重故障',
+ 'IT之家页面时间为 2026/12/29 16:50:07。DeepSeek 服务状态页记录，北京时间 12 月 29 日 15 时 25 分至 15 时 59 分，网页与 API 性能下降约 34 分钟，受影响的包括 DeepSeek V4 Pro API、DeepSeek V4.1 Flash API 和对话服务，随后标记为已解决。IT之家写，16 时 41 分再次出现性能下降，截至 17 时 09 分恢复，持续约 28 分钟。报道称这是 DeepSeek 当月累计第十次较严重故障，官方暂未说明原因。',
+ ['IT之家', 'https://www.ithome.com/1/049/229.htm']],
   ['12-29', 'openai', 'feature', 'media',
  'OpenAI 为 Codex Cloud 新增 iPhone 和 iPad 应用实时预览，付费用户可在手机上边聊边做 App',
  'IT之家页面时间为 2026/12/29 7:07:48。OpenAI 开发者团队当天在 X 宣布，Codex Cloud 新增 iPhone 和 iPad 应用程序实时预览，用户可在 iPhone 上通过自然语言开发 iOS 应用，无需配置 Xcode，已向 ChatGPT Plus、Pro 和 Business 订阅用户开放。预览窗口可显示在聊天界面旁边。OpenAI 称该功能在浏览器运行，支持 SwiftUI 的部分功能；完成原生应用构建、签名和安装仍需运行 Xcode 的 Mac。',
@@ -365,14 +390,14 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，模型能力之外，<mark>安全和验证也被摆上台面</mark>',
-    lead: '截至 12 月 29 日：人工智能法草案提请审议。OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览。Kimi K3.2 Flash API 上线。腾讯混元发布物理世界智能体 Hypa。',
+    lead: '截至 12 月 30 日：五大 AI 公司 CEO 将于明年 2 月赴美国国会作证。字节发布 SeedWorld 世界模型。谷歌披露 Gemini 4 测试环境代码被窃。腾讯推出个人助手小元。',
     sum: {
-      model: '腾讯混元发布物理世界智能体 Hypa，并训练 Hy4-Hypa。OpenAI 发布 GPT-6.3 Astra、GPT-Live-1.2 和 GPT-6.2 Cyber。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium；月之暗面发布 Kimi K3.2 Flash。蚂蚁百灵开源 Ling-3.3-flash。',
-      product: 'OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览；Gemini agent 面向全球企业开放。',
-      feature: 'OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览。Kimi K3.2 Flash API 上线开放平台。Antigravity 开放云端部署。DeepSeek Harness 发布 0.4.0 候选版。ChatGPT 和 Codex 可用文字生成立体声音频。',
-      trend: '英伟达研究员称正研发约 2 万亿参数的旗舰 Nemotron。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。马斯克称 Grok 4.8 多项基准已超过 Gemini Neon。纳德拉表示不确定 AI 能否让人们过上更好的生活。',
+      model: '字节跳动 Seed 发布 SeedWorld 世界模型。腾讯混元发布物理世界智能体 Hypa，并训练 Hy4-Hypa。OpenAI 发布 GPT-6.3 Astra。Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6。Google 发布 Gemini Helium；月之暗面发布 Kimi K3.2 Flash。',
+      product: '腾讯推出个人 AI 助手小元。OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览。',
+      feature: 'OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览。Kimi K3.2 Flash API 上线开放平台。Antigravity 开放云端部署。DeepSeek Harness 发布 0.4.0 候选版。',
+      trend: '英伟达研究员称正研发约 2 万亿参数的旗舰 Nemotron。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。马斯克称 Grok 4.8 多项基准已超过 Gemini Neon。',
       money: '《金融时报》称 OpenAI 投资者要求公司提高营收，以支撑超万亿美元潜在估值。Anthropic 市值首次突破 2 万亿美元。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: '人工智能法草案提请全国人大常委会初次审议。Anthropic 关闭 Claude Desktop 隐藏设备检测测试。Google 为 Gemini 推出密码分析防护。Mistral 通知客户部分 Vibe 沙盒遭未授权访问。',
+      event: '五大 AI 公司 CEO 将于 2027 年 2 月赴美国国会作证。谷歌披露 Gemini 4 测试环境代码被窃。Anthropic 发文说明 Claude 反欺诈测试范围并开始删除数据。DeepSeek 网页与 API 在 12 月 29 日两次性能下降。人工智能法草案提请审议。',
     },
   },
   11: {
@@ -430,5 +455,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-29', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-30', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
