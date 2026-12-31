@@ -238,7 +238,25 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+const ANNUAL = {
+  h1: '2026 年度报告，AI 从住进原文件<mark>到交出能接着改的文档</mark>',
+  lead: '2026 年 7 月至 12 月共收录 99 条云文档动态。7 月，AI 开始住进原文件，处理评论、配图和品牌素材。8 月，重点转到改动看得见、改得回。9 月，Claude Docs 和 ChatGPT Pages 让 AI 厂商开始自己做文档。10 月，人和 Agent 开始改同一份文件。11 月，Claude 可以把产物安装成桌面应用。12 月，WPS 灵犀 2.0 可直接交付可编辑的文档、表格和 PPT，Gemini agent 进入 Workspace，在 Docs 评论里 @ 它就能改稿。',
+  takeaways: [
+    ['AI 进入原文件，修改也要看得见', '7 月 Google Docs 的 Gemini 能处理评论和配图，ChatGPT 以侧栏进入 PowerPoint。8 月 Word 只高亮 Copilot 改过的词，Excel 能区分人和 AI 的修改并能撤回，Notion Agent 改为逐条提建议、由人批准。'],
+    ['人和 Agent 开始改同一份文件', '10 月腾讯文档重做编辑器，让 Agent 直接读写文档并与人同步修改；微软推出可多人实时共编的 Copilot Workspaces。12 月 Gemini agent 进入 Workspace，在 Docs 评论里 @ 它就能改稿。'],
+    ['交出的文档和演示可以接着改、直接拿走', '9 月 Claude Docs 在对话里生成可编辑文档，可导出 Word 和 PPT。11 月 Claude 可以把产物安装成 Mac 和 Windows 应用。12 月 WPS 灵犀 2.0 可交付可编辑的文档、表格和 PPT，Google Docs 和云端硬盘的手机应用可直接编辑 Markdown。'],
+  ],
+  sum: {
+    inline: '7 月，Google Docs 的 Gemini 能处理评论、画配图，微软给 PowerPoint 里的 Copilot 加了品牌素材、评论处理和生图，ChatGPT 以侧栏进入 PowerPoint。8 月，Word 只高亮 Copilot 改过的词，Excel 能看出每处修改来自人还是 AI 并能撤回，ChatGPT 能在对话旁打开并修改 Google 文件。9 月，Docs 里的 Gemini 可以引用 Gemini Notebook 的资料并给出行内引用。10 月，Gemini 能一次修改多页或整份演示。12 月，Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，Claude for Word 把修订改动集中列出，可逐条接受或拒绝。',
+    agent: '7 月，Notion 让 Claude、Cursor 进团队看板领任务，金山发布灵犀专业版，腾讯 WorkBuddy 推出独立 App。9 月，腾讯文档 AI 工作台把文件当上下文，修改直接写回原文件；ChatGPT 发布团队空间 Space 和人与 Agent 共写的 Pages。10 月，腾讯文档重做编辑器，让 Agent 和人围绕同一份文档协作。11 月，Google 的 Gemini 技能在 Docs、Gmail、Slides、Drive、Chat 中上线。12 月，WPS 灵犀 2.0 独立客户端上线，并加入记忆空间；Gemini agent 和 minis 进入 Workspace。',
+    deck: '7 月，ChatGPT Work 交代目标就能出文档、表格和演示。8 月，Google Sheets 画布能按一句话把表格做成看板等交互小应用。9 月，Claude Docs 在对话里生成可编辑文档，Gemini 能在 Gmail、Chat、Drive 里直接生成文档、表格和幻灯片。10 月，ChatGPT Slides 上线，PowerPoint 能生成交互式页面。12 月，Claude Sheets、Whiteboards 和 Motion 正式可用，Claude for PowerPoint 可以同时生成多页幻灯片。',
+    ship: '7 月，Claude 交付的 Markdown 直接在编辑器里打开，Notion Agent 能读写 Office 文件。9 月，Claude 桌面端能直接预览 Word、Excel、PPT。11 月，Claude 可以把产物安装成 Mac 和 Windows 应用，Google Docs 可直接对比 .docx。12 月，Google Docs 和云端硬盘手机应用可直接编辑 Markdown，云端硬盘可预览 HTML，微软预告 PowerPoint 可用 Copilot 和 Clipchamp 把幻灯片做成带旁白视频。',
+    meet: '7 月，Meet 笔记带上演示截图，Notion 按麦克风区分发言人。8 月，Google 会议笔记扩展到线下会议。9 月，会议笔记新增一页式的 Quick notes。11 月，Meet 演示时可以分享 Docs、Sheets、Slides 链接。12 月，Meet 的「帮我记笔记」和会议转写扩到 25 种语言并支持中文，Notion 推出内置会议记录 Notetaker，ChatGPT Dots 在 macOS 上线实时会议纪要。',
+    scope: '7 月，Google 把 Docs 的 Gemini 写作功能扩展到 11 种新语言。8 月，微软 Cowork 让用户自己选投入程度，并能查看每个任务消耗的额度。9 月，钉钉发布 AI 基础版到 AI 旗舰版四个商业版本。11 月，Copilot 在 Word、Excel、PowerPoint 中接入 GPT-6.2。12 月，Copilot 在这些应用里可用 GPT-6.3 Astra，Sheets 画布新增 28 种语言，含简体中文。',
+  },
+};
+
+return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT, ANNUAL };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

@@ -377,12 +377,21 @@ const REPORT = {
 };
 
 const ANNUAL = {
-  lead: '截至 12 月 30 日已收录 146 条 AI 设计动态。9 月以可运行原型和复杂交互验证为主，10 月关注如何给 Agent 提供设计系统和项目上下文，11 月进入画布、交付和发布流程。12 月新增集中在 Agent 进入 Slack 和对话工具、智能 UI 与年报定制，以及找参考图、配图 Skill 和 AI 影视路径的讨论。',
+  h1: '2026 年度报告，AI 能出稿之后<mark>品牌和产品都在补人的判断</mark>',
+  lead: '2026 年共收录 149 条 AI 设计动态。7 月和 8 月没有收录到可核验发布日期的动态。9 月以可运行原型和复杂交互验证为主。10 月关注如何给 Agent 提供设计系统和项目上下文。11 月，Framer 把调间距、字号和颜色的控件放进对话，原型生成之后设计师可以马上改。12 月，Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 和 Codex，优设讨论 AI 产品的摩擦设计。',
   takeaways: [
-    ['从能生成，到能接进设计工作', 'Figma Agent 进入 Slack 和 ChatGPT；Framer 插件可在对话里搭建、修改并发布网站；Lovable 可做原生手机应用。'],
-    ['设计系统开始直接服务 Agent', 'Figma 设计系统指南可让 Agent 或 MCP 批量维护；Framer 推出工作区技能；文档仍需写清 Agent 要遵守的决策和规则。'],
-    ['验证成本决定 AI 功能是否值得做', 'Lovable 用真实应用做 LovaBench；优设讨论何时该让用户停一下；Smashing 把无障碍欠账列为 vibe coding 的检查重点。'],
+    ['从能生成，到能接进设计工作', '9 月的讨论用可运行原型提早验证复杂交互。11 月 Framer 把调间距、字号和颜色的控件放进对话。12 月 Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 和 Codex，可在对话里搭建、修改并发布网站。'],
+    ['设计系统开始直接服务 Agent', '9 月 Help Scout 的设计师通过重复评估完善 design.md，并对齐 Figma 和 React 组件。10 月 Figma 分享如何让 Agent 使用组件与规范。12 月 Figma 设计系统指南可让 Agent 或 MCP 批量维护，Framer 推出工作区技能。'],
+    ['出稿之后，判断和验证仍要由人把关', '11 月 NN/g 的实验里，先给模型整理过的用户发现和建议，生成结果平均满足 77.9% 的评分项；直接给原始评论时是 69.5%。12 月优设讨论 AI 产品的摩擦设计，主张选最低有效强度；Lovable 公开用真实应用做的 LovaBench。'],
   ],
+  sum: {
+    ix: '9 月，多篇原文关注交互如何转向委托、反馈和可干预的任务过程。10 月，面向任务的 Agent 围绕用户意图组织交互。11 月，Figma Agent 进入 FigJam 和 Slides，Framer 在对话内显示设计控件。12 月，优设拆解 ChatGPT 智能 UI，回答按问题现场拼装组件；Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 和 Codex；优设讨论 AI 产品的摩擦设计。',
+    visual: '9 月，CorelDRAW 的文本转矢量更新保留了颜色、形状和独立元素的编辑能力。10 月，优设梳理 Figma Motion 中的样式复用、时间轴音频、文字动画和 Lottie 导出。11 月，Figma 开放 3D 变换测试，Framer 生成图片和着色器。12 月，优设讨论 2027 年 AI 影视的三条路径，包括原生生成、实拍加三维再渲染，以及传统流程用 AI 加速。',
+    study: '9 月，NN/g 用筛选器与保单编辑展示怎样在上线前测试复杂状态。10 月，NN/g 调查了 521 名 UX 从业者，输出质量和数据隐私是常见阻力。11 月，NN/g 比较了综合研究与原始评论。12 月，Lovable 公开 LovaBench，优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。',
+    tool: '9 月，优设的旅行应用案例展示用白板照片和自然语言建立可运行原型。10 月，Framer MCP 开放画布与 CMS 等操作。11 月，Figma 用 Specs 汇集上下文、用代码图层对比原型。12 月，优设介绍按审美拆解海报、让 AI 跨行业找参考图，也介绍谷歌开源的减法配图 Skill；Lovable 可以做原生手机应用。',
+    system: '9 月，Help Scout 的设计师通过重复评估完善 design.md。10 月，Figma 分享如何让 Agent 使用组件与规范。11 月，Figma 支持按工作区分发模板和技能，Astryx 在 v0 提供组件与规范。12 月，Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护；Framer 推出工作区技能。',
+    field: '10 月，多篇原文讨论如何保持 UX 验证、让一线参与 AI 试点，以及创作者对工具控制权的关注。11 月，NN/g 提出由研究为每次发布明确测量目标和待验证的问题。12 月，Creative Bloq 回顾 2026 年数字艺术，指出 AI 生成的客户参考增加了艺术家负担，初级岗位也在减少；优设讨论 2027 年设计师出路。',
+  },
 };
 
 return { NOW: '2026-12-31', START: '2026-07-01', U, REPORT, ANNUAL };

@@ -30,9 +30,9 @@
     <div class="content">
       <section class="hero" aria-label="年度概况">
         <div>
-          <h1>2026 年度报告，<mark>写到 11 月</mark></h1>
+          <h1 id="title">2026 年度报告，<mark>写到 11 月</mark></h1>
           <p id="lead"></p>
-          <div class="hero-meta"><span class="chip">进行中</span>12 月 31 日 18:00 生成 · 数据截至 <span id="now"></span></div>
+          <div class="hero-meta" id="hero-meta"><span class="chip">进行中</span>12 月 31 日 18:00 生成 · 数据截至 <span id="now"></span></div>
         </div>
         <div class="kpis" id="kpis"></div>
       </section>
@@ -66,7 +66,7 @@
             <div class="block-title"><h2 id="topics-title"></h2></div>
             <div class="bars" id="topics"></div>
           </div>
-          <div class="pending" style="border-top:1px solid var(--line-soft)">
+          <div class="pending" id="annual-conclusion" style="border-top:1px solid var(--line-soft)">
             <div class="pending-ico"><svg class="i" style="width:20px;height:20px"><use href="#i-book"/></svg></div>
             <div>
               <h3>年度结论 12 月 31 日生成</h3>
@@ -75,6 +75,13 @@
           </div>
         </section>
       </div>
+
+      <section class="panel" id="theme-review" aria-label="各主题回顾" hidden>
+        <div class="panel-head" style="padding-bottom:12px">
+          <h2>各主题回顾<small>按全年已收录动态和月报整理</small></h2>
+        </div>
+        <div class="block" id="theme-review-body"></div>
+      </section>
 
       <section class="panel" aria-label="月报一览">
         <div class="panel-head" style="padding-bottom:12px">
@@ -104,6 +111,9 @@ const total = U.length, full = COLLECTED.filter(m => !D.REPORT[m].partial);
 const peak = full.reduce((a, m) => cnt(m) > cnt(a) ? m : a, full[0] ?? NOWM);
 const monthsWithUpdates = COLLECTED.filter(m => cnt(m)).length;
 
+if (D.ANNUAL?.h1) document.getElementById('title').innerHTML = D.ANNUAL.h1;
+if (D.ANNUAL) document.getElementById('hero-meta').innerHTML = '<span class="chip">已生成</span>2026 年 12 月 31 日生成 · 数据截至 <span id="now"></span>';
+document.getElementById('now').textContent = D.NOW;
 document.getElementById('lead').textContent = D.ANNUAL?.lead || `年报在 12 月 31 日自动生成并推送。平台从 7 月开始收录，到 ${NOWM} 月 ${CW.DAY} 日共 ${total} 条动态，全部附原文链接。1–6 月平台还没上线，图上留空。`;
 document.getElementById('kpis').innerHTML = `
   <div class="kpi"><div class="kpi-value num">${total}</div><div class="kpi-label">2026 已收录</div></div>
@@ -121,7 +131,8 @@ document.getElementById('cc-plot').innerHTML =
     if (m < 7) return '<div></div>';
     if (m > NOWM) return `<div class="cc-bar future" style="height:12%" title="${m} 月未到"></div>`;
     const v = cnt(m);
-    return `<a class="cc-bar${m === NOWM ? ' partial' : ''}" href="monthly.html#m${m}" style="height:${v / YMAX * 100}%" title="${m} 月 ${v} 条${m === NOWM ? `（截至 ${CW.DAY} 日）` : ''}" aria-label="${m} 月 ${v} 条"><span class="cc-val num">${v}</span></a>`; }).join('')}</div>` +
+    const partial = !!D.REPORT[m]?.partial;
+    return `<a class="cc-bar${partial ? ' partial' : ''}" href="monthly.html#m${m}" style="height:${v / YMAX * 100}%" title="${m} 月 ${v} 条${partial ? `（截至 ${CW.DAY} 日）` : ''}" aria-label="${m} 月 ${v} 条"><span class="cc-val num">${v}</span></a>`; }).join('')}</div>` +
   `<span class="cc-empty">1–6 月平台未上线</span>`;
 document.getElementById('cc-x').innerHTML = Array.from({ length: 12 }, (_, k) => `<span class="num${k + 1 === NOWM ? ' now' : ''}"${k < 6 ? ' style="opacity:.5"' : ''}>${k + 1}月</span>`).join('');
 
@@ -133,7 +144,7 @@ const shade = v => {
 };
 const order = [...ORDER].sort((a, b) => U.filter(u => u[1] === b).length - U.filter(u => u[1] === a).length);
 document.getElementById('heat').innerHTML = `
-  <thead><tr><th></th>${COLLECTED.map(m => `<th class="num${m === NOWM ? ' now' : ''}">${m} 月${m === NOWM ? '*' : ''}</th>`).join('')}<th class="num" style="text-align:right">合计</th></tr></thead>
+  <thead><tr><th></th>${COLLECTED.map(m => `<th class="num${m === NOWM ? ' now' : ''}">${m} 月${D.REPORT[m]?.partial ? '*' : ''}</th>`).join('')}<th class="num" style="text-align:right">合计</th></tr></thead>
   <tbody>${order.map(p => { const r = COLLECTED.map(m => inMonth(m).filter(i => U[i][1] === p).length);
     return `<tr><td class="name"><div class="tl-name">${logoHTML(p, true)}<span>${P[p].name}</span></div></td>${r.map((v, k) => `<td ${shade(v)} data-p="${p}" data-m="${COLLECTED[k]}" tabindex="0" title="${P[p].name} · ${COLLECTED[k]} 月 ${v} 条">${v}</td>`).join('')}<td class="sum num">${r.reduce((a, b) => a + b, 0)}</td></tr>`; }).join('')}</tbody>
   <tfoot><tr><td class="name" style="font-size:12px;color:var(--ink-3)">合计</td>${COLLECTED.map(m => `<td class="sum num" style="text-align:center">${cnt(m)}</td>`).join('')}<td class="sum num">${total}</td></tr></tfoot>`;
@@ -154,6 +165,22 @@ document.getElementById('topics-title').innerHTML = `年度主题分布<small>${
 document.getElementById('topics').innerHTML = themes.map(t => `
   <a class="bar" href="feed.html#t-${t}" style="grid-template-columns:66px 1fr 22px"><span>${T[t][0]}</span><div class="bar-track"><div class="bar-fill" style="width:${tc(t) / tmax * 100}%;background:${T[t][1]}"></div></div><span class="num">${tc(t)}</span></a>`).join('');
 
+/* ---------- 全年主线与各主题回顾 ---------- */
+if (D.ANNUAL?.takeaways?.length) {
+  document.getElementById('annual-conclusion').innerHTML = '<div class="pending-ico"><svg class="i" style="width:20px;height:20px"><use href="#i-book"/></svg></div>' +
+    '<div><h3>全年主线</h3><ul style="margin:8px 0 0;padding-left:18px;font-size:13px;line-height:1.75;color:var(--ink-2)">' +
+    D.ANNUAL.takeaways.map(([title, detail]) => '<li><b>' + esc(title) + '</b>。' + esc(detail) + '</li>').join('') +
+    '</ul></div>';
+}
+if (D.ANNUAL?.sum) {
+  document.getElementById('theme-review').hidden = false;
+  document.getElementById('theme-review-body').innerHTML = themes.filter(t => D.ANNUAL.sum[t]).map(t =>
+    '<div style="padding:14px 0;border-top:1px solid var(--line-soft)">' +
+    '<h3 style="margin:0;font-family:var(--serif);font-size:16px">' + esc(T[t][0]) + '<small style="margin-left:8px;font-weight:400;font-size:12.5px;color:var(--ink-3)">' + tc(t) + ' 条</small></h3>' +
+    '<p style="margin:6px 0 0;font-size:14px;line-height:1.85;color:var(--ink-2)">' + esc(D.ANNUAL.sum[t]) + '</p></div>'
+  ).join('');
+}
+
 /* ---------- 月报一览 ---------- */
 const strip = h => h.replace(/<[^>]+>/g, '').replace(/^\d+ 月[，]?/, '');
 document.getElementById('miles').innerHTML =
@@ -162,7 +189,7 @@ document.getElementById('miles').innerHTML =
   `<div class="mile"><span class="m" style="color:var(--ink-3)">1–6</span><span class="t ph">平台 7 月开始收录，之前没有数据</span><span class="n">—</span></div>`;
 
 document.getElementById('btn-draft').onclick = e => busy(e.currentTarget, '起草中…', 1600, () => modal({
-  title: '年报草稿预览', sub: `依据 7–${CW.FULL} 月 ${CW.FULL - 6} 份月报和 ${NOWM} 月已收录动态，正式版 12 月 31 日生成`, ok: '知道了', wide: true,
+  title: D.ANNUAL ? '2026 年报' : '年报草稿预览', sub: D.ANNUAL ? '依据 7–12 月月报和已收录动态' : `依据 7–${CW.FULL} 月 ${CW.FULL - 6} 份月报和 ${NOWM} 月已收录动态，正式版 12 月 31 日生成`, ok: '知道了', wide: true,
   body: `<p class="note" style="margin:0 0 4px">${esc(D.ANNUAL?.lead || '下面是按已有月报拼出的骨架，年度判断要等 12 月数据齐了再写。')}</p>
     <div class="list-plain">${D.MONTHS.slice().reverse().map(m => `<div><span><b>${m} 月</b> · ${D.REPORT[m].partial ? '进行中' : strip(D.REPORT[m].h1)}</span><span class="num">${cnt(m)} 条</span></div>`).join('')}</div>
     ${D.ANNUAL ? `<ul>${D.ANNUAL.takeaways.map(([title, detail]) => `<li><b>${esc(title)}</b>。${esc(detail)}</li>`).join('')}</ul>` : `<div class="list-plain" style="margin-top:6px">${themes.slice(0, 3).map(t => `<div><span>主线候选 · <b>${T[t][0]}</b></span><span class="num">${tc(t)} 条</span></div>`).join('')}</div>`}`,

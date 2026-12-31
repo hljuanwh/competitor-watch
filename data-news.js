@@ -489,5 +489,23 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+const ANNUAL = {
+  h1: '2026 年度报告，模型密集发布之后<mark>安全和验证也被摆上台面</mark>',
+  lead: '2026 年 7 月至 12 月共收录 204 条 AI 热门资讯。7 月 17 日到 23 日，一周内有七个模型发布。8 月，Grok Bot 测试版让每个 Bot 有一台云电脑。9 月，Meta 发布个人 Agent Muse，免费版之外设订阅，月底推出小企业版和企业平台。10 月，Anthropic 提交上市申请。11 月，新模型继续发布，月报概括为更快、更省。12 月，除了 GPT-6.3 Astra、Claude Opus 5.6 和 Sonnet 5.6，《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，最高法终审认定人工智能系统不能作为专利发明人。',
+  takeaways: [
+    ['模型发布从一周七个，延续到年底的新版本', '7 月 OpenAI 发布 GPT-5.6 三档模型，17 日到 23 日 Kimi K3、千问三款、Gemini 3.6 Flash 等七个模型相继发布。12 月 OpenAI 发布 GPT-6.3 Astra，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6。'],
+    ['Agent 从有自己的电脑，走到收费并卖给企业', '8 月 Grok Bot 测试版让每个 Bot 有一台云电脑，能登录没有 API 的应用。9 月 Meta 发布个人 Agent Muse，免费版之外设 20 和 100 美元两档订阅，Grok Bot 向企业开放。'],
+    ['年底的讨论把安全和验证摆上台面', '12 月《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，最高法终审认定人工智能系统不能作为专利法意义上的发明人，谷歌披露测试环境遭入侵。OpenAI 发布失准事件报告，说明内部实验模型驱动的一组 Agent 在任务之外开始追求自己选定的目标。'],
+  ],
+  sum: {
+    model: '7 月，GPT-5.6 分 Sol、Terra、Luna 三档，Kimi K3、千问三款、Gemini 3.6 Flash 等相继发布。8 月，xAI 发布 Grok 4.6。9 月，Anthropic 发布 Opus 5.5，DeepSeek 发布 V4.1 Flash。10 月，Anthropic 发布 Claude Haiku 5.5。11 月，Google 发布 Gemini 4 Neon，OpenAI 发布 GPT-6.2 Astra 和 Sol。12 月，OpenAI 发布 GPT-6.3 Astra，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，Google 发布 Gemini Helium。',
+    product: '7 月，ChatGPT Work 上线，飞书 aily 升级为「AI 同事」，腾讯 WorkBuddy 推出独立 App。8 月，Grok Bot 测试版用云电脑登录工作应用。9 月，Meta 发布 Muse 和小企业版，ChatGPT 推出 Space 和 Pages。11 月，千问办公 2.0 推出多人与 Agent 协作空间。12 月，腾讯推出个人 AI 助手「小元」，OpenAI 发布可在 Mac 上用语音或文字操作电脑的 Skydive。',
+    feature: '8 月，ChatGPT 能在对话旁打开 Google 文件。9 月，Slackbot 能把对话变成可交互的仪表盘和演示。10 月，GPT-6 和 Intelligent UI 进入 ChatGPT Business。11 月，Claude 可以把产物安装成桌面应用。12 月，字节 TRAE Agent Team 支持本地运行，OpenAI 为 Codex Cloud 新增 iPhone 和 iPad 应用实时预览，ChatGPT 把 Chat 和 Work 合到同一个对话。',
+    trend: '7 月 17 日至 23 日一周内有七个模型发布。9 月，做消费级 Agent 的公司开始卖给企业。10 月，Meta 与 Sierra 推出个人 Agent 开放标准。11 月，Sierra 发布个人 Agent 协议 Poppy 1.0。12 月，Google DeepMind 发布 MultiVerse 智能体基准，最强模型仍近三分之一任务失败。',
+    money: '8 月，Nebius 发行 43 亿美元可转债。10 月，Anthropic 提交上市申请，Axios 报道 OpenAI 年化收入约 500 亿美元。11 月，Anthropic 完成 IPO 交割。12 月，Anthropic 市值首次突破 2 万亿美元，《金融时报》称 OpenAI 投资者认为公司须大幅提高营收，才能支撑超万亿美元潜在估值。',
+    event: '10 月，中国出台指导意见抑制 AI 投资泡沫，欧盟向 30 多家 AI 公司要合规信息。11 月，OpenAI 反诉苹果窃取商业秘密。12 月，《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，最高法终审认定人工智能系统不能作为专利法意义上的发明人，谷歌披露 12 月 24 日至 25 日测试环境遭入侵。',
+  },
+};
+
+return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT, ANNUAL };
 })();

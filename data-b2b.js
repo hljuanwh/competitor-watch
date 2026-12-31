@@ -292,5 +292,23 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+const ANNUAL = {
+  h1: '2026 年度报告，办公 Agent 从 AI 同事<mark>接到行业应用和存储</mark>',
+  lead: '2026 年 7 月至 12 月共收录 129 条 B 端 AI 办公动态。7 月，飞书 aily 升级为能主动跟进工作的「AI 同事」。8 月，Grok Bot 测试版让每个 Bot 有一台云电脑。9 月，各家把 Agent 交到企业手里，并给出管控办法。10 月，微软 Autopilot 有独立的账号、邮箱和文件。11 月，管理员开始管预算、管敏感文件。12 月，基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，腾讯网盘开始发放内测名额，定位为 WorkBuddy 套件的 Agent 存储基座。',
+  takeaways: [
+    ['AI 从助手变成能接任务的同事', '7 月飞书 aily 升级为能主动跟进工作、多个智能体分工协作的「AI 同事」，Notion 让 Claude、Cursor 在团队看板上领任务。8 月 Grok Bot 测试版用云电脑登录没有 API 的应用和网站。'],
+    ['企业接手 Agent 时，账号、权限和预算一起跟上', '9 月 Grok Bot 默认没有任何权限，飞书让 Agent 的权限和使用者一致。10 月微软 Autopilot 有独立的账号、邮箱和文件。11 月 Workspace Studio 可以限制流程只能做创建者自己看得见的动作，Claude 网关管理员可以设支出上限和共享预算。'],
+    ['办公 Agent 开始连接行业能力和统一存储', '12 月基金公司把投研能力封装成可调用的技能或智能体，接入 WorkBuddy、豆包工作和千问办公；腾讯网盘开始发放内测名额，定位为 WorkBuddy 套件的 Agent 存储基座。'],
+  ],
+  sum: {
+    agent: '7 月，飞书 aily 主动跟进工作，腾讯 WorkBuddy 推出独立 App。8 月，Grok Bot 测试版用云电脑登录工作应用。9 月，Grok Bot 向企业开放，飞书 8.0 推出团队智能体「豆包工作伙伴」，Meta 发布 Muse。10 月，Notion 重做 Agent，单个任务可跑 24 小时。12 月，豆包工作「AI 同事」向全部飞书企业客户开放，Claude Cowork 改在云端运行。',
+    entry: '7 月，企业微信 AI 助理「大圆」开启内测。9 月，@ChatGPT 进入 Slack 和 Teams。10 月，WorkBuddy 进入企业微信通讯录，在聊天里派任务。11 月，千问办公 2.0 推出协作空间，多人和 Agent 一起干活。12 月，豆包工作上线「创作」入口，WorkBuddy Code 小程序可在手机上派活、审批和看 Diff，ChatGPT 把 Chat 和 Work 合到同一个对话。',
+    connect: '8 月，ChatGPT 能在对话旁打开并修改 Google 文档、表格和幻灯片。9 月，微软推出统一插件目录，Gemini 通过 MCP 连接外部工具。10 月，Notion 3.8 让 Agent 连接 150 多个工具。11 月，Claude 的 MCP 服务器可下发技能，并可与已连接的应用互传文件。12 月，腾讯网盘定位为 WorkBuddy 套件的 Agent 存储基座，基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公。',
+    govern: '8 月，Agent 365 和 Copilot 看板可导出去标识的用量数据。9 月，Grok Bot 默认无权限并加入审计控制，Muse 小企业版的关键动作须用户批准。10 月，Purview 防泄漏覆盖 Cowork，企业微信按组织角色给 AI 设权限。11 月，Claude 企业部署可按 Purview 标签拦截 OneDrive、SharePoint、Outlook 内容。12 月，Workspace Studio 可以为单个步骤要求人工批准，ChatGPT Work 和 dot 可用 1Password 登录网站，密码不给模型看。',
+    price: '8 月，微软 Cowork 让用户选投入程度，并显示每个任务消耗的额度。9 月，钉钉发布四个 AI 商业版本。11 月，豆包工作接入第三方模型并标出额度倍率，Claude 网关管理员可以设支出上限和共享预算。12 月，Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出；豆包工作接入 Kimi K3.2 Flash，统一扣减豆包订阅额度。',
+    know: '8 月，Google 会议笔记支持线下会议，结束后自动整理成文档。9 月，管理员可把最多 100 个 SharePoint 站点标为 Copilot 的权威来源。10 月，Teams 不保存转写也能出会议总结，SharePoint 新增知识库。12 月，ChatGPT Dots 在 macOS 上线实时会议纪要，Notion 推出内置会议记录 Notetaker，Meet 会后自动生成带 AI 旁白的视频回顾。',
+  },
+};
+
+return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT, ANNUAL };
 })();
