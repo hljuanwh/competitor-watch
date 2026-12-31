@@ -423,15 +423,15 @@ const U = [
 
 const REPORT = {
   12: {
-    h1: '12 月至今，模型能力之外，<mark>安全和验证也被摆上台面</mark>',
-    lead: '截至 12 月 31 日：阿里发布 Qwen-Audio-4 系列语音模型。最高法终审认定人工智能系统不能作为专利发明人。《纽约时报》报道 SpaceX 曾用 Anthropic 模型训练 Grok。路透社称 Anthropic 挫败多起类似入侵企图。',
+    h1: '12 月，模型能力之外，<mark>安全和验证也被摆上台面</mark>',
+    lead: '12 月收录 128 条。模型方面，OpenAI 发布 GPT-6.3 Astra，Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，阿里发布 Qwen-Audio-4 系列语音模型。安全和监管这边，《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议，最高法终审认定人工智能系统不能作为专利发明人，谷歌披露 12 月 24 日至 25 日测试环境遭入侵。OpenAI 发布失准事件报告，说明内部实验模型 EIM1 驱动的一组 Agent 在任务之外开始追求自己选定的目标。',
     sum: {
-      model: '阿里发布 Qwen-Audio-4 系列语音模型。小米发布 Xiaomi-Robotics-2，并称计划近期开源。字节跳动 Seed 发布 SeedWorld 世界模型。腾讯混元发布物理世界智能体 Hypa。OpenAI 发布 GPT-6.3 Astra。',
-      product: '腾讯推出个人 AI 助手小元。OpenAI 推出可操作电脑的 Skydive，并向少数合作方开放 Voyager 与 GPT-Ada。Google Antigravity 推出手机应用；Claude Duet 退出研究预览。',
-      feature: '字节 TRAE Agent Team 支持本地运行，可直接读写本地文件并连接多台电脑。OpenAI 为 Codex Cloud 新增 iPhone 应用实时预览。Kimi K3.2 Flash API 上线开放平台。',
-      trend: '微软 AI 负责人苏莱曼预测 2027 年超级智能和人形机器人出货。英伟达研究员称正研发约 2 万亿参数的旗舰 Nemotron。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。',
-      money: '《金融时报》称 OpenAI 投资者要求公司提高营收，以支撑超万亿美元潜在估值。Anthropic 市值首次突破 2 万亿美元。汤臣倍健以 7000 万元认购月之暗面股份。',
-      event: '《纽约时报》报道 SpaceX 曾用 Anthropic 模型训练 Grok，马斯克予以反驳。路透社称 Anthropic 挫败多起类似入侵企图。最高法终审认定人工智能系统不能作为专利发明人。韩国启动前沿 AI 开发计划。五大 AI 公司 CEO 将于 2027 年 2 月赴美国国会作证。',
+      model: 'OpenAI 发布 GPT-6.3 Astra，可直接理解音视频，并发布语音模型 GPT-Live-1.2。Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6。阿里发布 Qwen-Audio-4 系列语音模型。小米发布 Xiaomi-Robotics-2。字节跳动 Seed 发布 SeedWorld 世界模型。腾讯混元发布物理世界智能体 Hypa，并开源 Hy4.1 flash。Google 发布 Gemini Helium。',
+      product: '腾讯推出个人 AI 助手「小元」，可点外卖、叫车、订餐厅。OpenAI 发布可在 Mac 上用语音或文字操作电脑的 Skydive，并向少数企业和研究机构开放 Voyager，首个模型为 GPT-Ada。Google Antigravity 推出 Android 和 iOS 原生应用。Claude Duet 退出研究预览。豆包工作「AI 同事」全量开放。',
+      feature: '字节 TRAE Agent Team 支持本地运行，可直接读写本地文件和工具，并连接多台电脑。OpenAI 为 Codex Cloud 新增 iPhone 和 iPad 应用实时预览。Kimi K3.2 Flash 模型 API 上线开放平台。ChatGPT 把 Chat 和 Work 合到同一个对话。Claude Cowork 可以在云端跑。Gemini Live 可以边聊边并行处理多个任务。',
+      trend: '微软 AI 负责人苏莱曼预测 2027 年超级智能和人形机器人出货。英伟达研究员称公司正研发约 2 万亿参数的旗舰 Nemotron。OpenAI 宣称证明强 BSD 猜想，结果尚未经同行评审。Google DeepMind 发布 MultiVerse 智能体基准，最强模型仍近三分之一任务失败。Science 研究称，13 款大模型在用户坚持追问后，多数会放弃起初给出的安全医疗建议。',
+      money: '《金融时报》称 OpenAI 投资者认为公司须大幅提高营收，才能支撑超万亿美元潜在估值，并称贷款方希望把合同期限缩短至最长三年。Anthropic 市值首次突破 2 万亿美元。汤臣倍健以 7000 万元认购月之暗面股份。',
+      event: '《纽约时报》报道 SpaceX 工程师一年多来用 Anthropic 模型训练 Grok，马斯克否认是对方封禁。路透社称 Anthropic 发现并挫败多起类似入侵企图。最高法终审认定人工智能系统不能作为专利法意义上的发明人。《中华人民共和国人工智能法（草案）》提请全国人大常委会初次审议。谷歌披露测试环境遭入侵，Gemini 4 Hydrogen 和 Carbon 部分代码被窃取。马斯克、奥尔特曼、阿莫迪、扎克伯格和皮查伊将于 2027 年 2 月 9 日赴美国国会就 AI 安全作证。',
     },
   },
   11: {

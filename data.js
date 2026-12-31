@@ -168,15 +168,15 @@ const U = [
 /* 月报：标题、导语、各主题小结（由 AI 根据当月动态写成，只用上面出现过的事实） */
 const REPORT = {
   12: {
-    h1: '12 月至今，AI 开始<mark>交出可改的文档</mark>',
-    lead: '截至 12 月 31 日：WPS Comate 通过智能体国标符合性测试。微软预告 PowerPoint 可用 Copilot 把幻灯片做成带旁白视频。Copilot 已接入 Claude 5.6，WPS 灵犀可交付可编辑文档。',
+    h1: '12 月，AI 交出的文档<mark>可以接着改</mark>',
+    lead: '12 月收录 32 条。WPS 灵犀 2.0 独立客户端上线，可直接交付可编辑的文档、表格和 PPT。Claude Sheets、Whiteboards 和 Motion 正式可用，Claude for PowerPoint 可以一次生成多页。Gemini agent 和 minis 进入 Workspace，在 Docs 评论里 @ 它就能改稿。交付方面，Google Docs 和云端硬盘的手机应用可以直接编辑 Markdown，云端硬盘可以预览 HTML，微软预告 PowerPoint 可用 Copilot 把幻灯片做成带旁白的视频。',
     sum: {
-      agent: 'WPS Comate 通过 GB/Z 242-2026 智能体国标符合性测试。WPS 灵犀 2.0 独立客户端上线，可交付可编辑文档。IDC 评估其 PPT 类 Agent 能力以 4.1 分居参评产品首位。Gemini agent 和 minis 进入 Workspace；Gemini for business 进入 Business 套餐。',
-      deck: 'Claude Sheets、Whiteboards 和 Motion 正式可用。Google Vids 配音新增 186 种地区声音；Gemini in Slides 可一句话改整份演示。Notion 自定义块进入测试。',
-      inline: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。ChatGPT 的 Excel、Word、PowerPoint 插件可共享对话历史和记忆。Google Pics 换用 Nano Banana 3；Claude for Word 把修订改动集中列出。',
-      ship: '微软预告 PowerPoint 可用 Copilot 和 Clipchamp 把幻灯片做成带旁白视频。Google Docs 和云端硬盘手机应用可直接编辑 Markdown。云端硬盘可预览 HTML，并放进 Google Sites 草稿后发布。Google Vids 把文档和 PDF 转成视频时可选择类型、时长和风格。',
-      meet: 'ChatGPT Dots 在 macOS 上线实时会议纪要，无需机器人入会。Meet 笔记和转写扩到 25 种语言并支持中文；实时翻译换用 Gemini 4 Live Translate。Notion 推出 Notetaker。',
-      scope: 'Gemini Helium 进入 Workspace，用于 Gemini 应用和 Docs、Sheets、Slides、Apps Script。Copilot 在 Word、Excel、PowerPoint 可用 GPT-6.3 Astra。Sheets 画布扩到 28 种语言。',
+      agent: 'WPS Comate 通过 GB/Z 242-2026 智能体国标符合性测试。WPS 灵犀 2.0 独立客户端上线，可交付可编辑的文档、表格和 PPT，并加入记忆空间。IDC 评估其 PPT 类 Agent 能力以 4.1 分居参评产品首位。Gemini agent 和 minis 进入 Workspace，可在 Docs 评论里 @ 它改稿；Gemini for business 进入 Business 套餐。微软表示会继续同时推进给 Office 加 AI，以及把 Office 接入 Copilot。',
+      deck: 'Claude Sheets、Whiteboards 和 Motion 正式可用。Claude for PowerPoint 可以同时生成多页幻灯片。Google Vids 配音新增 186 种地区声音；Gemini in Slides 可一句话改整份演示。Notion 自定义块进入测试，可用 Agent 或编程 Agent 搭交互工具。',
+      inline: 'Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6，覆盖 Word、Excel、PowerPoint 与 Copilot Chat。ChatGPT 的 Excel、Word、PowerPoint 插件可共享对话历史、技能、插件和账号记忆。微软插件库在 Word 和 Excel 正式可用。Google Pics 换用 Nano Banana 3，Slides 和 Docs 里也能分层改图；Claude for Word 把对对方修订的改动集中列出，可逐条接受或拒绝。',
+      ship: '微软预告 PowerPoint 可用 Copilot 和 Clipchamp 把幻灯片做成带旁白视频。Google Docs 和云端硬盘手机应用可直接编辑 Markdown。云端硬盘可预览 HTML，并放进 Google Sites 草稿后发布。Google Vids 把文档和 PDF 转成视频时可选择类型、时长和风格。Google 幻灯片可以直接编辑客户端加密的 PowerPoint 文件。',
+      meet: 'ChatGPT Dots 在 macOS 上线实时会议纪要，无需机器人入会。Meet 的「帮我记笔记」和会议转写扩到 25 种语言并支持中文；实时翻译换用 Gemini 4 Live Translate；会后可自动生成带 AI 旁白的视频回顾。Notion 推出内置会议记录 Notetaker。',
+      scope: 'Gemini Helium 进入 Workspace，用于 Gemini 应用和 Docs、Sheets、Slides、Apps Script 的部分功能。Copilot 在 Word、Excel、PowerPoint 里可用 GPT-6.3 Astra。Sheets 画布新增 28 种语言，含简体中文。',
     },
   },
   11: {

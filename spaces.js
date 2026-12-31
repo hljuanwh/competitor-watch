@@ -309,13 +309,16 @@ const DATA = window.CW_SPACES || {};
 for (const k of KEYS) {
   const d = DATA[k]; if (!d) continue;
   const cur = +d.NOW.slice(5, 7), start = +d.START.slice(5, 7);
+  const nowDay = +d.NOW.slice(8, 10);
+  const lastDay = new Date(+d.NOW.slice(0, 4), cur, 0).getDate();
+  const monthClosed = nowDay === lastDay;
   d.MONTHS = []; for (let m = cur; m >= start; m--) d.MONTHS.push(m);
-  d.LATEST_FULL = cur - 1;
+  d.LATEST_FULL = monthClosed ? cur : cur - 1;
   d.REPORT = d.REPORT || {};
   for (const m of d.MONTHS) {
     const n = d.U.filter(u => +u[0].slice(0, 2) === m).length;
     if (!d.REPORT[m]) d.REPORT[m] = { h1: `${m} 月，<mark>已收录 ${n} 条</mark>`, lead: `${m} 月共收录 ${n} 条动态，月报正文待生成。`, sum: {} };
-    d.REPORT[m].partial = m === cur;
+    d.REPORT[m].partial = m === cur && !monthClosed;
   }
 }
 window.CW_SPACE = Object.assign({}, DATA[key], META[key]);

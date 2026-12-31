@@ -225,15 +225,15 @@ const U = [
 /* 月报：标题、导语、各主题小结（只用上面出现过的事实） */
 const REPORT = {
   12: {
-    h1: '12 月至今，办公 Agent 开始<mark>接上行业应用和统一存储</mark>',
-    lead: '截至 12 月 31 日：豆包工作上线「创作」入口，点选即可批量生成商品套图和带货视频。此前 WorkBuddy Code 小程序上线，腾讯网盘开始内测。Anthropic 说明 Claude Desktop 反欺诈测试未纳入 Team 和 Enterprise。',
+    h1: '12 月，办公 Agent 开始<mark>接上行业应用和统一存储</mark>',
+    lead: '12 月收录 58 条。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，易方达基金入驻千问办公桌面端。腾讯网盘开始发放内测名额，定位为 WorkBuddy 套件的 Agent 存储基座。豆包工作上线「创作」入口，点选技能和参考即可批量生成商品套图。管控方面，Anthropic 说明 Claude Desktop 反欺诈测试未纳入 Team 和 Enterprise；Workspace Studio 可以为单个步骤要求人工批准。',
     sum: {
-      agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付。',
-      entry: '豆包工作上线「创作」入口，点选技能即可批量生成商品套图和带货视频。WorkBuddy Code 小程序上线，打开微信即可连上自己的电脑派活和审批。豆包工作升级「工作台」，新增可视化操作面板。Google Chat 新增 Agents 分区。',
-      connect: '腾讯网盘开始发放内测名额，作为 WorkBuddy 的 Agent 存储，并连接腾讯文档等。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，易方达基金入驻千问办公。Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。',
-      govern: 'Anthropic 发文说明 Claude Desktop 反欺诈测试于 12 月 15 日至 27 日覆盖不到 10% 个人账号，Team 和 Enterprise 未纳入，并开始删除数据。Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。',
-      price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。WorkBuddy 接入 Hy4.1 flash，限时免费至 2027 年 1 月 31 日。',
-      know: 'ChatGPT Dots 在 macOS 上线实时会议纪要。Gemini Notebook 新增漫画生成。Claude Data 认证查询和实时共享正式可用。Work IQ 内容理解在 Copilot Studio 开放预览。Notion 推出 Notetaker。',
+      agent: '豆包工作「AI 同事」向全部飞书企业客户开放，并开放 AI 同事实时参会技术预览。Claude Cowork 改在云端运行，桌面 Dispatch 退役；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 支持跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付能力。',
+      entry: '豆包工作上线「创作」入口，点选技能和参考即可批量生成商品套图，也可配置生成带货视频，并升级「工作台」、新增可视化操作面板。WorkBuddy Code 小程序上线，打开微信即可连上自己的电脑，在手机上派活、审批和看 Diff。Google Chat 新增 Agents 分区。Muse Network 上线，用户的 Muse 可以和亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一个对话。',
+      connect: '腾讯网盘开始发放内测名额，定位为 WorkBuddy 套件的 Agent 存储基座。基金公司把投研能力封装成可调用的技能或智能体，接入 WorkBuddy、豆包工作和千问办公；易方达基金入驻千问办公桌面端。Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。Workspace MCP 和 CLI 新增 Tasks、Chat 工具。Claude Enterprise 的 MCP tunnels 正式可用，Salesforce in Claude 在 Team 和 Enterprise 正式可用。',
+      govern: 'Anthropic 发文说明 Claude Desktop 反欺诈测试于 12 月 15 日至 27 日覆盖不到 10% 个人账号，Team 和 Enterprise 未纳入，并正在删除所收集数据。Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 上线，Enterprise 默认关闭。Workspace Studio 可以为单个步骤要求人工批准。ChatGPT Work 和 dot 可用 1Password 登录网站，密码不给模型看。',
+      price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra。豆包工作接入 Kimi K3.2 Flash，统一扣减豆包订阅额度，限时优惠倍率 0.08x。Copilot Cowork 开始推出 Mistral Large 4。',
+      know: 'ChatGPT Dots 在 macOS 上线实时会议纪要与会中私密问答。Gemini Notebook 的沉浸式音频概览扩展格式，并新增用 Nano Banana 3 生成漫画。Claude Data 的认证查询和实时共享正式可用。Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览。Notion 推出内置会议记录 Notetaker。Meet 会后自动生成带 AI 旁白的视频回顾。',
     },
   },
   11: {

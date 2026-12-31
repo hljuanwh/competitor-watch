@@ -317,19 +317,18 @@ const empty = m => ({
 const REPORT = {
   12: {
     h1: 'AI 能出稿之后，<mark>品牌和产品都在补人的判断</mark>',
-    lead: '截至 12 月 31 日：Creative Bloq 回顾 2026 年数字艺术，指出 AI 客户参考和初级岗位减少带来的压力。人人都是产品经理分享用 AI 做可交互高保真原型。优设拆解 Bonjour 把 Prompt 交给用户自己的 Agent 来生成年度报告。',
+    lead: '12 月收录 111 条。Figma Agent 进入 Slack，可以在讨论里 @ 它改设计；Framer 插件进入 ChatGPT 和 Codex，可在对话里搭建、修改并发布网站。优设讨论 AI 产品的「摩擦设计」，Lovable 在付款和发送前会先问。行业讨论里，Creative Bloq 回顾 2026 年数字艺术，指出 AI 生成的客户参考增加了艺术家负担，初级岗位也在减少。',
     sections: [
       ['讨论里改设计，先看 Agent 接到了哪一步', 'Framer 插件进入 ChatGPT 和 Codex，可以在同一段对话里预览、修改并发布网站，也可以打开画布微调布局和字体。Figma Agent 同期进入 Slack，可在话题里把反馈改到已链接的设计文件。试的时候可以先拿一条真实评论，看 Agent 改完后同事能否在原讨论里继续追问。', ['https://www.framer.com/updates/chatgpt-plugin']],
       ['该让用户停一下时，选最低有效摩擦', '优设讨论 AI 产品的「摩擦设计」：不打断、提醒、确认、阻断四种强度，主张选最低有效强度。Lovable 可做原生手机应用，工作区也可要求发布前完成高级安全检查。方案评审时可以标出付款、发送和发布这几步，看现在是直接执行，还是会先停下来问人。', ['https://www.uisdc.com/ai-friction-design', 'https://lovable.dev/blog/native-mobile-apps-in-lovable']],
       ['3D 场景先做成能点的一版', '优设实测用一张效果图让 GPT-6.3 Astra 做出可交互的 3D 智慧园区大屏，也记录了配合 Blender 复原圆明园的流程。前期方案可以先用简模和模拟数据出一版能点的演示，再决定哪些交互要在开发还原前补上。', ['https://www.uisdc.com/smart-campus-dashboard', 'https://www.uisdc.com/astra-yuanmingyuan-workflow']],
     ],
     sum: {
-      ix: '优设拆解 Bonjour 的 AI 编程年度报告：把 Prompt 交给用户自己的 Agent，不必先积累一年数据。优设拆解 ChatGPT 智能 UI，回答按问题现场拼装组件。优设记录小红书年度诗篇用生成式 AI 按人定制年报内容。Figma Agent 进入 Slack。',
-      system: 'Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能；Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
+      ix: '优设拆解 Bonjour 的 AI 编程年度报告：把 Prompt 交给用户自己的 Agent，不必先积累一年数据。优设拆解 ChatGPT 智能 UI，回答按问题现场拼装组件。优设记录小红书年度诗篇用生成式 AI 按人定制年报内容。Figma Agent 进入 Slack，Framer 插件进入 ChatGPT 和 Codex。优设讨论 AI 产品的摩擦设计。',
       visual: '优设讨论 2027 年 AI 影视的三条路径，包括原生生成、实拍加三维再渲染，以及传统流程用 AI 加速。Creative Bloq 转述 Autodesk 对 2027 年 AI 制片的判断。Creative Bloq 盘点 2026 年人手创作胜过 AI 的案例。',
       study: '人人都是产品经理讨论智能体作弊时要补预算刹车、权限分级、过程透明和交叉验收，并复盘开发产品经理 Skills 时验收要从真实操作入口回查。Lovable 公开 LovaBench。优设记录用 GPT-6.3 Astra 做 3D 场景和圆明园复原。',
-      tool: '人人都是产品经理分享用 AI 分步做可交互高保真原型。优设介绍按审美拆解海报、让 AI 跨行业找参考图，也记录用 Vibe Coding 做硬件。优设介绍谷歌开源的减法配图 Skill。',
-      system: '优设介绍用 GPT 做的开源动效组件库 RicoUI Blocks，并附上 Dither Pop 风格规范。Figma 设计系统指南可让 Agent 或 MCP 批量维护。Framer 推出工作区技能。',
+      tool: '人人都是产品经理分享用 AI 分步做可交互高保真原型。优设介绍按审美拆解海报、让 AI 跨行业找参考图，也记录用 Vibe Coding 做硬件。优设介绍谷歌开源的减法配图 Skill。Lovable 可以做原生手机应用。',
+      system: '优设介绍用 GPT 做的开源动效组件库 RicoUI Blocks，并附上 Dither Pop 风格规范。Figma 设计系统指南可在编辑器里改，也能让 Agent 或 MCP 批量维护。Framer 推出工作区技能。Figma 和 Smashing 都提醒，设计系统文档要写清 Agent 需要的决策和规则。',
       field: 'Creative Bloq 回顾 2026 年数字艺术：AI 生成的客户参考增加艺术家负担，初级岗位也在减少。优设讨论 2027 年设计师出路：需求变多，岗位未必增加。Creative Bloq 称 2026 年品牌用 AI 做广告已成公关风险。',
     },
   },
