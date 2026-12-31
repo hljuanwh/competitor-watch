@@ -20,6 +20,7 @@
    2026-12-28 新增 4 条（均为 12-27 发布），均读过报道正文。
    2026-12-29 新增 2 条（均为 12-28 发布），均读过报道正文。
    2026-12-30 新增 1 条（12-29 发布），读过官方原文。
+   2026-12-31 新增 1 条（12-30 发布），读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -37,7 +38,12 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 
 /* [日期, 产品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
-  /* ---------- 12 月（截至 12-29） ---------- */
+
+  /* ---------- 12 月（截至 12-31） ---------- */
+  ['12-30', 'feishu', 'entry', 'media',
+ '豆包工作上线「创作」入口：点选技能和参考即可批量生成商品套图，也可配置生成带货视频',
+ 'AIBase 页面发布时间为 2026-12-30 11:38:39。报道写，豆包工作 12 月 30 日上线「创作」入口，面向电商带货、社媒营销和品牌视觉等场景，用户点击客户端左上角侧边栏即可使用。该入口用技能和效果参考替代复杂提示词。商品套图支持上传商品图后多选主图、白底图、卖点图、场景图等类型，并可指定淘宝、Amazon、TikTok Shop 等平台及图内文字语言。达人带货视频可设置投放平台、口播语言、时长和拍摄场景。生成结果进入「我的作品库」，可按历史、画布和素材回看并继续编辑。',
+ ['AIBase', 'https://news.aibase.cn/news/43185']],
   ['12-29', 'claude', 'govern', 'off',
  'Anthropic 发文说明 Claude Desktop 反欺诈测试：12 月 15 日至 27 日覆盖不到 10% 个人账号，Team 和 Enterprise 未纳入，正在删除所收集数据',
  'Claude 帮助中心页面修改时间为 2026-12-29T00:52:55Z，页面写 Updated today，并出现 December 29, 2026。Anthropic 称已关闭这项反欺诈测试，并开始删除测试期间收集的信息。测试于 12 月 15 日至 27 日在 Claude Desktop 运行，覆盖使用该应用的不到 10% 的 Free、Pro、Max 和 Ultra 账号；Team、Enterprise、API、终端版 Claude Code、第三方安装和 Claude for Government 均未纳入。收集内容包括设备标识、硬件信息、系统与安全设置、网络类型、时区和语言，以及电脑是否被远程访问或由单位管理；官方称没有读取聊天、文档或输入内容。稳定版需更新到 20.3155.2 以移除相关代码。iOS 和 Android 应用也曾包含类似测试代码，现已关闭并在删除数据。',
@@ -220,10 +226,10 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月至今，办公 Agent 开始<mark>接上行业应用和统一存储</mark>',
-    lead: '截至 12 月 30 日：Anthropic 发文说明 Claude Desktop 反欺诈测试范围，Team 和 Enterprise 未纳入，并开始删除数据。WorkBuddy Code 小程序上线。腾讯网盘开始内测，作为 WorkBuddy 的 Agent 存储。',
+    lead: '截至 12 月 31 日：豆包工作上线「创作」入口，点选即可批量生成商品套图和带货视频。此前 WorkBuddy Code 小程序上线，腾讯网盘开始内测。Anthropic 说明 Claude Desktop 反欺诈测试未纳入 Team 和 Enterprise。',
     sum: {
       agent: '豆包工作 AI 同事进飞书通讯录、走审批，并开放实时参会预览。Claude Cowork 改在云端运行；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 可跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付。',
-      entry: 'WorkBuddy Code 小程序上线，打开微信即可连上自己的电脑派活和审批。豆包工作升级「工作台」，新增可视化操作面板。腾讯 WorkBuddy 接入混元 Hy4.1 flash。Google Chat 新增 Agents 分区。Muse Network 让用户的 Muse 与亲友、同事的 Muse 协作。',
+      entry: '豆包工作上线「创作」入口，点选技能即可批量生成商品套图和带货视频。WorkBuddy Code 小程序上线，打开微信即可连上自己的电脑派活和审批。豆包工作升级「工作台」，新增可视化操作面板。Google Chat 新增 Agents 分区。',
       connect: '腾讯网盘开始发放内测名额，作为 WorkBuddy 的 Agent 存储，并连接腾讯文档等。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，易方达基金入驻千问办公。Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。',
       govern: 'Anthropic 发文说明 Claude Desktop 反欺诈测试于 12 月 15 日至 27 日覆盖不到 10% 个人账号，Team 和 Enterprise 未纳入，并开始删除数据。Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 在 Enterprise 默认关闭。',
       price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT Business 和 Enterprise 分阶段可用 Astra。豆包工作接入 Kimi K3.2 Flash，限时 0.08x 倍率。WorkBuddy 接入 Hy4.1 flash，限时免费至 2027 年 1 月 31 日。',
@@ -286,5 +292,5 @@ const REPORT = {
   },
 };
 
-return { NOW: '2026-12-30', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
+return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT };
 })();
