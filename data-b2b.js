@@ -21,6 +21,7 @@
    2026-12-29 新增 2 条（均为 12-28 发布），均读过报道正文。
    2026-12-30 新增 1 条（12-29 发布），读过官方原文。
    2026-12-31 新增 1 条（12-30 发布），读过报道正文。
+   2027-01-01 新增 3 条（均为 12-31 发布），均读过报道正文。
 */
 (window.CW_SPACES = window.CW_SPACES || {}).b2b = (function () {
 const gw = (slug) => ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/' + slug];
@@ -40,6 +41,20 @@ const WWB = ['科技日报', 'https://www.stdaily.com/web/gdxw/2026-10/14/conten
 const U = [
 
   /* ---------- 12 月（截至 12-31） ---------- */
+
+
+  ['12-31', 'wecom', 'price', 'media',
+ '腾讯 WorkBuddy 推出 DeepSeek-V4.1-Flash、GLM-5.3-Flash 限时免费，至 2027 年 1 月 14 日',
+ 'IT之家页面时间为 2026/12/31 11:40:39。报道写，腾讯 WorkBuddy 于 12 月 31 日宣布，除 Hy4.1 flash 限时免费至 2027 年 1 月 31 日外，DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 也同步开启两周限时免费，至 2027 年 1 月 14 日。WorkBuddy 个人版和企业旗舰版已全量开放限免，企业专享版稍后上线。12 月 31 日至 1 月 14 日每日赠送免费额度，订阅用户享更高配额。客户端模型列表中，上述三款均标注“限时免费”。',
+ ['IT之家', 'https://www.ithome.com/1/050/193.htm']],
+  ['12-31', 'wecom', 'agent', 'media',
+ '腾讯总办新年全员信称混元进入国内第一梯队，WorkBuddy 成为 AI ToB 办公行业第一',
+ 'IT之家页面时间为 2026/12/31 13:29:58。报道写，腾讯总办当天发布全员邮件，由马化腾、刘炽平及全体总办署名，提出让所有核心业务站在 AI 革命的最前线。邮件称，Hy 模型正式进入国内第一梯队，Token 调用量跃升至每天 100T 以上；WorkBuddy 打造 AI ToB 办公新范式、成为行业第一；小微朝着全民 AI 私人助理的目标迈进；元宝的产品体验和用户留存持续提升。邮件也写到，过去成功的经验有时会限制对新事物的想象力。',
+ ['IT之家', 'https://www.ithome.com/1/050/232.htm']],
+  ['12-31', 'claude', 'govern', 'media',
+ '两名 Claude 订阅用户起诉 Anthropic，指控 Claude 桌面端暗中运行设备检测程序',
+ 'IT之家页面时间为 2026/12/31 16:00:10，援引 MLQ.ai 报道。报道写，两名 Claude 订阅用户于当地时间 2026 年 12 月 30 日向美国加州北区联邦地区法院提起拟议集体诉讼，案号 3:26-cv-17205。争议指向 Anthropic 于 12 月在 Claude 桌面端运行的隐藏设备检测程序“Umber Finch”。诉状称，程序可检查机器标识符、硬件序列号和安全芯片公钥等信息，并认为这些信息组合起来构成设备指纹。报道注明，起诉书内容仅属原告指控，法院尚未作出事实认定。',
+ ['IT之家', 'https://www.ithome.com/1/050/394.htm']],
   ['12-30', 'feishu', 'entry', 'media',
  '豆包工作上线「创作」入口：点选技能和参考即可批量生成商品套图，也可配置生成带货视频',
  'AIBase 页面发布时间为 2026-12-30 11:38:39。报道写，豆包工作 12 月 30 日上线「创作」入口，面向电商带货、社媒营销和品牌视觉等场景，用户点击客户端左上角侧边栏即可使用。该入口用技能和效果参考替代复杂提示词。商品套图支持上传商品图后多选主图、白底图、卖点图、场景图等类型，并可指定淘宝、Amazon、TikTok Shop 等平台及图内文字语言。达人带货视频可设置投放平台、口播语言、时长和拍摄场景。生成结果进入「我的作品库」，可按历史、画布和素材回看并继续编辑。',
@@ -226,13 +241,13 @@ const U = [
 const REPORT = {
   12: {
     h1: '12 月，办公 Agent 开始<mark>接上行业应用和统一存储</mark>',
-    lead: '12 月收录 58 条。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，易方达基金入驻千问办公桌面端。腾讯网盘开始发放内测名额，定位为 WorkBuddy 套件的 Agent 存储基座。豆包工作上线「创作」入口，点选技能和参考即可批量生成商品套图。管控方面，Anthropic 说明 Claude Desktop 反欺诈测试未纳入 Team 和 Enterprise；Workspace Studio 可以为单个步骤要求人工批准。',
+    lead: '12 月收录 61 条。基金公司把投研能力接入 WorkBuddy、豆包工作和千问办公，豆包工作上线「创作」入口。月末 WorkBuddy 对两款 Flash 模型限时免费，腾讯总办新年信称它成为行业第一。两名用户就 Claude 桌面端设备检测起诉 Anthropic。',
     sum: {
-      agent: '豆包工作「AI 同事」向全部飞书企业客户开放，并开放 AI 同事实时参会技术预览。Claude Cowork 改在云端运行，桌面 Dispatch 退役；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 支持跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付能力。',
+      agent: '腾讯总办新年信称混元进入国内第一梯队，WorkBuddy 成为 AI ToB 办公行业第一。豆包工作「AI 同事」向全部飞书企业客户开放，并开放 AI 同事实时参会技术预览。Claude Cowork 改在云端运行，桌面 Dispatch 退役；Duet 退出研究预览，之后可选模型和投入程度。Claude Projects 支持跨项目互发消息。IDC 评估国内智能办公 AI Agent，腾讯 WorkBuddy、豆包与 WPS 居前三，竞争焦点转向直接交付能力。',
       entry: '豆包工作上线「创作」入口，点选技能和参考即可批量生成商品套图，也可配置生成带货视频，并升级「工作台」、新增可视化操作面板。WorkBuddy Code 小程序上线，打开微信即可连上自己的电脑，在手机上派活、审批和看 Diff。Google Chat 新增 Agents 分区。Muse Network 上线，用户的 Muse 可以和亲友、同事的 Muse 协作。ChatGPT 把 Chat 和 Work 合到同一个对话。',
       connect: '腾讯网盘开始发放内测名额，定位为 WorkBuddy 套件的 Agent 存储基座。基金公司把投研能力封装成可调用的技能或智能体，接入 WorkBuddy、豆包工作和千问办公；易方达基金入驻千问办公桌面端。Copilot 接入 Claude Opus 5.6 与 Sonnet 5.6。Workspace MCP 和 CLI 新增 Tasks、Chat 工具。Claude Enterprise 的 MCP tunnels 正式可用，Salesforce in Claude 在 Team 和 Enterprise 正式可用。',
-      govern: 'Anthropic 发文说明 Claude Desktop 反欺诈测试于 12 月 15 日至 27 日覆盖不到 10% 个人账号，Team 和 Enterprise 未纳入，并正在删除所收集数据。Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 上线，Enterprise 默认关闭。Workspace Studio 可以为单个步骤要求人工批准。ChatGPT Work 和 dot 可用 1Password 登录网站，密码不给模型看。',
-      price: 'Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra。豆包工作接入 Kimi K3.2 Flash，统一扣减豆包订阅额度，限时优惠倍率 0.08x。Copilot Cowork 开始推出 Mistral Large 4。',
+      govern: '两名 Claude 订阅用户起诉 Anthropic，指控桌面端暗中运行设备检测程序。Anthropic 发文说明 Claude Desktop 反欺诈测试于 12 月 15 日至 27 日覆盖不到 10% 个人账号，Team 和 Enterprise 未纳入，并正在删除所收集数据。Windows 负责人称 AI 智能体成为新用户，微软用执行容器限制其可访问的文件和网络。Claude Opus 5.6 和 Sonnet 5.6 上线，Enterprise 默认关闭。Workspace Studio 可以为单个步骤要求人工批准。ChatGPT Work 和 dot 可用 1Password 登录网站，密码不给模型看。',
+      price: 'WorkBuddy 对 DeepSeek-V4.1-Flash 和 GLM-5.3-Flash 限时免费至 2027 年 1 月 14 日。Copilot 开始可用 GPT-6.3 Astra，管理员控制开放范围和支出。ChatGPT 的 Business 和 Enterprise 开始可用 GPT-6.3 Astra。豆包工作接入 Kimi K3.2 Flash，统一扣减豆包订阅额度，限时优惠倍率 0.08x。Copilot Cowork 开始推出 Mistral Large 4。',
       know: 'ChatGPT Dots 在 macOS 上线实时会议纪要与会中私密问答。Gemini Notebook 的沉浸式音频概览扩展格式，并新增用 Nano Banana 3 生成漫画。Claude Data 的认证查询和实时共享正式可用。Work IQ 更深入理解文件内容的能力，在 Copilot Studio 和 Work IQ MCP 服务器开放预览。Notion 推出内置会议记录 Notetaker。Meet 会后自动生成带 AI 旁白的视频回顾。',
     },
   },

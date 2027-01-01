@@ -20,6 +20,7 @@
    2026-12-29 新增 1 条（12-28 发布），读过报道正文。
    2026-12-30 没有检索到可核验的新条目。
    2026-12-31 没有检索到可核验的新条目。
+   2027-01-01 没有检索到可写入 12 月的新条目。1 月 1 日有微软高管谈 Excel Copilot 初期表现的报道，因站点日期仍按 2026 年校验，没有写入。
 */
 window.CW_DATA = (function () {
 const GWU7 = ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/2026/07'];
