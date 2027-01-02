@@ -77,7 +77,7 @@ function render() {
 
   document.title = `资讯 · ${title}`;
   document.getElementById('doc').innerHTML = `
-    <div class="doc-eyebrow">${logoHTML(p, true)}<span class="who" style="color:var(--ink-2);font-weight:500;font-size:13px">${P[p].name}</span>${tagHTML(t)}${kindHTML(k)}<span>· 2026 年 ${mo} 月 ${day} 日 周${w}</span></div>
+    <div class="doc-eyebrow">${logoHTML(p, true)}<span class="who" style="color:var(--ink-2);font-weight:500;font-size:13px">${P[p].name}</span>${tagHTML(t)}${kindHTML(k)}<span>· ${CW.yearOfMonth(mo)} 年 ${mo} 月 ${day} 日 周${w}</span></div>
     <h1>${esc(title)}</h1>
     <p class="lead">${esc(body)}</p>
 
@@ -104,8 +104,8 @@ function render() {
     <dt>竞品</dt><dd>${logoHTML(p, true)}${P[p].name}</dd>
     <dt>主题</dt><dd>${tagHTML(t)}</dd>
     <dt>来源</dt><dd>${kindHTML(k)}<a class="src" style="margin:0" href="${srcUrl}" target="_blank" rel="noopener">${esc(srcName)}<svg class="i"><use href="#i-out"/></svg></a></dd>
-    <dt>发布</dt><dd class="num">2026-${d}</dd>
-    <dt>月报</dt><dd><a class="link" href="monthly.html#m${mo}">2026 年 ${mo} 月月报</a></dd>`;
+    <dt>发布</dt><dd class="num">${CW.yearOfDay(d)}-${d}</dd>
+    <dt>月报</dt><dd><a class="link" href="monthly.html#m${mo}">${CW.yearOfMonth(mo)} 年 ${mo} 月月报</a></dd>`;
 
   document.getElementById('rel-title').innerHTML = `同一竞品 · ${mo} 月<small>${sameP.length} 条</small>`;
   document.getElementById('rel').innerHTML = sameP.length ? sameP.map(j => {

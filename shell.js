@@ -43,9 +43,12 @@ const U = D.U;
 /* 日期：一切「今天」「本月」都从数据截止日 D.NOW 推算，定时更新只改数据文件 */
 const pad2 = n => String(n).padStart(2, '0');
 const CUR = +D.NOW.slice(5, 7), DAY = +D.NOW.slice(8, 10), TODAY = D.NOW.slice(5);
-const lastDay = m => new Date(2026, m, 0).getDate();
+const yearOfMonth = m => +m >= 7 ? 2026 : 2027;
+const yearOfDay = d => yearOfMonth(+String(d).slice(0, 2));
+const NOW_YEAR = +D.NOW.slice(0, 4);
+const lastDay = m => new Date(yearOfMonth(m), m, 0).getDate();
 const mmdd = (m, d) => `${pad2(m)}-${pad2(d)}`;
-const shiftDay = n => { const x = new Date(2026, CUR - 1, DAY + n); return mmdd(x.getMonth() + 1, x.getDate()); };
+const shiftDay = n => { const x = new Date(NOW_YEAR, CUR - 1, DAY + n); return mmdd(x.getMonth() + 1, x.getDate()); };
 const FULL = D.LATEST_FULL, MONTH_END = mmdd(CUR, lastDay(CUR)), FULL_END = mmdd(FULL, lastDay(FULL));
 /* 带上当前空间的站内链接：index.html → index.html?s=b2b（AI 热门资讯是默认空间，不加参数） */
 const withSpace = (href, k = SP.key) => {
@@ -59,7 +62,7 @@ const count = (idx, f) => idx.filter(f).length;
 const KIND = { off: '官方', media: '媒体', relay: '转引' };
 const WEEK = '日一二三四五六';
 const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');
-const md = d => { const [m, day] = d.split('-').map(Number); return { m, day, w: WEEK[new Date(2026, m - 1, day).getDay()] }; };
+const md = d => { const [m, day] = d.split('-').map(Number); return { m, day, w: WEEK[new Date(yearOfMonth(m), m - 1, day).getDay()] }; };
 
 const kindHTML = k => k === 'off'
   ? `<span class="kind off"><svg class="i"><use href="#i-check"/></svg>官方</span>`
@@ -258,5 +261,5 @@ const subHits = (s, i) => (!s.ps.length || s.ps.includes(U[i][1])) && (!s.ts.len
 const srcOf = p => SP.SRC.filter(s => s[1] === p).map(s => s[0]);
 const FAILING = SP.SRC.find(s => s[3]);
 
-window.CW = { CUR, DAY, TODAY, FULL, MONTH_END, FULL_END, lastDay, mmdd, shiftDay, SP, SPACES, HEX: window.CW_HEX, withSpace, subHits, srcOf, FAILING, D, P, ORDER, T, U, KIND, esc, md, monthOf, inMonth, count, kindHTML, dayHTML, logoHTML, tagHTML, itemHTML, feedHTML, side, toast, modal, val, checked, busy, store, pushDialog, GROUPS };
+window.CW = { CUR, DAY, TODAY, FULL, MONTH_END, FULL_END, lastDay, mmdd, shiftDay, yearOfMonth, yearOfDay, NOW_YEAR, SP, SPACES, HEX: window.CW_HEX, withSpace, subHits, srcOf, FAILING, D, P, ORDER, T, U, KIND, esc, md, monthOf, inMonth, count, kindHTML, dayHTML, logoHTML, tagHTML, itemHTML, feedHTML, side, toast, modal, val, checked, busy, store, pushDialog, GROUPS };
 })();

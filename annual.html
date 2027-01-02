@@ -104,10 +104,11 @@
 const { D, P, ORDER, T, U, esc, inMonth, logoHTML, modal, toast, busy } = CW;
 CW.side('annual');
 
-const NOWM = CW.CUR, COLLECTED = D.MONTHS.slice().reverse();
+const NOWM = CW.NOW_YEAR > 2026 ? 12 : CW.CUR, COLLECTED = D.MONTHS.filter(m => m >= 7).slice().reverse();
 document.getElementById('now').textContent = D.NOW;
 const cnt = m => inMonth(m).length;
-const total = U.length, full = COLLECTED.filter(m => !D.REPORT[m].partial);
+const U2026 = U.filter(u => +u[0].slice(0, 2) >= 7);
+const total = U2026.length, full = COLLECTED.filter(m => !D.REPORT[m].partial);
 const peak = full.reduce((a, m) => cnt(m) > cnt(a) ? m : a, full[0] ?? NOWM);
 const monthsWithUpdates = COLLECTED.filter(m => cnt(m)).length;
 
@@ -119,7 +120,7 @@ document.getElementById('kpis').innerHTML = `
   <div class="kpi"><div class="kpi-value num">${total}</div><div class="kpi-label">2026 已收录</div></div>
   <div class="kpi"><div class="kpi-value num">${D.ANNUAL ? monthsWithUpdates : COLLECTED.length}<sup class="down">/6</sup></div><div class="kpi-label">${D.ANNUAL ? '有动态的月份' : '收录月份'} · 7–12 月</div></div>
   <div class="kpi"><div class="kpi-value num">${cnt(peak)}</div><div class="kpi-label">单月最多 · ${peak} 月</div></div>
-  <div class="kpi"><div class="kpi-value num">${new Set(U.map(u => u[1])).size}<sup class="down">/${ORDER.length}</sup></div><div class="kpi-label">有过更新的竞品</div></div>`;
+  <div class="kpi"><div class="kpi-value num">${new Set(U2026.map(u => u[1])).size}<sup class="down">/${ORDER.length}</sup></div><div class="kpi-label">有过更新的竞品</div></div>`;
 
 /* ---------- 柱状图 ---------- */
 /* 纵轴按当前空间最多的月份取整到 5 */
@@ -142,7 +143,7 @@ const shade = v => {
   const a = Math.min(.1 + v / 5 * .6, .72);
   return `class="c num" style="background:rgba(21,24,46,${a.toFixed(2)});color:${a > .42 ? '#fff' : 'var(--ink)'}"`;
 };
-const order = [...ORDER].sort((a, b) => U.filter(u => u[1] === b).length - U.filter(u => u[1] === a).length);
+const order = [...ORDER].sort((a, b) => U2026.filter(u => u[1] === b).length - U2026.filter(u => u[1] === a).length);
 document.getElementById('heat').innerHTML = `
   <thead><tr><th></th>${COLLECTED.map(m => `<th class="num${m === NOWM ? ' now' : ''}">${m} 月${D.REPORT[m]?.partial ? '*' : ''}</th>`).join('')}<th class="num" style="text-align:right">合计</th></tr></thead>
   <tbody>${order.map(p => { const r = COLLECTED.map(m => inMonth(m).filter(i => U[i][1] === p).length);
@@ -159,7 +160,7 @@ heat.addEventListener('click', e => { const td = e.target.closest('td.c'); if (t
 heat.addEventListener('keydown', e => { const td = e.target.closest('td.c'); if (td && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); openCell(td); } });
 
 /* ---------- 年度主题分布 ---------- */
-const tc = t => U.filter(u => u[2] === t).length;
+const tc = t => U2026.filter(u => u[2] === t).length;
 const themes = Object.keys(T).sort((a, b) => tc(b) - tc(a)), tmax = tc(themes[0]);
 document.getElementById('topics-title').innerHTML = `年度主题分布<small>${total} 条</small>`;
 document.getElementById('topics').innerHTML = themes.map(t => `
@@ -185,13 +186,13 @@ if (D.ANNUAL?.sum) {
 const strip = h => h.replace(/<[^>]+>/g, '').replace(/^\d+ 月[，]?/, '');
 document.getElementById('miles').innerHTML =
   (D.MONTHS.includes(12) ? '' : `<div class="mile"><span class="m" style="color:var(--ink-3)">12 月</span><span class="t ph">未到，12 月 31 日 18:00 与年报一起生成</span><span class="n">—</span></div>`) +
-  D.MONTHS.map(m => `<a class="mile" href="monthly.html#m${m}"><span class="m">${m} 月</span><span class="t${D.REPORT[m].partial ? ' ph' : ''}">${D.REPORT[m].partial ? `进行中，${NOWM} 月 ${CW.lastDay(NOWM)} 日生成` : strip(D.REPORT[m].h1)}</span><span class="n num">${cnt(m)} 条</span></a>`).join('') +
+  D.MONTHS.filter(m => m >= 7).map(m => `<a class="mile" href="monthly.html#m${m}"><span class="m">${m} 月</span><span class="t${D.REPORT[m].partial ? ' ph' : ''}">${D.REPORT[m].partial ? `进行中，${NOWM} 月 ${CW.lastDay(NOWM)} 日生成` : strip(D.REPORT[m].h1)}</span><span class="n num">${cnt(m)} 条</span></a>`).join('') +
   `<div class="mile"><span class="m" style="color:var(--ink-3)">1–6</span><span class="t ph">平台 7 月开始收录，之前没有数据</span><span class="n">—</span></div>`;
 
 document.getElementById('btn-draft').onclick = e => busy(e.currentTarget, '起草中…', 1600, () => modal({
   title: D.ANNUAL ? '2026 年报' : '年报草稿预览', sub: D.ANNUAL ? '依据 7–12 月月报和已收录动态' : `依据 7–${CW.FULL} 月 ${CW.FULL - 6} 份月报和 ${NOWM} 月已收录动态，正式版 12 月 31 日生成`, ok: '知道了', wide: true,
   body: `<p class="note" style="margin:0 0 4px">${esc(D.ANNUAL?.lead || '下面是按已有月报拼出的骨架，年度判断要等 12 月数据齐了再写。')}</p>
-    <div class="list-plain">${D.MONTHS.slice().reverse().map(m => `<div><span><b>${m} 月</b> · ${D.REPORT[m].partial ? '进行中' : strip(D.REPORT[m].h1)}</span><span class="num">${cnt(m)} 条</span></div>`).join('')}</div>
+    <div class="list-plain">${D.MONTHS.filter(m => m >= 7).slice().reverse().map(m => `<div><span><b>${m} 月</b> · ${D.REPORT[m].partial ? '进行中' : strip(D.REPORT[m].h1)}</span><span class="num">${cnt(m)} 条</span></div>`).join('')}</div>
     ${D.ANNUAL ? `<ul>${D.ANNUAL.takeaways.map(([title, detail]) => `<li><b>${esc(title)}</b>。${esc(detail)}</li>`).join('')}</ul>` : `<div class="list-plain" style="margin-top:6px">${themes.slice(0, 3).map(t => `<div><span>主线候选 · <b>${T[t][0]}</b></span><span class="num">${tc(t)} 条</span></div>`).join('')}</div>`}`,
 }));
 document.getElementById('btn-export').onclick = () => toast(`已导出年报数据：${total} 条动态，${COLLECTED.length} 个月`);

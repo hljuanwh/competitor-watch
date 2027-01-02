@@ -21,6 +21,7 @@
    2026-12-30 没有检索到可核验的新条目。
    2026-12-31 没有检索到可核验的新条目。
    2027-01-01 没有检索到可写入 12 月的新条目。1 月 1 日有微软高管谈 Excel Copilot 初期表现的报道，因站点日期仍按 2026 年校验，没有写入。
+   2027-01-02 新增 1 条（1 月 1 日发布），读过报道正文。站点已改为支持 2027 年 1 月。
 */
 window.CW_DATA = (function () {
 const GWU7 = ['Google Workspace Updates', 'https://workspaceupdates.googleblog.com/2026/07'];
@@ -34,6 +35,12 @@ const CLG = ['Claude 更新日志', 'https://claude.com/docs/cowork/changelog'];
 
 /* [日期, 竞品, 主题, 来源类型, 标题, 摘要, [来源名, 链接]]，按日期倒序 */
 const U = [
+
+  /* ---------- 2027 年 1 月（截至 01-02） ---------- */
+  ['01-01', 'ms', 'inline', 'media',
+ '微软 Office 负责人承认 Excel 中的 Copilot 刚推出时表现“并不出色”，第三方测试中运营模型偏差达 22.7 万美元',
+ 'IT之家页面时间为 2027/1/1 7:57:28。报道写，微软 Office 负责人苏米特·乔汉在与播客主持人 Aakash Gupta 的对话中坦言，Excel 里的 Copilot 刚推出时表现并不出色。当时的聊天模型难以完成深度推理，可以围绕表格内容聊天，但真正处理数据时往往没有达标。她说转折点出现在推理模型之后：微软于 2025 年 9 月向早期用户开放 Excel 智能体模式，该模式会编辑工作簿，并检查自己的结果。在依据 912 个真实 Excel 论坛问题构建的 SpreadsheetBench 中，智能体模式得分 57.2%，普通 Copilot 为 20%，人类 Excel 专家为 71.3%。她称 Excel Copilot 使用量持续上升，用户点踩率从约 30% 降到她所认为的个位数，超过 60% 的用户会持续回访，但没有说明统计周期。报道还写到，Gupta 于 2026 年 11 月横向评测 7 款表格 AI，Copilot 在 5 项任务中只答对 1 项；在搭建 24 个月运营模型的题目里，它到第 24 个月的结果偏差达 22.7 万美元。',
+ ['IT之家', 'https://www.ithome.com/1/050/681.htm']],
   /* ---------- 12 月（截至 12-28） ---------- */
   ['12-28', 'wps', 'agent', 'media',
  'WPS Comate 通过 GB/Z 242-2026 智能体国标符合性测试，报道称其为 AI 办公行业首个通过该测试的产品',
@@ -168,6 +175,13 @@ const U = [
 
 /* 月报：标题、导语、各主题小结（由 AI 根据当月动态写成，只用上面出现过的事实） */
 const REPORT = {
+  1: {
+    h1: '1 月，Excel 里的 Copilot<mark>被重新核对精度</mark>',
+    lead: '截至 1 月 2 日，1 月收录 1 条。微软 Office 负责人承认 Excel 中的 Copilot 刚推出时表现并不出色，转折点出现在推理模型和会检查自己结果的智能体模式之后。第三方测试里，它在运营模型上的偏差达 22.7 万美元。',
+    sum: {
+      inline: '微软 Office 负责人承认 Excel 中的 Copilot 刚推出时表现并不出色。她说推理模型和 Excel 智能体模式之后情况有所改善，但第三方测试中运营模型偏差仍达 22.7 万美元。'
+    }
+  },
   12: {
     h1: '12 月，AI 交出的文档<mark>可以接着改</mark>',
     lead: '12 月收录 32 条。WPS 灵犀 2.0 独立客户端上线，可直接交付可编辑的文档、表格和 PPT。Claude Sheets、Whiteboards 和 Motion 正式可用，Claude for PowerPoint 可以一次生成多页。Gemini agent 和 minis 进入 Workspace，在 Docs 评论里 @ 它就能改稿。交付方面，Google Docs 和云端硬盘的手机应用可以直接编辑 Markdown，云端硬盘可以预览 HTML，微软预告 PowerPoint 可用 Copilot 把幻灯片做成带旁白的视频。',
@@ -257,7 +271,7 @@ const ANNUAL = {
   },
 };
 
-return { NOW: '2026-12-31', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT, ANNUAL };
+return { NOW: '2027-01-02', START: '2026-07-01', MONTHS: [12, 11, 10, 9, 8, 7], LATEST_FULL: 11, U, REPORT, ANNUAL };
 })();
 
 /* 注册为「CCM 云文档」空间的数据 */

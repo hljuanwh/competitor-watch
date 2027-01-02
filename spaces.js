@@ -308,12 +308,19 @@ const DATA = window.CW_SPACES || {};
    某个月还没写月报时，补一个只含条数的占位，页面不会报错。只处理 2026 年内。 */
 for (const k of KEYS) {
   const d = DATA[k]; if (!d) continue;
-  const cur = +d.NOW.slice(5, 7), start = +d.START.slice(5, 7);
+  const nowY = +d.NOW.slice(0, 4), cur = +d.NOW.slice(5, 7), startY = +d.START.slice(0, 4), start = +d.START.slice(5, 7);
   const nowDay = +d.NOW.slice(8, 10);
-  const lastDay = new Date(+d.NOW.slice(0, 4), cur, 0).getDate();
+  const lastDay = new Date(nowY, cur, 0).getDate();
   const monthClosed = nowDay === lastDay;
-  d.MONTHS = []; for (let m = cur; m >= start; m--) d.MONTHS.push(m);
-  d.LATEST_FULL = monthClosed ? cur : cur - 1;
+  d.MONTHS = [];
+  let yy = nowY, mm = cur;
+  while (yy > startY || (yy === startY && mm >= start)) {
+    d.MONTHS.push(mm);
+    mm -= 1;
+    if (mm === 0) { mm = 12; yy -= 1; }
+  }
+  const prev = cur === 1 ? 12 : cur - 1;
+  d.LATEST_FULL = monthClosed ? cur : prev;
   d.REPORT = d.REPORT || {};
   for (const m of d.MONTHS) {
     const n = d.U.filter(u => +u[0].slice(0, 2) === m).length;

@@ -70,7 +70,7 @@ const { CUR, DAY, MONTH_END, SP, D, P, ORDER, T, U, esc, md, inMonth, kindHTML, 
 CW.side('monthly');
 
 const strip = h => h.replace(/<[^>]+>/g, '');
-const last = m => new Date(2026, m, 0).getDate();
+const last = m => new Date(CW.yearOfMonth(m), m, 0).getDate();
 let M = D.LATEST_FULL;
 
 document.getElementById('months').innerHTML = D.MONTHS.map(m =>
@@ -78,7 +78,7 @@ document.getElementById('months').innerHTML = D.MONTHS.map(m =>
   `<span class="demo" style="align-self:center">2026-07-01 起收录</span>`;
 
 function render() {
-  const R = D.REPORT[M], idx = inMonth(M), prevIdx = D.MONTHS.includes(M - 1) ? inMonth(M - 1) : null;
+  const R = D.REPORT[M], idx = inMonth(M), PREVM = M === 1 ? 12 : M - 1, prevIdx = D.MONTHS.includes(PREVM) ? inMonth(PREVM) : null;
   const off = idx.filter(i => U[i][3] === 'off').length;
   const comps = new Set(idx.map(i => U[i][1])).size;
   const themes = Object.keys(T).map(t => [t, idx.filter(i => U[i][2] === t)]).filter(x => x[1].length).sort((a, b) => b[1].length - a[1].length);
@@ -89,7 +89,7 @@ function render() {
   document.querySelectorAll('#months .tab').forEach(t => { const on = +t.dataset.m === M; t.classList.toggle('on', on); t.setAttribute('aria-selected', on); });
 
   document.getElementById('doc').innerHTML = `
-    <div class="doc-eyebrow"><span class="chip">2026 年 ${M} 月月报</span>${R.partial ? `进行中 · 截至 ${D.NOW} · 已收录 ${idx.length} 条` : `依据 ${idx.length} 条动态 · 2026-${M}-${last(M)} 生成`}</div>
+    <div class="doc-eyebrow"><span class="chip">${CW.yearOfMonth(M)} 年 ${M} 月月报</span>${R.partial ? `进行中 · 截至 ${D.NOW} · 已收录 ${idx.length} 条` : `依据 ${idx.length} 条动态 · ${CW.yearOfMonth(M)}-${M}-${last(M)} 生成`}</div>
     <h1 id="s-sum">${R.h1}</h1>
     <p class="lead">${esc(R.lead)}</p>
     ${sections ? `
@@ -102,7 +102,7 @@ function render() {
         }).join('')}`).join('')}
       <div class="doc-foot" id="s-who"><a class="link" href="${withSpace('feed.html#m' + M)}">查看 ${M} 月全部 ${idx.length} 条动态<svg class="i" aria-hidden="true"><use href="#i-right"/></svg></a></div>` : `
     <div class="kpis">
-      <div class="kpi"><div class="kpi-value num">${idx.length}${delta == null || R.partial ? '' : `<sup${delta < 0 ? ' class="down"' : ''}>${delta > 0 ? '+' : delta < 0 ? '−' : '±'}${Math.abs(delta)}</sup>`}</div><div class="kpi-label">${R.partial ? `已收录 · 截至 ${DAY} 日` : prevIdx ? `新动态 · 较 ${M - 1} 月 ${prevIdx.length} 条` : '新动态 · 收录首月'}</div></div>
+      <div class="kpi"><div class="kpi-value num">${idx.length}${delta == null || R.partial ? '' : `<sup${delta < 0 ? ' class="down"' : ''}>${delta > 0 ? '+' : delta < 0 ? '−' : '±'}${Math.abs(delta)}</sup>`}</div><div class="kpi-label">${R.partial ? `已收录 · 截至 ${DAY} 日` : prevIdx ? `新动态 · 较 ${PREVM} 月 ${prevIdx.length} 条` : '新动态 · 收录首月'}</div></div>
       <div class="kpi"><div class="kpi-value num">${comps}<sup class="down">/${ORDER.length}</sup></div><div class="kpi-label">有更新的竞品</div></div>
       <div class="kpi"><div class="kpi-value num">${off}</div><div class="kpi-label">来自官方日志</div></div>
       <div class="kpi"><div class="kpi-value num">${themes.length ? themes[0][1].length : 0}</div><div class="kpi-label">${themes.length ? `最多的主题 · ${T[themes[0][0]][0]}` : '本月无收录'}</div></div>
@@ -136,7 +136,7 @@ function render() {
       <div class="msg-head">${M} 月${sections ? '设计月报' : '竞品月报'}${R.partial ? '（预览）' : ''}<span>${esc(SP.name)}</span></div>
       <div class="msg-body">
         <h4>${strip(R.h1)}</h4>
-        ${sections ? `<p>${esc(R.lead)}</p>` : idx.length ? `${idx.length} 条新动态${delta != null && !R.partial ? `，比 ${M - 1} 月${delta >= 0 ? '多' : '少'} ${Math.abs(delta)} 条` : ''}。主要集中在：
+        ${sections ? `<p>${esc(R.lead)}</p>` : idx.length ? `${idx.length} 条新动态${delta != null && !R.partial ? `，比 ${PREVM} 月${delta >= 0 ? '多' : '少'} ${Math.abs(delta)} 条` : ''}。主要集中在：
         <ol>${top2.map(([t, ids]) => `<li>${T[t][0]} ${ids.length} 条：${[...new Set(ids.map(i => P[U[i][1]].name))].join('、')}</li>`).join('')}</ol>` : '本月没有可核实的新动态。'}
       </div>
       <div class="msg-foot"><span class="pri">阅读月报</span><span>全部动态</span></div>

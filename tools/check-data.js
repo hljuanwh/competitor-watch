@@ -11,13 +11,14 @@ for (const k of ['ccm', 'b2b', 'news', 'ai-design']) {
   const d = ctx.window.CW_SPACES[k];
   ctx.location.search = '?s=' + k; vm.runInContext(META_SRC, ctx);
   const sp = ctx.window.CW_SPACE;
-  if (!/^2026-\d\d-\d\d$/.test(d.NOW)) err(`${k}: NOW 格式不对 ${d.NOW}`);
-  const titles = new Set(); let prev = '99-99';
+  if (!/^202[67]-\d\d-\d\d$/.test(d.NOW)) err(`${k}: NOW 格式不对 ${d.NOW}`);
+  const titles = new Set(); let prev = '9999-99-99';
   d.U.forEach((u, i) => {
     const [dt, p, t, kind, title, body, src] = u, at = `${k} #${i} ${dt} ${title}`;
     if (!/^\d\d-\d\d$/.test(dt)) err(`${at}: 日期格式`);
-    if (dt > prev) err(`${at}: 没有按日期倒序`); prev = dt;
-    if ('2026-' + dt > d.NOW || '2026-' + dt < d.START) err(`${at}: 日期超出 ${d.START}–${d.NOW}`);
+    const full = (+dt.slice(0, 2) >= 7 ? '2026-' : '2027-') + dt;
+    if (prev !== '9999-99-99' && full > prev) err(`${at}: 没有按日期倒序`); prev = full;
+    if (full > d.NOW || full < d.START) err(`${at}: 日期超出 ${d.START}–${d.NOW}`);
     if (!sp.P[p]) err(`${at}: 未知竞品键 ${p}`);
     if (!sp.T[t]) err(`${at}: 未知主题键 ${t}`);
     if (!['off', 'media'].includes(kind)) err(`${at}: 来源类型应为 off 或 media`);
